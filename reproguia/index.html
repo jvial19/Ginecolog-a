@@ -133,6 +133,21 @@ details.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:cen
 .hv{border-top:1px solid var(--line);padding:8px 0;font-size:15px}
 .ln{display:inline-flex;align-items:center;height:28px;padding:0 9px;border-radius:7px;font-weight:700;font-size:13.5px;white-space:nowrap;background:light-dark(#f8dbe9,#46283a);color:var(--plum)}
 .rs{display:block;font-size:13.5px;color:var(--mut);margin-top:3px}
+.acc{border-top:1px solid var(--line);margin-bottom:8px}
+.ar{border-bottom:1px solid var(--line)}
+.ar summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 4px;cursor:pointer;min-height:56px}
+.ar summary::-webkit-details-marker{display:none}
+.ar summary:focus-visible{outline:3px solid var(--plum);outline-offset:-3px;border-radius:8px}
+.ar .ic{width:36px;height:36px;border-radius:10px;background:light-dark(#fbe6f0,#3e2534);color:var(--plum);display:grid;place-items:center;flex:none}
+.ar summary b{flex:1;font-size:16.5px;line-height:1.25}
+.ar .n{font-size:13.5px;color:var(--mut);white-space:nowrap}
+.ar .chev{color:var(--mut);flex:none;transition:transform .15s}
+.ar[open] .chev{transform:rotate(90deg);color:var(--plum)}
+.ar[open] summary b{color:var(--plum)}
+.al{padding:0 4px 10px 52px;display:flex;flex-direction:column}
+.ai{text-align:left;background:none;border:0;border-left:2px solid light-dark(#f6c3dc,#6b3a52);padding:9px 12px;font:inherit;font-size:15.5px;color:var(--ink);cursor:pointer;border-radius:0 8px 8px 0}
+.ai:hover{background:light-dark(#fbeef4,#2a1f25);border-left-color:var(--plum)}
+.ai:focus-visible{outline:3px solid var(--plum);outline-offset:-3px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .tile{border:1px solid var(--line);border-radius:16px;padding:14px;min-height:122px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:var(--bg);cursor:pointer;text-align:left}
 .tile:hover{border-color:var(--plum)}.tile:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
@@ -325,7 +340,8 @@ let AREAS=[],fromArea=null;
 function areaList(){const known=AREAS.map(a=>a.nombre);const extra=[...new Set(FICHAS.map(f=>f.area))].filter(n=>!known.includes(n)).map(n=>({id:slug(n),nombre:n,icono:'otro'}));
   return [...AREAS,...extra].map(a=>({...a,fichas:FICHAS.filter(f=>f.area===a.nombre).sort((x,y)=>x.titulo.localeCompare(y.titulo,'es'))})).filter(a=>a.fichas.length)}
 const fcard=f=>`<button class="card" data-f="${f.id}"><b>${esc(f.titulo)}${(f.aportes||[]).some(a=>isNew(a.fecha))?'<span class="nuevo">Novedades</span>':''}</b><span>${[f.subtitulo,f.fuente,'v'+(f.version||1)+', '+fdate(f.actualizada)].filter(Boolean).map(esc).join(' · ')}</span></button>`;
-function areaGrid(){return`<h2 class="k">Áreas</h2><div class="grid">${areaList().map(a=>`<button class="tile" data-area="${esc(a.id)}"><span class="ic">${aic(a.icono,26)}</span><b>${esc(a.nombre)}</b><span>${a.fichas.length} ficha${a.fichas.length===1?'':'s'}${a.fichas.some(f=>(f.aportes||[]).some(x=>isNew(x.fecha)))?' · novedades':''}</span></button>`).join('')}</div>`}
+const OPEN=new Set();
+function areaGrid(){return`<h2 class="k">Áreas</h2><div class="acc">${areaList().map(a=>`<details class="ar" data-a="${esc(a.id)}"${OPEN.has(a.id)?' open':''}><summary><span class="ic">${aic(a.icono,20)}</span><b>${esc(a.nombre)}</b><span class="n">${a.fichas.length} ficha${a.fichas.length===1?'':'s'}${a.fichas.some(f=>(f.aportes||[]).some(x=>isNew(x.fecha)))?' · novedades':''}</span><svg class="chev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></summary><div class="al">${a.fichas.map(f=>`<button class="ai" data-f="${f.id}">${esc(f.titulo)}</button>`).join('')}</div></details>`).join('')}</div>`}
 function showArea(id,push=true){const a=areaList().find(x=>x.id===id);if(!a){showHome();return}
   cur=null;fromArea=id;root.classList.add('ficha-open');root.classList.remove('searching');$('#ttl').innerHTML='ReproGuía';$('#sbtn').style.display='block';
   main.innerHTML=`<div class="ahead"><span class="ic">${aic(a.icono,28)}</span><div><h2>${esc(a.nombre)}</h2><p>${a.fichas.length} ficha${a.fichas.length===1?'':'s'}</p></div></div>${a.fichas.map(fcard).join('')}`;
@@ -334,11 +350,12 @@ function homeList(){return areaList().map(a=>`<h2 class="k">${esc(a.nombre)}</h2
 function showHome(){
   cur=null;fromArea=null;root.classList.remove('ficha-open','searching');$('#ttl').innerHTML='ReproGuía <small>Reproducción</small>';$('#sbtn').style.display='none';
   const rec=(store.recent||[]).map(id=>FICHAS.find(f=>f.id===id)).filter(Boolean);
-  main.innerHTML=`${rec.length?`<h2 class="k">Recientes</h2><div class="ex">${rec.map(f=>`<button data-f="${f.id}">${esc(f.titulo)}</button>`).join('')}</div>`:''}
-  ${FICHAS.length?areaGrid():'<p class="empty">Todavía no hay fichas. Se irán añadiendo a partir de los PDF de las guías.</p>'}<footer>${FICHAS.length} ficha${FICHAS.length===1?'':'s'}</footer>`;
+  main.innerHTML=`${FICHAS.length?areaGrid():'<p class="empty">Todavía no hay fichas. Se irán añadiendo a partir de los PDF de las guías.</p>'}
+  ${rec.length?`<h2 class="k">Recientes</h2><div class="ex">${rec.map(f=>`<button data-f="${f.id}">${esc(f.titulo)}</button>`).join('')}</div>`:''}<footer>${FICHAS.length} ficha${FICHAS.length===1?'':'s'}</footer>`;
 }
 function route(){const id=location.hash.slice(1);const f=FICHAS.find(x=>x.id===id);if(id.startsWith('area-')&&!f){showArea(id.slice(5),false);return}if(f){if(cur!==f)showFicha(f)}else if(q.value.trim())showSearch();else showHome()}
 /* --- eventos --- */
+main.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('ar'))d.open?OPEN.add(d.dataset.a):OPEN.delete(d.dataset.a)},true);
 let tm;q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{fromArea=null;if(cur||root.classList.contains('ficha-open')){cur=null;root.classList.remove('ficha-open');history.pushState(null,'',location.pathname)}showSearch()},120)});
 q.addEventListener('keydown',e=>{if(e.key==='Enter'){const b=main.querySelector('.hit,.card');if(b)b.click();q.blur()}if(e.key==='Escape'){q.value='';showSearch()}});
 $('#clr').onclick=()=>{q.value='';q.focus();showSearch()};
