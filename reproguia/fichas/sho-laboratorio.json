@@ -1,0 +1,52 @@
+{
+"id": "sho-laboratorio",
+"titulo": "Laboratorio",
+"subtitulo": "",
+"fuente": "",
+"area": "Síndrome de Hiperestimulación Ovárica",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Laboratorio.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Laboratorio.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ul",
+"items": [
+{
+"x": "Hto > 45%"
+},
+{
+"x": "Leucocitosis > 15.000"
+},
+{
+"x": "Aumento de enzimas hepáticas"
+},
+{
+"x": "Na < 135"
+},
+{
+"x": "K > 5"
+},
+{
+"x": "Hipoalbuminemia < 30"
+},
+{
+"x": "Cr > 1,2"
+},
+{
+"x": "ClCr < 50 mL/min"
+}
+]
+}
+],
+"orden": 4
+}

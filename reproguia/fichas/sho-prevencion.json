@@ -1,0 +1,82 @@
+{
+"id": "sho-prevencion",
+"titulo": "Prevención",
+"subtitulo": "",
+"fuente": "",
+"area": "Síndrome de Hiperestimulación Ovárica",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Prevención.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Prevención.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Estimulación ovárica con **bajas dosis de gonadotropinas**\nAconsejable empezar con ==150 UI de FSH=="
+},
+{
+"x": "**Protocolo con agonista de GnRH**\nPreviene el SHO en pacientes con SOP. Similares tasas de gestación pero con menos días de estimulación, menos dosis de FSH y menor nivel de E2 el día de la hCG"
+},
+{
+"x": "**Inducción** de la maduración ovocitaria con **agonistas GnRH (triptorelina 0,2mg)**\nPor el efecto _flare up_ de los agonistas: aumenta FHS y LH a las 24-36h"
+},
+{
+"x": "**Agonistas de la dopamina (cabergolina)**\nLa dopamina y sus agonistas pueden revertir el aumento de la permeabilidad vascular propio del SHO por la inhibición de la fosforilación del receptor 2 del VEGF\nCabergolina 0,5 mg desde el día de inducción de la ovulación y durante los 8 días posteriores.\nAyuda a evitar el SHO precoz (50% de los casos) pero no el tardío."
+},
+{
+"x": "**Análogos antagonistas de GnRH durante la fase lútea**\nPrevienen el SHO por la luteólisis en fase lútea, el bloqueo de la esteroidogénesis y la disminución en la producción de VEGF.\nDar cetrorelix 0,25mg/24h desde el día de la recuperación de ovocitos"
+},
+{
+"x": "**Cancelación del ciclo**\nSuspender gonadotropinas y no administrar hCG\nLa concepción es posible ya que puede ovular hasta 11 días después de forma espontánea y desarrollar SHO tardío, advertir a las parejas y USAR PRESERVATIVO."
+},
+{
+"x": "**Criopreservación de embriones**\nTransferir en ciclo posterior"
+},
+{
+"x": "**Coasting**\n++Suspender las gonadotropinas manteniendo los agonistas++ hasta que los valores de E2 caigan a niveles seguros.\nLos folículos tienen distinta sensibilidad a la FSH: a mayor tamaño, menor dependencia de FSH.\nCon el coasting se produce la apoptosis y atresia de las células de la granulosa de los folículos medianos y pequeños, disminuye la producción de mediadores vasoactivos y la incidencia de SHO.",
+"sub": [
+{
+"x": "++Indicaciones:++",
+"sub": [
+"E2 > 4500 pg/mL",
+"Producción de E2 > 150 pg/mL por cada folículo de 16-18 mm",
+"15-30 folículos maduros (16-18 mm)"
+],
+"sty": "circle"
+},
+"Mantener el coasting hasta E2 < 3500 pg/mL sin sobrepasar 3 días.\nEs conveniente plantearse le coasting antes de alcanzar estos niveles de E2, cuando sobrepasa los 3000 pg/mL y faltan días para realizar la extracción de ovocitos.",
+{
+"x": "++Fracaso:++",
+"sub": [
+{
+"x": "E2 > 6500 pg/mL"
+},
+{
+"x": "> 30 folículos maduros"
+},
+{
+"x": "Coasting > 3 días"
+}
+],
+"sty": "circle"
+},
+"→ CANCELAR EL CICLO",
+"Un coasting prolongado se asocia a menores tasas de fecundación e implantación."
+],
+"sty": "none"
+}
+]
+}
+],
+"orden": 5
+}

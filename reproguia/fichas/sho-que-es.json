@@ -1,0 +1,121 @@
+{
+"id": "sho-que-es",
+"titulo": "Qué es",
+"subtitulo": "",
+"fuente": "",
+"area": "Síndrome de Hiperestimulación Ovárica",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Qué es.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Qué es.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Complicación durante la fase lútea en la que después de una respuesta alta a la estimulación, se presenta crecimiento ovárico persistente y prolongado asociado a la acumulación de líquido en las cavidades cubiertas por mesotelio.\nSe presenta casi siempre tras la **administración de hCG**, pero también en casos de aumento de hCG endógeno:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Gestación espontánea: embarazo múltiple y SOP"
+},
+{
+"x": "Casos familiares de SHO espontáneo gestacional recurrente"
+},
+{
+"x": "Enfermedad trofoblástica gestacional"
+},
+{
+"x": "Mutaciones en el receptor FSH"
+},
+{
+"x": "Hipotiroidismo"
+},
+{
+"x": "Adenomas hipofisarios"
+},
+{
+"x": "SHO fetal"
+}
+]
+},
+{
+"t": "p",
+"x": "DIAGNÓSTICO: clínica + ECO + laboratorio"
+},
+{
+"t": "p",
+"x": "++SHO temprano++: de 2 a 9 días tras hCG\n++SHO tardío++: desde el 10º día de hCG. Se relaciona con la gestación, depende de la hCG endógena producida por el sincitiotrofoblasto."
+},
+{
+"t": "h2",
+"x": "TIPOS"
+},
+{
+"t": "p",
+"x": "SHO leve: distensión abdominal + sintomatología digestiva leve\nSHO moderado: lo anterior + ascitis\nSHO grave: ovarios >12cm + ascitis a tensión + alteraciones analíticas\nSHO crítico: ascitis + hidrotórax + derrame pleural + alt analíticas"
+},
+{
+"t": "h2",
+"x": "FACTORES DE RIESGO"
+},
+{
+"t": "p",
+"x": "Primarios:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "SOP"
+},
+{
+"x": "RFA alto (>24)"
+},
+{
+"x": "Mujeres jóvenes"
+},
+{
+"x": "SHO previo"
+},
+{
+"x": "AMH alta (>3.36)"
+},
+{
+"x": "Bajo IMC"
+}
+]
+},
+{
+"t": "p",
+"x": "Secundarios"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Estimulación ovárica: sospechar alto riesgo de SHO en",
+"sub": [
+"Rápido ascenso de E2",
+"E2 sérico > 2500 pg/mL",
+"> 15 FA de 14 mm o > 14 FA de > 11 mm el día de la hCG"
+],
+"sty": "circle"
+},
+{
+"x": "Gestación: SHO tardío y severo"
+}
+]
+}
+],
+"orden": 1
+}

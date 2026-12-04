@@ -1,0 +1,84 @@
+{
+"id": "sho-tratamiento",
+"titulo": "Tratamiento",
+"subtitulo": "",
+"fuente": "",
+"area": "Síndrome de Hiperestimulación Ovárica",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Tratamiento.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Tratamiento.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "SHO LEVE-MODERADO"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Restringir ejercicio físico (riesgo de torsión ovárica), pero NO reposo absoluto (hay hemoconcentración = riesgo de TEV)"
+},
+{
+"x": "Hidratación oral (1 litro líquido isotónico)"
+},
+{
+"x": "Analgésicos y antieméticos.\nEVITAR AINES (daño FR)"
+},
+{
+"x": "Vigilancia: signos de gravedad --> aumento de peso, disminución de diuresis, inapetencia, disnea, ascitis..."
+},
+{
+"x": "Monitorización: hemograma, función renal y hepática. Control de bHCG"
+}
+]
+},
+{
+"t": "h2",
+"x": "SHO GRAVE: HOSPITALIZAR"
+},
+{
+"t": "p",
+"x": "Objetivo: reponer el volumen intravascular perdido, intentando recuperar los líquidos desde el 3er espacio a los capilares sanguíneos.\nMonitorizar:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Constantes vitales"
+},
+{
+"x": "Peso diario"
+},
+{
+"x": "Examen clínico diario, evitar tacto bimanual (riesgo de rotura de quistes)"
+},
+{
+"x": "Perímetro abdominal diario"
+},
+{
+"x": "Balance hídrico diario"
+},
+{
+"x": "ECO abd/TV"
+},
+{
+"x": "Rx tórax y ECO cardio"
+},
+{
+"x": "Hemograma y bioquímica"
+}
+]
+}
+],
+"orden": 6
+}

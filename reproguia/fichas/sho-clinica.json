@@ -1,0 +1,50 @@
+{
+"id": "sho-clinica",
+"titulo": "Clínica",
+"subtitulo": "",
+"fuente": "",
+"area": "Síndrome de Hiperestimulación Ovárica",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Clínica.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Clínica.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "A las 48h de administrar hCG: náuseas, vómitos, dolor y distensión abdominal\nAumenta la permeabilidad vascular por aumento del VEGF\nEn ausencia de gestación: mejoría esperable en 48-72h y desaparece con la menstruación\nExploración física:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Aumento del perímetro abdominal"
+},
+{
+"x": "Dificultad respiratoria"
+},
+{
+"x": "Deshidratación"
+},
+{
+"x": "Edema en MMII"
+},
+{
+"x": "Oliguria"
+},
+{
+"x": "Aumento de peso"
+}
+]
+}
+],
+"orden": 2
+}

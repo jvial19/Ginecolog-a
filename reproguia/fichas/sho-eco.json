@@ -1,0 +1,38 @@
+{
+"id": "sho-eco",
+"titulo": "ECO",
+"subtitulo": "",
+"fuente": "",
+"area": "Síndrome de Hiperestimulación Ovárica",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "ECO.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (ECO.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Aumento del tamaño ovárico con múltiples cuerpos lúteos\nAscitis:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "En ECO TV: área total de líquido en pelvis mayor o igual a 9cm2 (suma de todos los bolsillos de líquido peritoneal)"
+},
+{
+"x": "En ECO abdominal: líquido entre asas, espacios retrohepático, hepatorrenal, y esplenorrenal, y en gotieras parietocólicas."
+}
+]
+}
+],
+"orden": 3
+}
