@@ -1,0 +1,34 @@
+{
+"id": "doble-trigger",
+"titulo": "Doble trigger",
+"subtitulo": "",
+"fuente": "",
+"area": "Fármacos",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Doble trigger.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Doble trigger.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Trigger combinado"
+},
+{
+"t": "p",
+"x": "La sustitución de hCG por agonistas de la GnRH como desencadenante para pacientes con alta respuesta ha minimizado el riesgo de SHO, pero la tasa de embarazo se vio afectada negativamente. Para rescatar la fase lútea, se implementaron diversas estrategias como suplementar con mayores dosis de progesterona o con estrógenos, o la adición de dosis reducidas de hCG para el trigger o de forma intermitente. Hoy en día dados los excelentes resultados de la vitrificación embrionaria no parece necesario obligar a trasferir tras desencadenar ovulación con bolo de GnRH."
+},
+{
+"t": "p",
+"x": "De aquí surgió el concepto de “desencadenante dual” con agonistas de la GnRH y hCG. Se ha publicado que el uso del trigger combinado mejora el número de ovocitos maduros y la proporción de ovocitos obtenidos en relación a los folículos existentes, mejorando por tanto el número total de ovocitos maduros recuperados. También se ha descrito tanto en normo como en baja respuesta una mejoría en tasas de implantación, embarazo y RN (_Lin et al 2019)._"
+}
+]
+}

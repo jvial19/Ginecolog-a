@@ -1,0 +1,90 @@
+{
+"id": "dosis-de-gonadotropinas",
+"titulo": "Dosis de gonadotropinas",
+"subtitulo": "",
+"fuente": "",
+"area": "Fármacos",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Dosis de gonadotropinas.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Dosis de gonadotropinas.pdf)."
+}
+],
+"bloques": [
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [],
+"rows": [
+[
+"_**NORMORRESPONDEDORA**_",
+"RFA entre 5 y 10 en cada ovario\nNiveles de AMH entre 1 y 3 ng/mL"
+],
+[
+"_**HIPERRESPONDEDORA**_",
+"RFA superior a 10-14 en cada ovario\nAMH > 3 ng/mL"
+],
+[
+"_**HIPORRESPONDEDORA**_",
+"Edad > 39 años\nFactores de riesgo de baja reserva (endometriosis, cirugía ovárica previa, tratamiento gonadotóxico previo…)\nAntecedente de ciclo previo con menos de 4 ovocitos\nRFA 5-7 entre los dos ovarios\nAMH< 0,5-1 ng/mL"
+]
+]
+},
+{
+"t": "p",
+"x": "_**Tabla 2.**- Clasificación de las pacientes según marcadores de reserva ovárica y su posible respuesta a la estimulación_",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "También la respuesta a un ciclo previo resulta de gran utilidad para predecir una segunda respuesta a la estimulación."
+},
+{
+"t": "p",
+"x": "Las recomendaciones en la última guía ESHRE de estimulación ovárica estiman:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Dosis inicial de estimulación en un ciclo estándar de una mujer joven, normorrespondedora. sin factores de riesgo, suele ser 150-225 UI diarias en un protocolo de antagonista de la GnRH. En caso de que existan situaciones especiales como ovario políquístico, endometriosis o ciclos anteriores de FIV modificaremos esa dosis o la complementaremos con otras hormonas si es necesario."
+},
+{
+"x": "En pacientes con sospecha de hiperrespuesta las dosis habituales no superan las 150 UI/día en protocolo antagonista."
+},
+{
+"x": "En pacientes con sospecha de baja respuesta, la dosis más recomendada es 150-300 UI al día en protocolo agonistas o antagonistas de la GnRH. En esta guía no recomiendan dosis >300UI/día en bajas respondedoras, pero tampoco dosis inferiores a 150 UI/día, ya que estudios de 300UI/día frente a 150UI/día han demostrado similares tasas de embarazo, pero menos ovocitos (y por tanto menor tasa de RN acumulada)."
+}
+]
+},
+{
+"t": "h2",
+"x": "Generalidades:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++Dosis única universal para todas las pacientes (_one-fits-all_):++ Se trataría de administrar 150 UI de FSH a todas que vayan a realizar FIV."
+},
+{
+"x": "++Dosis personalizada en función del peso de la paciente y su reserva folicular ovárica:++ su uso solo está optimizado para la rFSH (folitropina delta-Rekovelle)."
+},
+{
+"x": "++Dosis máximas:++ el objetivo sería obtener la máxima estimulación posible.\nLa dosis se sitúa entre 225-300 UI de FSH."
+},
+{
+"x": "++Estimulación suave:++ se trata de utilizar fármacos VO que aumentan la secreción de FSH endógena con la asociación o no de FSH exógena en dosis bajas."
+}
+]
+}
+]
+}

@@ -1,0 +1,945 @@
+{
+"id": "farmacologia-en-reproduccion",
+"titulo": "Farmacología en Reproducción",
+"subtitulo": "",
+"fuente": "",
+"area": "Fármacos",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Farmacología en Reproducción.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Farmacología en Reproducción.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "HORMONA FOLICULOESTIMULANTE O FOLITROPINA"
+},
+{
+"t": "p",
+"x": "La FSH suministrada al inicio del ciclo, en la fase folicular temprana, actúa sobre la cohorte de folículos reclutados en los últimos días de la fase lútea anterior, permitiendo la selección de un número mayor de folículos que puedan actuar como dominantes."
+},
+{
+"t": "p",
+"x": "→ La FSH, por lo tanto, controla la maduración folicular, pero además interviene en procesos como el desarrollo de la cavidad antral, la inducción del desarrollo de receptores de LH y la activación de enzimas que van a participar en la síntesis de progesterona.",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "++TIPOS DE FSH:++"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "FSH recombinantes (rFSH)"
+},
+{
+"x": "FSH urinarias (uFSH)"
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**Dosis de FSH en la estimulación ovárica para FIV\n150-300 UI diarias**"
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-1.** Tipos de folitropinas comercializadas",
+"head": [
+"",
+"",
+"Plumas",
+"Viales de administración/solución inyectable"
+],
+"rows": [
+[
+"**FSH recombinantes**",
+"**FSH con folitropina alfa**",
+"Gonal-f 300, Gonal-f 450, Gonal-f 900 (Merck)",
+"Gonal-f 75 (envase de 1 y 10), Gonal-f 1050 (Merck)"
+],
+[
+"",
+"",
+"Pergoveris 300, Pergoveris 450, Pergoveris 900 (Merck) (FSH:LH 2:1)",
+"Pergoveris 150 (envase de 3, 5 y 10) (Merck)"
+],
+[
+"",
+"**Biosimilares de la folitropina alfa**",
+"Ovaleap 300, Ovaleap 450, Ovaleap 900 (Theramex)\nBemfola 75, Bemfola 150, Bemfola 225, Bemfola 300 y Bemfola 450 (Finox Biothech)",
+""
+],
+[
+"",
+"**FSH con folitropina beta**",
+"Puregon 300, Puregon 600, Puregon 900 (MSD)",
+""
+],
+[
+"",
+"**FSH con folitropina delta**",
+"Rekovelle 12 µg, Rekovelle 36 µg, Rekovelle 72 µg (Ferring)",
+""
+],
+[
+"**FSH urinarias**",
+"**Urofolitropina** (folitropina altamente purificada)",
+"",
+"Fostipur 75 (envase de 1 y 10), Fostipur 150 (envase de 10), Fostipur kit 150 (envase de 1 y 10), Fostipur kit 225 (envase de 1 y 10), Fostipur kit 300 (envase de 1 y 10) (Angelini)"
+]
+]
+},
+{
+"t": "p",
+"x": "FSH: hormona foliculoestimulante o folitropina (del inglés, _follicle-stimulating hormone_); LH: hormona luteinizante o lutropina (del inglés, _luteinizing hormone_).",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "FSH con folitropina delta → (única con dosis personalizada) →",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "Se determinará la dosis diaria individual de acuerdo con los valores de AMH (de los últimos 12 meses) en sangre de la paciente y con su peso corporal. Existe una calculadora de dosis de Rekovelle para uso exclusivo por profesionales:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "AMH < 15 pmol/L: 12 µg/día, independientemente del peso corporal."
+},
+{
+"x": "AMH ≥ 15 pmol/L: la dosis que se debe administrar es de 0,19 a 0,10 µg/kg al día, en función del valor de la AMH."
+}
+]
+},
+{
+"t": "p",
+"x": "Dosis de equivalencia:\nRekovelle 10 µg = 150 UI al día de folitropina alfa.\nRekovelle 12 µg = 225 UI"
+},
+{
+"t": "h2",
+"x": "CORIFOLITROPINA ALFA"
+},
+{
+"t": "p",
+"x": "Es un **agonista de la FSH** inyectable de absorción más lenta y una semivida más prolongada, y por lo tanto requiere una dosificación menos frecuente."
+},
+{
+"t": "p",
+"x": "_Indicaciones_"
+},
+{
+"t": "p",
+"x": "Estimulación multifolicular en mujeres normorrespondedoras sometidas a estimulación ovárica controlada. Puede usarse de forma segura en protocolos con agonistas de la GnRH en normorrespondedoras y bajas respondedoras. Por ejemplo para pacientes en programas de donación de ovocitos, simplificando el proceso y mejorando la adherencia al tratamiento."
+},
+{
+"t": "p",
+"x": "La acción de una inyección de corifolitropina no es menos eficaz que la administración durante 7 días de FSH, y que el promedio de duración del ciclo en las pacientes tratadas con ella es de 9 días antes de desencadenar la ovulación."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-2.** Dosificación de corifolitropina según la ficha técnica de Elonva®",
+"head": [
+"Corifolitropina",
+"Peso y edad"
+],
+"rows": [
+[
+"Elonva 100 µg (MSD)",
+"Peso ≤ 60 kg y edad < 36 años"
+],
+[
+"Elonva 150 µg (MSD)",
+"• Peso > 60 kg\n• Edad ≥ 36 años y peso < 60 kg\n(No hay estudios en > 36 años y peso < 50 kg)"
+]
+]
+},
+{
+"t": "p",
+"x": "→",
+"c": "flecha"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Día 1:** Inyección única de Elonva."
+},
+{
+"x": "**Día 5-6:** Iniciar la administración del antagonista de GnRH según la respuesta ovárica, determinada por el número y tamaño de los folículos y/o niveles plasmáticos de estradiol."
+},
+{
+"x": "**Día 6-8:** se puede continuar el tratamiento diario con inyecciones de hormona rFSH hasta que se alcancen los criterios para desencadenar la maduración final de los ovocitos (3 folículos ≥ 17mm). La dosis de rFSH dependerá de la respuesta ovárica, pero en general se aconseja 150 UI/24 h. Dependiendo de la respuesta ovárica puede omitirse la administración de la dosis de rFSH el día de administración de hCG. Generalmente, de promedio, se logra un desarrollo folicular adecuado al noveno día de tratamiento (rango de 6 a 18 días)."
+}
+]
+},
+{
+"t": "p",
+"x": "*Tan pronto como se observe la existencia de 3 folículos ≥17mm, se administrará el mismo día o el día siguiente, una única inyección de 5000 hasta 10000 UI de hCG para inducir la maduración final de los ovocitos."
+},
+{
+"t": "h2",
+"x": "HORMONA LUTEINIZANTE O LUTROPINA"
+},
+{
+"t": "p",
+"x": "★ _!!**\"TRIGGER\"**!!_ _!!(Requeriría altas dosis, no viable actualmente)!!_"
+},
+{
+"t": "p",
+"x": "Debate en cuanto a su uso junto a FSH."
+},
+{
+"t": "p",
+"x": "_Indicaciones_"
+},
+{
+"t": "p",
+"x": "Existe consenso de que no hay evidencia de que la suplementación con rLH sea beneficiosa en las mujeres normorrespondedoras jóvenes (<35 años)."
+},
+{
+"t": "p",
+"x": "**Se debe utilizar** en administración concomitante con FSH para la estimulación ovárica controlada en pacientes con déficit importante de LH (hipogonadismo hipogonadotropo y disfunción hipotalamohipofisaria grave)."
+},
+{
+"t": "p",
+"x": "→ La LH en estas pacientes promueve la síntesis de estradiol por el folículo preovulatorio, dando lugar a un crecimiento endometrial adecuado y a la luteinización posterior del folículo, con lo que se generan adecuados niveles de progesterona en la fase lútea.",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "**La dosis necesaria de rLH** que se debe añadir a 150 UI/día de rFSH para conseguir al menos un folículo de 17mm con niveles adecuados de estradiol y progesterona es de 75 UI/día, aunque pueden existir variaciones interindividuales.",
+"c": "flecha"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-3.** Preparados comerciales con hormona luteinizante recombinante",
+"head": [
+"Preparado",
+"Plumas",
+"Viales para administración"
+],
+"rows": [
+[
+"Luveris",
+"",
+"Luveris 75\n(envase de 1, 3 y 10) (Merck)"
+],
+[
+"Pergoveris\n(FSH:LH 2:1)",
+"Pergoveris 300,\nPergoveris 450,\nPergoveris 900 (Merck)",
+"Pergoveris 150\n(envase de 3, 5 y 10) (Merck)"
+]
+]
+},
+{
+"t": "p",
+"x": "FSH: hormona foliculoestimulante o folitropina (del inglés, _follicle-stimulating hormone_); LH: hormona luteinizante o lutropina (del inglés, _luteinizing hormone_).",
+"c": "flecha"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**SUPLEMENTACIÓN CON LH EN CICLOS DE FIV**",
+"head": [
+"_NO NECESARIA_",
+"_NECESARIA_",
+"_BENEFICIOSA_"
+],
+"rows": [
+[
+"Pacientes jóvenes normorrespondedoras en ciclos con antagonistas",
+"Pacientes con supresión hipofisaria profunda (ejemplo: tratamiento anticonceptivo de larga duración)",
+"Pacientes de moderado-buen pronóstico con respuesta inferior a la esperada en algún ciclo previo de FIV con FSH sola (hiporrespondedoras)"
+],
+[
+"",
+"Pacientes con hipogonadismo hipogonadotropo",
+"Pacientes normorrespondedoras que presentan una respuesta inicial inadecuada a la estimulación solo con FSH"
+],
+[
+"",
+"",
+"Pacientes con sospecha de baja respuesta"
+]
+]
+},
+{
+"t": "p",
+"x": "_**Tabla 1**.- Suplementación con LH en ciclos de EOC para FIV. Resumen metanálisis_",
+"c": "flecha"
+},
+{
+"t": "h2",
+"x": "GONADOTROPINA MENOPÁUSICA O MENOTROPINA (hMG)"
+},
+{
+"t": "p",
+"x": "La hMG es una hormona natural presente en la orina de mujeres menopáusicas con actividad FSH y LH, debido a la presencia de la hCG.\nLa menotropina es un extracto purificado de esta hormona y contiene **actividad FSH y LH** en una proporción 1:1."
+},
+{
+"t": "p",
+"x": "Las concentraciones máximas de FSH se alcanzan aproximadamente a las 7 horas de su administración y su semivida de eliminación es de 30 horas (+/- 11 horas)."
+},
+{
+"t": "p",
+"x": "_Indicaciones_"
+},
+{
+"t": "p",
+"x": "Crecimiento folicular múltiple. Se puede emplear en mujeres con déficit importante de FSH-LH."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-4.** Preparados comerciales con gonadotropina menopáusica humana o menotropina",
+"head": [
+"Preparado",
+"Viales de administración",
+"Solución inyectable"
+],
+"rows": [
+[
+"Menopur",
+"Menopur 75\n(envase de 5 y de 10) (Ferring)",
+"Menopur 600,\nMenopur 1.200\n(Ferring)"
+],
+[
+"Meriofert kit",
+"Meriofert kit 75\n(envase de 1 y 10),\nMeriofert kit 150\n(envase de 1 y 10) (Angelini)",
+""
+],
+[
+"HMG lepori",
+"HMG lepori 75\n(envase de 1 y 10) (Angelini)",
+""
+]
+]
+},
+{
+"t": "h2",
+"x": "ANTIESTRÓGENOS (CC) (a nivel central)"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**Omifin** (50mg/comprimido)\n**Clomifeno Casen** (25mg/comprimido)"
+}
+]
+},
+{
+"t": "p",
+"x": "→",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "★ ++!!**Efectos secundarios:**!!++\nPosibles síntomas visuales (visión doble o borrosa, escotomas, sensibilidad lumínica), que, aunque transitorios, alertan y obligan a retirar el tratamiento, ya que se han descrito casos aislados de **neuropatía óptica** con este fármaco."
+},
+{
+"t": "p",
+"x": "Se unen a los receptores estrogénicos con una elevada afinidad, pero no inducen la activación nuclear responsable de los efectos biológicos de los estrógenos (mayor efecto antagonista).\nMediante esta unión, se **anula la retroalimentación negativa** provocada por el aumento fisiológico de los niveles **estrogénicos** endógenos:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Aumento de secreción de GnRH y posterior liberación de FSH y LH."
+},
+{
+"x": "La acción conjunta de FSH y LH estimula el desarrollo y maduración folicular, y la ovulación."
+}
+]
+},
+{
+"t": "p",
+"x": "*Para ser efectivo, requiere el **adecuado funcionamiento del eje hipotálamo-hipofisario** y niveles mínimos de estradiol. Por tanto, ++no se podrá utilizar en el hipogonadismo hipogonadotropo o FOP++."
+},
+{
+"t": "p",
+"x": "++A nivel endometrial++ -> acción antagonista estrogénica (endometrios más finos). Cuando esto ocurre, se recomienda la asociación de estrógenos orales o transdérmicos, o bien asociar gonadotropinas.\n++A nivel cervical++ -> reduce la cantidad de moco y su calidad (menos filante).\n++A nivel anexial++ -> disminución de síntesis de progesterona dependiente de la dosis."
+},
+{
+"t": "p",
+"x": "_Posología_"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Inicio: 50mg/24 horas VO entre 2º y 5º día:",
+"sub": [
+"Se puede incrementar la dosis hasta 250mg/24h durante 5 días.",
+"Dosis más efectiva: 100-150 mg/24h (++dosis habitual 100mg/24h++)"
+]
+}
+]
+},
+{
+"t": "p",
+"x": "_Indicaciones_"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Inducción de la ovulación en mujeres estériles con anovulación de tipo II de la OMS (oligomenorrea):",
+"sub": [
+"La ovulación suele producirse 5-10 días después de última dosis.",
+"Si tras 4-6 ciclos ovulatorios con CC no se ha conseguido la gestación, se recomienda cambiar de tratamiento."
+]
+},
+{
+"x": "Estimulación de la ovulación para FIV/ICSI + Gonadotropinas:",
+"sub": [
+{
+"x": "CC solo o en combinación.",
+"sub": [
+"El uso de CC + hMG en aquellas pacientes con baja reserva ovárica permite reducir la dosis de gonadotropinas empleadas, consiguiendo unas tasas de gestación similares."
+]
+}
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "INHIBIDORES DE LA AROMATASA (antiestrogénicos a nivel periférico)"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**Femara** (2,5 mg/comprimido)"
+}
+]
+},
+{
+"t": "p",
+"x": "Aromatasa -> su principal función es catalizar la conversión de androstenodiona y testosterona a estrona y estradiol, respectivamente."
+},
+{
+"t": "p",
+"x": "Los IA, al disminuir la producción de estrógenos y sus niveles circulantes, mediante un efecto de retroalimentación negativa sobre la hipófisis, se va a desencadenar una **hiperproducción de FSH**, la cual estimula el reclutamiento y desarrollo folicular. Además, la FSH se libera de un modo diferente al cc, con lo que es más frecuente la respuesta monofolicular. ++Es necesario añadir FSH exógena para conseguir una ovulación múltiple++."
+},
+{
+"t": "p",
+"x": "La inhibición de la conversión de andrógenos a estrógenos conlleva una **acumulación intraovárica de andrógenos**. Este **microambiente androgénico** puede **potenciar la sensibilidad folicular a la FSH**, lo que es de interés en mujeres con baja respuesta, dado que se ha relacionado una reducción significativa de los andrógenos foliculares con el envejecimiento ovárico, y en algunos estudios se ha demostrado que el pretratamiento con andrógenos mejora la respuesta folicular."
+},
+{
+"t": "p",
+"x": "Reducción de la secreción estrogénica por parte de las células de la granulosa -> Minimiza el riesgo en la estimulación ovárica de mujeres con **cánceres hormonodependientes**.\n**Endometriosis** -> mejora de la receptividad endometrial por su efecto sobre el endometrio eutópico y ectópico, donde la aromatasa también se expresa, pero de forma aberrante."
+},
+{
+"t": "p",
+"x": "_Posología_"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Inicio: 2.5 mg/24h VO entre el 3º y 5º día.",
+"sub": [
+"Si se consigue ovulación pero no hay embarazo, siguiente ciclo igual dosis.",
+"En caso de no conseguir ovulación, aumentar a 5 mg/24 horas (Máx. 7.5mg)"
+]
+}
+]
+},
+{
+"t": "p",
+"x": "_Indicaciones_"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++Inducción de ovulación++ en pacientes con niveles de estrógenos normales o elevados; de primera elección en SOP."
+},
+{
+"x": "++Terapia adyuvante en hiperestimulación ovárica++ controlada para FIV en mujeres con respuesta normal o baja."
+},
+{
+"x": "++Preservación de la fertilidad++ en pacientes con diagnóstico de cáncer estrógeno-dependiente, especialmente de mama o endometrio."
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-5.** Farmacología de los antiestrógenos y los inhibidores de la aromatasa",
+"head": [
+"",
+"Citrato de clomifeno",
+"Letrozol",
+"Anastrozol"
+],
+"rows": [
+[
+"**Presentación**",
+"Comprimidos de 50 mg",
+"Comprimidos de 2,5 mg",
+"Comprimidos de 1 mg"
+],
+[
+"**Vía de administración**",
+"Oral. En dosis de 50-100 mg/día entre el 2º y el 5º día del ciclo durante 5 días",
+"Oral. En dosis de 2,5-5 mg/día comenzando el 3º-7º día del ciclo",
+"Oral. En dosis de 1 mg/día según la indicación"
+],
+[
+"**Nombre comercial**",
+"Omifin",
+"Femara",
+"Arimidex"
+],
+[
+"**Mecanismo de acción**",
+"Antiestrógeno a nivel de los receptores hipotalámicos",
+"Inhibidor de la aromatasa en la biosíntesis de estrógenos",
+"Inhibidor de la aromatasa en la biosíntesis de estrógenos"
+],
+[
+"**Concentración máxima**",
+"4-5 horas",
+"1 hora en ayunas, 2 horas con las comidas",
+"2 horas"
+],
+[
+"**Semivida**",
+"5-7 días",
+"2 días",
+"2 días"
+],
+[
+"**Biodisponibilidad**",
+"",
+"99 %",
+"> 80 %"
+],
+[
+"**Efectos secundarios**",
+"Sofocos, síntomas visuales (2 %), molestias pélvicas, empeoramiento del moco cervical, riesgo de gestación múltiple",
+"Muy frecuentes: sofocos, artralgias, sudoración. Frecuentes: cefaleas, mareos, depresión, anorexia o aumento del apetito, alteraciones gastrointestinales",
+"Poco frecuentes (10-30 %): debilidad, sofocos, cefalea, artralgias, cambios de humor, náuseas, vómitos. Graves: dolor torácico, dificultad respiratoria o hinchazón de los miembros inferiores"
+],
+[
+"**Ventajas**",
+"",
+"Desarrollo monofolicular, menores niveles de estradiol",
+""
+]
+]
+},
+{
+"t": "h2",
+"x": "DESENCADENANTES DE LA OVULACIÓN. MADURACIÓN FINAL."
+},
+{
+"t": "p",
+"x": "_(Imitan el pico de LH que se produce de forma fisiológica, su administración en un momento determinado permite programar la IA o el momento exacto en el que se debe realizar la punción)_"
+},
+{
+"t": "p",
+"x": "★ _!!**\"TRIGGER\"**!!_"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 27-2.** Fármacos para inhibir el pico de hormona luteinizante",
+"head": [
+"",
+"Diario",
+"Depot"
+],
+"rows": [
+[
+"Agonistas de la GnRH",
+"Procrin s.c.\nDecapeptyl diario\nSynarel",
+"Decapeptyl 3,75 mg\nGinecrin\nGonapeptyl"
+],
+[
+"Antagonistas de la GnRH",
+"Orgalutran\nCetrotide",
+""
+],
+[
+"Gestágenos",
+"Progevera\nUtrogestan\nProgeffik",
+""
+]
+]
+},
+{
+"t": "p",
+"x": "GnRH: hormona liberadora de gonadotropinas (del inglés, _gonadotropin-releasing hormone_); s.c.: subcutáneo.",
+"c": "flecha"
+},
+{
+"t": "h3",
+"x": "→ GONADOTROPINA CORIÓNICA HUMANA (hCG)"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Ovitrelle** 250 µg (6500 UI) sc"
+},
+{
+"x": "**HCG-Lepori** (5000-1000 UI) IM/sc"
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "ul",
+"items": [
+{
+"x": "Vida media de 24 horas."
+},
+{
+"x": "Su vía de acción es a través de los receptores para la LH."
+},
+{
+"x": "Se aconseja su administración a partir de 17-20mm de diámetro folicular o bien los niveles séricos de Estradiol sean de 150-200 pg/mL."
+}
+]
+}
+]
+},
+{
+"t": "h3",
+"x": "→ AGONISTAS DE LA HORMONA LIBERADORA DE GONADOTROPINAS (GnRH)"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "ul",
+"items": [
+{
+"x": "Reducción significativa del SHO."
+},
+{
+"x": "Acorta la duración de la fase lútea (4-6 días), reduce el volumen ovárico y disminuye rápidamente los niveles de estradiol en sangre."
+},
+{
+"x": "Mayor desventaja -> Menor tasa de embarazo evolutivo (posible fase lútea insuficiente)"
+}
+]
+}
+]
+},
+{
+"t": "p",
+"x": "↓",
+"c": "flecha"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Su administración produce un incremento inicial de la secreción de FSH y LH por la activación de receptores de la GnRH, _**fenómeno flareup**_."
+},
+{
+"x": "Vía SC: pocas variaciones individuales. Absorción lenta."
+},
+{
+"x": "Vía IM y formas depot SC:",
+"sub": [
+"Mantienen supresión hipofisaria prolongada por medio de una dosis única. Su administración se sigue de un descenso más o menos rápido de la concentración de GnRH.",
+"En repro, se utilizan para la preparación endometrial en casos de **transferencia embrionaria en ciclo sustituido** y **no suelen emplearse en protocolos de estimulación ovárica**."
+]
+}
+]
+},
+{
+"t": "p",
+"x": "_Uso en reproducción:_"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++Protocolo largo:++ se inicia en la fase lútea del ciclo previo (día 20-22); el objetivo es provocar una supresión ovárica y comenzar luego la estimulación mediante la administración de gonadotropinas."
+},
+{
+"x": "++Protocolo corto:++ comienza en la fase folicular del ciclo de la estimulación; aprovecha el efecto _flare-up_ de los agonistas."
+},
+{
+"x": "++Protocolo ultracorto o _microflare_:++ pretende utilizar el efecto agonista y disminuir al mínimo la supresión hipofisaria; se administrará únicamente 3 días + Gonadotropinas."
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-7.** Presentaciones comerciales de los agonistas de la hormona liberadora de gonadotropinas",
+"head": [
+"Fármaco",
+"Nombre comercial",
+"Presentaciones"
+],
+"rows": [
+[
+"**Acetato de leuprorelina**",
+"Procrin®",
+"Diario: 2,8 mL. 1 vial multidosis (0,05 mg/mL-14 dosis 1 mg). SC\nMensual: 3,75 mg. 1 vial. IM\nTrimestral: 11,25 mg. 1 vial. IM\nSemestral 30 mg. 1 vial. IM"
+],
+[
+"",
+"Ginecrin depot ®",
+"Mensual: 3,75 mg. 1 vial. IM"
+],
+[
+"",
+"Eligard®",
+"Mensual: 7,5 mg. 1 vial. IM\nTrimestral: 22,5 mg. 1 vial. IM\nSemestral: 45 mg. 1 vial. IM"
+],
+[
+"**Triptorelina**",
+"Decapeptyl®",
+"Diario: 0,1 mg. 7 viales. SC\nMensual: 3,75 mg. 1 vial. IM\nTrimestral: 11,25 mg. 1 vial. IM\nSemestral: 22,5 mg. 1 vial. IM"
+],
+[
+"",
+"Gonapeptyl®",
+"Diario: 0,1 mg. 7 viales. SC\nMensual: 3,75 mg. 1 vial. IM"
+],
+[
+"**Nafarelina**",
+"Synarel®",
+"Diario: 8 mL. 200 µg pulverización. IN"
+],
+[
+"**Buserelina**",
+"Suprefact ®",
+"Diario: 5,5 mL. 2 viales multidosis (1 mg/mL). SC\nDiario. 2 pulverizadores. 100 µg pulverización. 100 dosis. IN\nBimestral: 6,3 mg. Implante SC\nTrimestral: 9,45 mg. Implante SC"
+],
+[
+"**Goserelina**",
+"Zoladex®",
+"Mensual: 3,6 mg. Implante SC\nTrimestral: 10,8 mg. Implante SC"
+]
+]
+},
+{
+"t": "p",
+"x": "IM: intramuscular; IN: intranasal; SC: subcutáneo.",
+"c": "flecha"
+},
+{
+"t": "h2",
+"x": "ANTAGONISTAS DE LA HORMONA LIBERADORA DE GONADOTROPINAS"
+},
+{
+"t": "p",
+"x": "Actúan de forma competitiva con la GnRH bloqueándola y provocando una supresión hipofisaria inmediata, en el transcurso de 1 hora, sin la aparición del fenómeno _flare-up_."
+},
+{
+"t": "p",
+"x": "No se encontraron diferencias significativas en la tasa de RN vivos, pero sí se hallaron diferencias en cuanto al número de ovocitos recuperados y de SHO grave a favor de los análogos. No obstante, en las últimas publicaciones, la probabilidad de obtener un RN vivo tras un protocolo de antagonista o agonista no es significativamente diferente."
+},
+{
+"t": "p",
+"x": "_Uso en reproducción:_"
+},
+{
+"t": "p",
+"x": "Su administración **previene de manera eficaz los picos endógenos de LH.**\n**Actualmente existe un único protocolo vigente para el uso de los antagonistas (0,25mg c/24h).**"
+},
+{
+"t": "p",
+"x": "→ Se administra alrededor del 6º día de tratamiento (equivale al 9º-10º día de ciclo) en el que ya hay una elevación de estradiol y por tanto, empieza a elevarse la LH hipofisaria. Así **++se bloquea la secreción de gonadotropinas y permite la estimulación durante el tiempo necesario para que crezcan los folículos.++**",
+"c": "flecha"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-8.** Presentaciones comerciales de los antagonistas de la hormona liberadora de gonadotropinas",
+"head": [
+"Fármaco",
+"Nombre comercial",
+"Presentaciones"
+],
+"rows": [
+[
+"Cetrorelix",
+"Cetrotide ®",
+"Diario: 0,25 mg. 1, 3 y 7 viales SC"
+],
+[
+"Ganirelix",
+"Orgalutran®\nFyremadel ®",
+"Diario: 0,25 mg. 1 y 5 viales SC\nDiario: 0,25 mg. 1 y 5 viales SC"
+]
+]
+},
+{
+"t": "p",
+"x": "SC: subcutáneo.",
+"c": "flecha"
+},
+{
+"t": "h2",
+"x": "PROGESTERONA"
+},
+{
+"t": "p",
+"x": "La progesterona natural es producida por el cuerpo lúteo y, en caso de embarazo, por el trofoblasto a partir de la 6ª-7ª semana de gestación y por la placenta. Si no embarazo, descenso de niveles y menstruación."
+},
+{
+"t": "p",
+"x": "Existen diferentes teorías para explicar la necesidad de suplementar los ciclos de estimulación ovárica con progesterona:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "La aspiración de granulosa durante la punción folicular compromete la función del cuerpo lúteo."
+},
+{
+"x": "La supresión que los agonistas de la GnRH producen a nivel de la hipófisis conduce a una inhibición mantenida de la secreción de la LH en fase lútea, disminuyendo la progesterona."
+},
+{
+"x": "En los ciclos estimulados, acortamiento de fase lútea, que podría interferir en la implantación embrionaria."
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-6.** Preparados de progesterona",
+"head": [
+"",
+"Vía vaginal",
+"Vía oral",
+"Vía intramuscular",
+"Vía subcutánea"
+],
+"rows": [
+[
+"**Preparados**",
+"Natural micronizada: Utrogestán y Progeffik\n\nGel al 8 % de 90 mg/dL: Crinone\nÓvulos de 400 mg: Cyclogest",
+"Natural micronizada\nDihidrogesterona\nAcetato de clormadinona",
+"Progesterona oleosa en dosis de 50 mg/día\nCaproato de 17-hidroxi-P4 en dosis de 341 mg por vía intramuscular",
+"Prolutex 25 mg"
+],
+[
+"**Biodisponibilidad**",
+"48 horas",
+"Absorción errática, 6 horas. Biodisponibilidad < 10 %.",
+"> 48 horas. Biodisponibilidad superior a otras vías",
+"Similar a la intramuscular"
+],
+[
+"**Efectos secundarios**",
+"Molestias locales",
+"Frecuentes: mareo y somnolencia",
+"Dolorosa, reacciones locales. Graves: dificultad respiratoria, neumonitis eosinofílica",
+"Reacciones locales"
+]
+]
+},
+{
+"t": "h2",
+"x": "TESTOSTERONA"
+},
+{
+"t": "p",
+"x": "La suplementación con testosterona como adyuvante en los ciclos de FIV se basa en facilitar la transición de folículos quiescentes a folículos con potencial de crecimiento, durante las **etapas precoces e intermedias** de la maduración folicular."
+},
+{
+"t": "p",
+"x": "**Incrementaría el número de folículos antrales y preantrales**, aumentaría el número de receptores de FSH en las células de la granulosa y favorecería, así, la respuesta ovárica a las gonadotropinas."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-10.** Preparados comerciales y posología de los andrógenos",
+"head": [
+"Andrógenos",
+"Present.",
+"Forma comercial",
+"Posología para BRO en FIV"
+],
+"rows": [
+[
+"**Testosterona**",
+"Parches",
+"Testopatch (1,2 mg)\nTestopatch (1,8 mg)\nTestopatch (2,4 mg)\n\nTestoderm (4 mg)\nTestoderm (60 mg)\nIntrinsa (300 mg)",
+"20 µg/kg al día durante 5 días, antes de iniciar la EOC y cuando se haya conseguido la inhibición hipofisaria\nParche de 2,5 mg por la noche, 5 días"
+],
+[
+"",
+"Gel",
+"Testogel (50 mg)\nTestogel (16,2 mg/g)\nTestim (50 mg/5 g)\nItnogen (2 %, 60 g)",
+"10-12,5 mg/día, de 21 a 15 días antes de comenzar la EOC"
+],
+[
+"**DHEA**",
+"",
+"No existe en España. Solo está disponible en Estados Unidos",
+"75 mg/24 h por vía oral, de 8 a 16 semanas antes de comenzar la EOC"
+]
+]
+},
+{
+"t": "p",
+"x": "BRO: baja reserva ovárica; DHEA: deshidroepiandrosterona; EOC: estimulación ovárica controlada; FIV: fecundación _in vitro_.",
+"c": "flecha"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 7-9.** Farmacología de la testosterona transdérmica",
+"head": [],
+"rows": [
+[
+"Vía de administración",
+"Transdérmica"
+],
+[
+"Concentración máxima",
+"Parches: 8-24 horas\nGel: 2-24 horas"
+],
+[
+"Semivida",
+"Parches: 30 min-2 horas\nGel: 10-100 min"
+],
+[
+"Metabolismo",
+"Hepático"
+],
+[
+"Eliminación",
+"Renal (90 %), en heces (6 %)"
+]
+]
+}
+]
+}
