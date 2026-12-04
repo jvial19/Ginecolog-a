@@ -1,0 +1,87 @@
+{
+"id": "optimizar-imagen-2d",
+"titulo": "Optimizar imagen 2D",
+"subtitulo": "",
+"fuente": "",
+"area": "Ecografía 3D",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Optimizar imagen 2D.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Optimizar imagen 2D.pdf)."
+}
+],
+"bloques": [
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"Mayor modificación",
+"Menor modificación"
+],
+"rows": [
+[
+"Frecuencia",
+"Rango dinámico"
+],
+[
+"Ganancia total y parcial",
+"Persistencia"
+],
+[
+"Profundidad",
+"Curvas postproceso"
+],
+[
+"Zoom",
+""
+],
+[
+"Foco",
+""
+],
+[
+"Ángulo",
+""
+]
+]
+},
+{
+"t": "p",
+"x": "**FRECUENCIA** (más alta = mayor resolución en estructuras cercanas)"
+},
+{
+"t": "img",
+"src": "img/optimizar-imagen-2d-1.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "**GANANCIA TOTAL** (lo que brilla la imagen)"
+},
+{
+"t": "p",
+"x": "**GANANCIA PARCIAL** (diferente ganancia en determinada profundidad)"
+},
+{
+"t": "p",
+"x": "**PROFUNDIDAD** (no confundir con el Zoom, ya que con este perdemos calidad y ajustando la profundidad no)"
+},
+{
+"t": "p",
+"x": "**FOCO** (permite realzar la parte que interesa de la imagen, lo ajustamos a la parte central de nuestra área de interés, está en una flecha en el lateral de la pantalla)"
+},
+{
+"t": "p",
+"x": "**ÁNGULO** (anchura del sector ecográfico que queremos visualizar, si lo disminuimos, aumentamos resolución)"
+}
+],
+"orden": 1
+}

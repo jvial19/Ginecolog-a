@@ -1,0 +1,61 @@
+{
+"id": "miomas",
+"titulo": "MIOMAS",
+"subtitulo": "",
+"fuente": "",
+"area": "Ecografía 3D",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "MIOMAS.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (MIOMAS.pdf)."
+}
+],
+"bloques": [
+{
+"t": "img",
+"src": "img/miomas-1.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/miomas-2.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/miomas-3.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/miomas-4.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/miomas-5.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "MIOMAS FIGO 0-1-2: multiplanar, omniview, TUI\nMIOMAS FIGO 3-4-5: multiplanar, omniview, TUI\nMIOMAS FIGO 6-7: multiplanar, omniview, TUI"
+},
+{
+"t": "p",
+"x": "Conclusiones:"
+},
+{
+"t": "img",
+"src": "img/miomas-6.jpg",
+"alt": "Imagen"
+}
+],
+"orden": 6
+}

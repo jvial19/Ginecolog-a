@@ -1,0 +1,192 @@
+{
+"id": "modo-render",
+"titulo": "Modo render",
+"subtitulo": "",
+"fuente": "",
+"area": "Ecografía 3D",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Modo render.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Modo render.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Herramientas tridimensionales:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Render"
+},
+{
+"x": "Multiplanar"
+},
+{
+"x": "TUI"
+},
+{
+"x": "Omniview"
+},
+{
+"x": "VOCAL"
+},
+{
+"x": "Histograma"
+},
+{
+"x": "SonoAVC"
+}
+]
+},
+{
+"t": "p",
+"x": "La ecografía 2D es básica."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Vejiga vacía."
+},
+{
+"x": "Posición ginecológica (rotación de cadera)"
+},
+{
+"x": "Momento del ciclo menstrual"
+},
+{
+"x": "Tipo de sonda:",
+"sub": [
+"Alta frecuencia: mejor resolución, pero penetración limitada.",
+"Más baja: menos resolución, pero mejor penetración."
+]
+}
+]
+},
+{
+"t": "p",
+"x": "75% pantalla",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-render-1.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-render-2.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-render-3.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "→ Imagen \"más oscura\" pero con menos artefactos",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-render-4.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "→ Una vez ya focalizada la imagen al 75-80% de pantalla.",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "++**Ajustes para la ecografía 3D/4D**++"
+},
+{
+"t": "img",
+"src": "img/modo-render-5.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "★ ÁNGULO DE BARRIDO",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "SA (SURFACE ANGLE): 95-98º",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-render-6.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-render-7.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-render-8.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "→ Para quistes e hidrosálpinx por ejemplo",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-render-9.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "Podemos configurar y guardar nuestra propia \"piel\"\nAunque hay perfiles de usuario muy buenos, como el HDLive",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-render-10.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-render-11.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-render-12.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "→ Para la vascularización de los ovarios por ejemplo, en reproducción poca utilidad.",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-render-13.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-render-14.jpg",
+"alt": "Imagen"
+}
+],
+"orden": 2
+}

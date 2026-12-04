@@ -1,0 +1,163 @@
+{
+"id": "modo-tui",
+"titulo": "Modo TUI",
+"subtitulo": "",
+"fuente": "",
+"area": "Ecografía 3D",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Modo TUI.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Modo TUI.pdf)."
+}
+],
+"bloques": [
+{
+"t": "img",
+"src": "img/modo-tui-1.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "TC",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-tui-2.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-3.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-4.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-5.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-6.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-7.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-8.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-9.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-10.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-11.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-12.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-13.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-14.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-15.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-16.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-17.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-18.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-19.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-20.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-21.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-22.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-23.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-24.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-25.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-26.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-tui-27.jpg",
+"alt": "Imagen"
+}
+],
+"orden": 5
+}

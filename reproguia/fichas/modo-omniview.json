@@ -1,0 +1,128 @@
+{
+"id": "modo-omniview",
+"titulo": "Modo Omniview",
+"subtitulo": "",
+"fuente": "",
+"area": "Ecografía 3D",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Modo Omniview.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Modo Omniview.pdf)."
+}
+],
+"bloques": [
+{
+"t": "img",
+"src": "img/modo-omniview-1.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-2.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-3.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "TRUCO… ¿práctico?",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-4.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-5.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-6.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-7.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-8.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-9.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-10.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-11.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "**¡¡¡UTILIZAR ESTA!!!**",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-12.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-13.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-14.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "Ideal para hacer cortes axiales en los puntos que más nos interesen",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-15.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-16.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-17.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/modo-omniview-18.jpg",
+"alt": "Imagen"
+}
+],
+"orden": 4
+}

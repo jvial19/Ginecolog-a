@@ -1,0 +1,70 @@
+{
+"id": "malformaciones-uterinas",
+"titulo": "MALFORMACIONES UTERINAS",
+"subtitulo": "",
+"fuente": "",
+"area": "Ecografía 3D",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "MALFORMACIONES UTERINAS.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (MALFORMACIONES UTERINAS.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "MODO MULTIPLANAR"
+},
+{
+"t": "img",
+"src": "img/malformaciones-uterinas-1.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/malformaciones-uterinas-2.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/malformaciones-uterinas-3.jpg",
+"alt": "Imagen"
+},
+{
+"t": "p",
+"x": "Si úteros con diámetro transverso muy grande (ej útero bicorne): hacer 3D multiplanar-VCI adquisición desde el plano transverso craneal"
+},
+{
+"t": "img",
+"src": "img/malformaciones-uterinas-4.jpg",
+"alt": "Imagen"
+},
+{
+"t": "h2",
+"x": "MODO TUI"
+},
+{
+"t": "img",
+"src": "img/malformaciones-uterinas-5.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/malformaciones-uterinas-6.jpg",
+"alt": "Imagen"
+},
+{
+"t": "img",
+"src": "img/malformaciones-uterinas-7.jpg",
+"alt": "Imagen"
+}
+],
+"orden": 7
+}
