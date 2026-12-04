@@ -1,0 +1,62 @@
+{
+"id": "ciclo-estimulado",
+"titulo": "Ciclo estimulado",
+"subtitulo": "",
+"fuente": "",
+"area": "Preparación endometrial",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Ciclo estimulado.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Ciclo estimulado.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Consiste en administrar FSH para estimular los ovarios con el objetivo de conseguir un endometrio favorable."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**Se suele usar cuando fallan los ciclos natural y sustituido.**"
+}
+]
+},
+{
+"t": "p",
+"x": "Administrar ++FSH en dosis bajas++ entre el 2º-5º día del ciclo: **50-75 UI/24h de FSH o hMG**\nControles ecográficos hasta endometrio favorable y folículo de 16-18 mm."
+},
+{
+"t": "p",
+"x": "En ese momento se administra Ovitrelle y a las 36h se inicia la progesterona 400mcg/12h."
+},
+{
+"t": "p",
+"x": "A los 5 días (120h) se realiza la transferencia embrionaria y se pide analítica:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "P > 10. Si es menor --> añadir Prolutex 25mg"
+}
+]
+},
+{
+"t": "img",
+"src": "img/ciclo-estimulado-1.svg",
+"alt": "Esquema del ciclo estimulado",
+"pie": "FSH: folitropina; HCG-r: gonadotropina coriónica humana recombinante; hMG: menotropina; P4: progesterona."
+}
+],
+"orden": 1
+}

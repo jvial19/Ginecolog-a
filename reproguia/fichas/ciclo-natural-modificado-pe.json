@@ -1,0 +1,89 @@
+{
+"id": "ciclo-natural-modificado-pe",
+"titulo": "Ciclo natural modificado",
+"subtitulo": "",
+"fuente": "",
+"area": "Preparación endometrial",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Ciclo natural modificado.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Ciclo natural modificado.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Consiste en aprovechar las hormonas de la paciente hasta que el endometrio sea favorable para la transferencia."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**Imprescindible: ++CICLOS OVULATORIOS++**"
+}
+]
+},
+{
+"t": "p",
+"x": "Control ecográfico el primer día de regla para ver el endometrio y que los ovarios están en reposo (sin quistes, cuerpo lúteo, etc.). Siguiente control en 7 días y luego cada 2/3 días hasta tener un **endometrio ≥ 7mm (máximo de 14).**"
+},
+{
+"t": "p",
+"x": "Cuando el **folículo predominante** sea de **16-18mm** hay que hacer una analítica (estrógenos y progesterona):"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**E2 > 150**. Si es menor --> añadir estrógenos orales: Meriestra 2mg/24h"
+},
+{
+"x": "**P ≤ 1**.\nSi ++P >2 NO realizar transferencia++, porque la P ha influido en el endometrio y no lo hacen favorable para la implantación."
+}
+]
+},
+{
+"t": "p",
+"x": "Si tiene esos valores analíticos se administra **Ovitrelle 250 sc**.\nA las **36h** de poner el Ovitrelle se inicia progesterona vaginal: **Cyclogest 400mg/12h**."
+},
+{
+"t": "p",
+"x": "A los **5 días** de la progesterona (120h) se realiza la **transferencia embrionaria** y se pide una analítica:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "P > 10. Si es menor de 10 --> añadir progesterona sc: Prolutex 25mg"
+},
+{
+"x": "E > 150. Si es menor --> añadir estrógenos orales: Meriestra 2mg/24h"
+}
+]
+},
+{
+"t": "p",
+"x": "Continuar con la progesterona hasta la semana 10-12 de gestación. Si se puso estrógenos, también mantenerlo hasta semana 10-12."
+},
+{
+"t": "img",
+"src": "img/ciclo-natural-modificado-pe-1.svg",
+"alt": "Esquema del ciclo natural modificado",
+"pie": "hCG-r: gonadotropina coriónica humana recombinante; P₄: progesterona"
+},
+{
+"t": "img",
+"src": "img/ciclo-natural-modificado-pe-2.jpg",
+"alt": "Días de administración de progesterona y momento de la transferencia según el día del embrión"
+}
+],
+"orden": 3
+}

@@ -1,0 +1,108 @@
+{
+"id": "ciclo-sustituido",
+"titulo": "Ciclo sustituido",
+"subtitulo": "",
+"fuente": "",
+"area": "Preparación endometrial",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Ciclo sustituido.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Ciclo sustituido.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Consiste en dar estrógenos exógenos para conseguir frenar la hipófisis y un engrosamiento endometrial adecuado."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**En mujeres ++SIN FUNCIÓN OVÁRICA++.**"
+}
+]
+},
+{
+"t": "p",
+"x": "Comenzar con **Meriestra 2mg/12h** vía oral o **Evopad 75 2 parches/72h** el ++primer día de regla++.\nHacer controles ecográficos hasta **endometrio ≥ 7mm.** En este momento pedir analítica:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "E2 > 150. Si es menor --> añadir estrógenos orales: Meriestra 2mg/24h"
+},
+{
+"x": "P<1"
+}
+]
+},
+{
+"t": "p",
+"x": "En ese momento se inicia la progesterona (para conseguir la transformación secretora del endometrio): **Cyclogest 400/12h vía vaginal.**"
+},
+{
+"t": "p",
+"x": "A los 5 días (120 h completas) se realiza la transferencia embrionaria y se pide analítica:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "P > 10. Si es menor --> añadir Prolutex 25mg"
+}
+]
+},
+{
+"t": "p",
+"x": "**++Continuar con la progesterona hasta la semana 10-12 de gestación. Si se puso estrógenos, también mantenerlo hasta semana 10-12.++**"
+},
+{
+"t": "img",
+"src": "img/ciclo-sustituido-1.svg",
+"alt": "Esquema del ciclo sustituido"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "Tabla 33-2. Preparación endometrial mediante sustitución hormonal. Indicaciones",
+"head": [],
+"rows": [
+[
+"Menopausia"
+],
+[
+"Supresión previa con análogos de la GnRH"
+],
+[
+"Ciclos irregulares o baches amenorreicos"
+],
+[
+"Dificultad para realizar controles ecográficos y hormonales"
+],
+[
+"Endometrios finos susceptibles de mejorar con estrógenos"
+],
+[
+"Necesidades de organización del servicio"
+]
+],
+"pie": "GnRH: hormona liberadora de gonadotropinas (del inglés, _gonadotropin-releasing hormone_)."
+},
+{
+"t": "img",
+"src": "img/ciclo-sustituido-2.jpg",
+"alt": "Días de administración de progesterona y momento de la transferencia según el día del embrión"
+}
+],
+"orden": 2
+}
