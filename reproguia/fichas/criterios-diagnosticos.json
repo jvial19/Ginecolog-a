@@ -1,0 +1,239 @@
+{
+"id": "criterios-diagnosticos",
+"titulo": "Criterios diagnósticos",
+"subtitulo": "",
+"fuente": "",
+"area": "SOMP",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Criterios diagnósticos.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Criterios diagnósticos.pdf)."
+}
+],
+"bloques": [
+{
+"t": "img",
+"src": "img/criterios-diagnosticos-1.jpg",
+"alt": "Figura 12-1. Criterios de Rotterdam para el diagnóstico del síndrome del ovario poliquístico (SOP)."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 9.2-2.** Sintomatología del síndrome del ovario poliquístico",
+"head": [
+"Síntoma",
+"Frecuencia (porcentaje) según las series"
+],
+"rows": [
+[
+"Hirsutismo",
+"64-69"
+],
+[
+"Esterilidad primaria o secundaria",
+"20-74"
+],
+[
+"Oligomenorrea",
+"29-52"
+],
+[
+"Amenorrea",
+"19-51"
+],
+[
+"Obesidad",
+"35-41"
+],
+[
+"Acné, seborrea",
+"27-35"
+],
+[
+"Alopecia",
+"3-6"
+],
+[
+"Acantosis _nigricans_",
+"1-3"
+],
+[
+"**Complicaciones tardías**",
+"**Complicaciones obstétricas**"
+],
+[
+"• Cáncer endometrial\n• Resistencia a la insulina\n• Diabetes tipo 2\n• Dislipidemia\n• Hipertensión\n• Antifibrinólisis\n• Enfermedad vascular",
+"• Abortos precoces\n• Hipertensión/preeclampsia\n• Diabetes gestacional\n• Prematuridad\n• Bajo peso\n• Macrosomía\n• Cesárea\n• Complicaciones neonatales"
+]
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**DIAGNÓSTICO**"
+},
+{
+"t": "p",
+"x": "Al diagnóstico del PCOS se llega por la conjunción de dos de los tres signos/síntomas característicos del cuadro:"
+},
+{
+"t": "p",
+"x": "_**Anovulación ± hiperandrogenismo clínico o analítico ± imagen ecográfica**_."
+},
+{
+"t": "p",
+"x": "Esto permite su clasificación en los cuatro fenotipos A, B, C y D."
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 12-3.** Criterios de disfunción ovulatoria para el diagnóstico del síndrome del ovario poliquístico (SOP)",
+"head": [
+"Ciclos menstruales irregulares"
+],
+"rows": [
+[
+"• Normal en el primer año después de la menarquia = transición puberal\n• > 1 a < 3 años después de la menarquia: < 21 o > 45 días\n• > 3 años desde la menarquia hasta la perimenopausia: < 21 o > 35 días o < 8 ciclos por año\n• > 1 año después de la menarquia: > 90 días para cualquier ciclo\n• Amenorrea primaria a los 15 años o > 3 años después de la telarquia (desarrollo de los senos)"
+]
+]
+},
+{
+"t": "p",
+"x": "Con ciclos irregulares, el SOP debe considerarse y evaluarse de acuerdo con estas pautas\nLa disfunción ovulatoria aún puede ocurrir con ciclos regulares. Si se sospecha anovulación, deben medirse los niveles de progesterona",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "**+**"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 12-4.** Ecografía y morfología ovárica del síndrome del ovario poliquístico (SOP)",
+"head": [],
+"rows": [
+[
+"• La ecografía no debe utilizarse para el diagnóstico del SOP en aquellas pacientes con una edad ginecológica de < 8 años (< 8 años después de la menarquia), debido a la alta incidencia de ovarios multifoliculares en esta etapa de la vida"
+],
+[
+"• Se prefiere el enfoque de ecografía transvaginal en el diagnóstico del SOP si es sexualmente activa y si es aceptable para la persona que está siendo evaluada"
+],
+[
+"• Utilizando transductores de ecografía endovaginal con un ancho de banda de frecuencia que incluye 8 MHz, el umbral para la morfología ovárica del SOP debe ser un ++número de folículos por ovario ≥ 20++ o un ++volumen ovárico ≥ 10 mL en cualquiera de los ovarios++, sin tener en cuenta cuerpos lúteos, quistes o folículos dominantes"
+],
+[
+"• Si se utiliza tecnología más antigua, el umbral de la morfología ovárica del SOP podría ser un volumen ovárico ≥ 10 mL en cualquier ovario"
+],
+[
+"• En pacientes con ciclos menstruales irregulares e hiperandrogenismo, no es necesaria una ecografía para el diagnóstico del SOP; sin embargo, la ecografía identificará el fenotipo completo del SOP"
+],
+[
+"• La ecografía transabdominal debe informar principalmente del volumen ovárico con un umbral de ≥ 10 mL, dada la dificultad de evaluar de forma fiable el número de folículos por esta vía"
+]
+]
+},
+{
+"t": "p",
+"x": "**+**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++Signos clínicos y/o bioquímicos de hiperandrogenismo++"
+}
+]
+},
+{
+"t": "p",
+"x": "Se considera patológico un valor >8 puntos"
+},
+{
+"t": "img",
+"src": "img/criterios-diagnosticos-2.jpg",
+"alt": "Figura 9.2-2. Escala de Ferriman-Gallwey."
+},
+{
+"t": "p",
+"x": "**Evaluación bioquímica:**"
+},
+{
+"t": "p",
+"x": "**Índice de Testosterona Libre (ITL)=Testosterona total x100 / SHBG**"
+},
+{
+"t": "h2",
+"x": "Diagnóstico de la resistencia a la insulina"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 9.2-3.** Elementos de sospecha de la existencia de resistencia a la insulina",
+"head": [],
+"rows": [
+[
+"• Anovulación e hiperandrogenismo"
+],
+[
+"• Antecedentes familiares de diabetes _mellitus_ tipo 2"
+],
+[
+"• Antecedentes personales de diabetes gestacional"
+],
+[
+"• Obesidad (IMC > 29,9 kg/m²)"
+],
+[
+"• Distribución grasa tipo androide (perímetro cintura > 88 cm)"
+],
+[
+"• Intolerancia a la glucosa o glucemia anormal en ayunas"
+],
+[
+"• Hipertrigliceridemia (> 150 mg/dL)"
+],
+[
+"• Hipertensión arterial (> 140/90 mm Hg)"
+],
+[
+"• Adolescentes con anovulación persistente"
+]
+]
+},
+{
+"t": "p",
+"x": "IMC: índice de masa corporal.",
+"c": "flecha"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 9.2-4.** Métodos de diagnóstico de sensibilidad a la insulina",
+"head": [],
+"rows": [
+[
+"• Relación glucosa/ insulina en ayunas < 4,5"
+],
+[
+"• Índice de resistencia (HOMA) = Insulina basal (µU/mL) × Glucosa basal (mg)/405 = 2-3 (rango de normalidad)"
+]
+]
+},
+{
+"t": "p",
+"x": "HOMA: _Homeostatic Model Assessment_.",
+"c": "flecha"
+}
+]
+}

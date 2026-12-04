@@ -1,0 +1,355 @@
+{
+"id": "manejo-y-tratamiento",
+"titulo": "Manejo y Tratamiento",
+"subtitulo": "",
+"fuente": "",
+"area": "SOMP",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Manejo y Tratamiento.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Manejo y Tratamiento.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "TRATAMIENTO FARMACOLÓGICO SOP"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 12-13.** Recomendaciones basadas en la evidencia sobre el tratamiento farmacológico del síndrome del ovario poliquístico",
+"head": [],
+"rows": [
+[
+"**Principios del tratamiento farmacológico en el SOP**"
+],
+[
+"CPP: hay que tener en cuenta las características clínicas, las preferencias y los valores personales de la paciente antes de recomendar el tratamiento farmacológico"
+],
+[
+"CPP: al prescribir terapia farmacológica en el SOP, deben considerarse y analizarse desde el comienzo los beneficios, los efectos adversos y las contraindicaciones en el SOP y en la población general"
+],
+[
+"CPP: los AOC, la metformina y otros tratamientos farmacológicos generalmente no cuentan con la indicación del tratamiento del SOP en la ficha técnica. Sin embargo, el uso no indicado en la ficha técnica se basa principalmente en la evidencia y está permitido en muchos países. Donde esté permitido, los profesionales de la salud deben informar a las mujeres y analizar la evidencia, las posibles preocupaciones y los efectos secundarios del tratamiento"
+],
+[
+"CPP: se requieren enfoques holísticos y la terapia farmacológica en el SOP debe ser junto con la educación, el estilo de vida y otras opciones, incluidos los cosméticos, partes de la terapia y el asesoramiento"
+],
+[
+"**Anticonceptivos orales combinados**"
+],
+[
+"EBR: los AOC solo deben recomendarse en mujeres adultas con SOP para el tratamiento del hiperandrogenismo o los ciclos menstruales irregulares"
+],
+[
+"EBR: los AOC solo deben considerarse en adolescentes con un diagnóstico claro de SOP para el tratamiento del hiperandrogenismo clínico o los ciclos menstruales irregulares"
+],
+[
+"EBR: los AOC podrían emplearse en adolescentes que se consideran «en riesgo», pero aún no han sido diagnosticadas de SOP, para el tratamiento del hiperandrogenismo clínico y los ciclos menstruales irregulares"
+],
+[
+"EBR: los tipos o dosis específicos de progestágenos, estrógenos o combinaciones de AOC actualmente se recomiendan en adultas y adolescentes con SOP y, en la práctica, deben ser prescritos con los mismos criterios que para la población general"
+],
+[
+"CCR: las preparaciones de 35 µg de etinilestradiol más acetato de ciproterona no deben considerarse de primera línea en el SOP, debido a los efectos adversos, que incluyen riesgo tromboembólico venoso"
+],
+[
+"CPP: al prescribir AOC en adultas y adolescentes con SOP hay que tener en cuenta que:\n• La mayor parte de AOC tienen una eficacia similar en el tratamiento del hirsutismo\n• Se deben usar las dosis de estrógeno eficaces más bajas (como 20-30 µg de etinilestradiol o equivalente), y es necesario considerar las preparaciones de estrógenos naturales, valorar el perfil de riesgo metabólico, los efectos secundarios, el coste y la disponibilidad\n• Debe valorarse la evidencia, generalmente limitada, de los efectos de los AOC en el SOP con lo recogido en las publicaciones y el uso en la población general (guías de la OMS)\n• Deben considerarse y analizarse de forma individualizada las contraindicaciones relativas y absolutas, y los efectos secundarios de los AOC\n• Se deben valorar los factores de riesgo específicos del SOP, como un IMC alto, la hiperlipidemia y la hipertensión"
+],
+[
+"**AOC en combinación con metformina o antiandrógenos como agentes farmacológicos**"
+],
+[
+"EBR: en combinación con los AOC, se debe considerar el tratamiento con metformina en mujeres con SOP cuando la mejoría de las características metabólicas y los cambios en el estilo de vida no se consiguen solo con AOC"
+],
+[
+"EBR: en combinación con los AOC, la metformina podría considerarse como opción terapéutica en adolescentes con SOP e IMC ≥ 25 kg/m² cuando los AOC y los cambios en el estilo de vida no logran los objetivos deseados"
+],
+[
+"CPP: en combinación con los AOC, la metformina puede ser beneficiosa en casos de alto riesgo metabólico (pacientes con factores de riesgo de diabetes, intolerancia a la glucosa o de grupos étnicos de alto riesgo)"
+],
+[
+"EBR: en combinación con los AOC, los antiandrógenos solo deben considerarse en el SOP para tratar el hirsutismo, después de 6 meses o más de AOC y cuando la terapia estética no ha logrado mejorar adecuadamente los síntomas"
+],
+[
+"CCR: en combinación con los AOC, se podría considerar el uso de los antiandrógenos para el tratamiento de la alopecia relacionada con los andrógenos en el SOP"
+],
+[
+"CPP: en el SOP, los antiandrógenos deben usarse con métodos anticonceptivos eficaces para evitar la subvirilización. La toxicidad hepática potencial requiere precaución"
+],
+[
+"**Metformina**"
+],
+[
+"EBR: la metformina, además de como parte de los cambios del estilo de vida, podría recomendarse en mujeres adultas con SOP para el tratamiento del sobrepeso y la mejora de los resultados hormonales y metabólicos"
+],
+[
+"EBR: la metformina, además de como parte de los cambios del estilo de vida, debe valorarse como opción terapéutica en mujeres adultas con SOP con un IMC ≥ 25 kg/m² para el control del peso y tratar de mejorar el perfil metabólico"
+],
+[
+"EBR: la metformina, además de para la mejora de los hábitos en el estilo de vida, podría usarse en adolescentes con un claro diagnóstico de SOP o con síntomas de SOP antes de realizar el diagnóstico"
+],
+[
+"CPP: la metformina puede ofrecer un mayor beneficio en grupos de alto riesgo metabólico, incluidos aquellos con factores de riesgo de diabetes, intolerancia a la glucosa o grupos étnicos de alto riesgo"
+],
+[
+"CPP: cuando se prescribe metformina, se debe considerar lo siguiente:\n• Los efectos adversos, incluidos los efectos secundarios gastrointestinales, que generalmente son dependientes de la dosis y autolimitados, deben ser objeto de valoración individualizada\n• Comenzando con una dosis baja, con incrementos de 500 mg a la semana, se pueden minimizar los efectos secundarios\n• El uso de metformina parece seguro a largo plazo, según la experiencia en población con DM2; sin embargo, se deben considerar los efectos secundarios y tener en cuenta que su uso puede estar asociado a niveles bajos de vitamina B₁₂\n• El uso en el SOP no está recogido en la ficha técnica de la metformina y los profesionales de la salud deben informar a las mujeres que padecen SOP de los datos de la medicina basada en la evidencia, las posibles preocupaciones de las pacientes y los efectos secundarios"
+],
+[
+"**Agentes farmacológicos contra la obesidad**"
+],
+[
+"CCR: los medicamentos contra la obesidad, además de en la modificación del estilo de vida, podrían prescribirse para el manejo de la obesidad en adultas con SOP si las otras medidas no han dado resultados"
+],
+[
+"CPP: hay que valorar antes de prescribir medicamentos contra la obesidad su coste, contraindicaciones, efectos secundarios y disponibilidad, y tener en cuenta que debe evitarse el embarazo mientras se estén tomando estos medicamentos"
+],
+[
+"**Agentes farmacológicos antiandrógenos**"
+],
+[
+"EBR: cuando los AOC están contraindicados o son mal tolerados, en presencia de otras formas de anticoncepción, los antiandrógenos podrían considerarse para tratar el hirsutismo y la alopecia relacionados con el hiperandrogenismo del SOP"
+],
+[
+"CPP: actualmente no se pueden recomendar tipos o dosis específicos de antiandrógenos, pues no hay datos que avalen resultados en el SOP"
+],
+[
+"**Inositol**"
+],
+[
+"EBR: el inositol (en cualquier forma) debe considerarse actualmente una terapia experimental en el SOP, con evidencia emergente sobre su eficacia, que marca la necesidad de más investigación"
+],
+[
+"CPP: se anima a las mujeres que toman inositol y otras terapias complementarias a informar a su profesional de la salud"
+]
+]
+},
+{
+"t": "p",
+"x": "AOC: anticonceptivos orales combinados; CCR: recomendaciones por consenso clínico (del inglés, _clinical consensus recommendations_); CPP: observaciones en la práctica clínica (del inglés, _clinical practice pathways_); DM2: diabetes _mellitus_ de tipo 2; EBR: recomendaciones basadas en la evidencia (del inglés, _evidence-based recommendations_); IMC: índice de masa corporal; OMS: Organización Mundial de la Salud; SOP: síndrome del ovario poliquístico.",
+"c": "flecha"
+},
+{
+"t": "h2",
+"x": "TRATAMIENTO INFERTILIDAD SOP"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 12-14.** Recomendaciones basadas en la evidencia sobre la evaluación y el tratamiento de la infertilidad en el síndrome del ovario poliquístico",
+"head": [],
+"rows": [
+[
+"**Evaluación de factores que pueden afectar a la fertilidad, la respuesta al tratamiento o los resultados en el embarazo**"
+],
+[
+"CPP: factores como la glucosa en sangre, el peso, la presión arterial, el tabaquismo, el alcohol, la dieta, el ejercicio, el sueño o la salud mental, emocional y sexual deben optimizarse en mujeres con SOP para mejorar los resultados reproductivos y obstétricos, de acuerdo con las recomendaciones dadas al resto de la población"
+],
+[
+"CPP: la monitorización durante el embarazo es importante en mujeres con SOP, dado un mayor riesgo de resultados adversos para la madre y la descendencia"
+],
+[
+"CCR: deben analizarse de forma individual los riesgos, los beneficios y el coste de la prueba de permeabilidad tubárica en mujeres con SOP e infertilidad debida a anovulación con semen normal y analítica normal"
+],
+[
+"CCR: debe considerarse la HSG antes de la inducción de la ovulación en mujeres con SOP en quienes, por los antecedentes (EIP, cirugía abdominal, etc.), se sospeche infertilidad tubárica"
+],
+[
+"**Principios de inducción de la ovulación**"
+],
+[
+"CPP: el uso de agentes inductores de la ovulación, incluidos el letrozol, la metformina y el citrato de clomifeno, no tiene indicación en la ficha técnica en muchos países. En esta situación, los profesionales de la salud deben informar a las mujeres sobre los datos de la medicina basada en la evidencia, las posibles preocupaciones de la paciente y los efectos secundarios"
+],
+[
+"CPP: debe descartarse el embarazo antes de la inducción de la ovulación"
+],
+[
+"CPP: debe evitarse el uso prolongado y fallido de agentes inductores de la ovulación, debido a las bajas tasas de éxito"
+],
+[
+"**Letrozol**"
+],
+[
+"EBR: el letrozol debe considerarse un tratamiento farmacológico de primera línea para la inducción de la ovulación en mujeres con SOP con clínica anovulatoria y sin otra causa aparente, para intentar mejorar las tasas de ovulación, embarazo y nacidos vivos"
+],
+[
+"CPP: cuando el letrozol no esté disponible, su uso no esté permitido o su coste sea muy elevado, los profesionales de la salud pueden utilizar otros agentes de inducción de la ovulación"
+],
+[
+"CPP: los profesionales de la salud y las mujeres que padecen SOP deben ser conscientes de que el riesgo de embarazo múltiple parece ser menor con letrozol que con el citrato de clomifeno"
+],
+[
+"**Citrato de clomifeno y metformina**"
+],
+[
+"EBR: el citrato de clomifeno podría usarse solo en mujeres con SOP con infertilidad anovulatoria y ningún otro factor de infertilidad para mejorar las tasas de ovulación y embarazo"
+],
+[
+"EBR: la metformina podría usarse en monoterapia en mujeres con SOP, con infertilidad anovulatoria y sin otros factores de infertilidad, para mejorar las tasas de ovulación, embarazo y nacidos vivos, aunque se debe informar a las pacientes de que existen agentes inductores de la ovulación más eficaces"
+],
+[
+"EBR: el citrato de clomifeno se puede utilizar preferentemente cuando se indica la inducción de la ovulación en mujeres con SOP que son obesas (IMC ≥ 30 kg/m²), con infertilidad anovulatoria y sin otros factores de infertilidad"
+],
+[
+"EBR: si se utiliza metformina para la inducción de la ovulación en mujeres obesas con SOP (IMC ≥ 30 kg/m²), con infertilidad anovulatoria y sin otros factores de infertilidad, podría añadirse citrato de clomifeno para mejorar las tasas de ovulación, embarazo y nacidos vivos"
+],
+[
+"EBR: el citrato de clomifeno podría combinarse con metformina en mujeres con SOP que son resistentes al citrato de clomifeno, con infertilidad anovulatoria y sin otros factores de infertilidad, para mejorar la ovulación y las tasas de embarazo"
+],
+[
+"CPP: el riesgo de embarazo múltiple aumenta con el uso de citrato de clomifeno y, por lo tanto, es necesario un control riguroso en las pacientes en tratamiento con este fármaco"
+],
+[
+"**Gonadotropinas**"
+],
+[
+"EBR: las gonadotropinas podrían usarse como agentes farmacológicos de segunda línea en mujeres con SOP en las que ha fallado la terapia de inducción con fármacos orales y su clínica es de ciclos anovulatorios acompañados de infertilidad, sin otras causas aparentes"
+],
+[
+"EBR: las gonadotropinas podrían considerarse como tratamiento de primera línea, con una monitorización estricta por ecografía, teniendo en cuenta el coste y el riesgo potencial de embarazo múltiple, en mujeres con SOP con infertilidad anovulatoria"
+],
+[
+"EBR: las gonadotropinas deben usarse en lugar del citrato de clomifeno combinado con tratamiento con metformina para la inducción de la ovulación en mujeres con SOP y resistencia al citrato de clomifeno"
+],
+[
+"EBR: las gonadotropinas con la adición de metformina podrían usarse en lugar de las gonadotropinas solas en mujeres con SOP, con infertilidad anovulatoria y resistencia al tratamiento con gonadotropinas en monoterapia"
+],
+[
+"EBR: se podrían utilizar gonadotropinas o cirugía ovárica laparoscópica en mujeres con SOP con infertilidad anovulatoria, resistencia al citrato de clomifeno y ninguna otra causa de infertilidad, siguiendo el asesoramiento sobre beneficios y riesgos de cada terapia"
+],
+[
+"CPP: cuando se prescriben gonadotropinas, hay que tener en cuenta:\n• El coste y la disponibilidad\n• La experiencia necesaria para su uso en la inducción de la ovulación\n• La posibilidad de monitorización intensiva por ecografía\n• La falta de diferencia en la eficacia clínica de las preparaciones de gonadotropinas disponibles\n• Los protocolos de dosis bajas de gonadotropinas optimizan el desarrollo monofolicular\n• El riesgo y las implicaciones de un posible embarazo múltiple"
+],
+[
+"CPP: la ovulación inducida por gonadotropinas solo se provoca cuando hay menos de tres folículos maduros y debe cancelarse si hay más de dos folículos maduros, aconsejando a la paciente que evite las relaciones sexuales sin protección"
+],
+[
+"**Agentes contra la obesidad**"
+],
+[
+"CCR: los agentes farmacológicos contra la obesidad deben considerarse una terapia experimental en mujeres con SOP con el fin de mejorar la fertilidad, con un riesgo-beneficio actualmente demasiado incierto para defender esto como terapia de fertilidad"
+]
+]
+},
+{
+"t": "p",
+"x": "CCR: recomendaciones por consenso clínico (del inglés, _clinical consensus recommendations_); CPP: observaciones en la práctica clínica (del inglés, _clinical practice pathways_); EBR: recomendaciones basadas en la evidencia (del inglés, _evidence-based recommendations_); EIP: enfermedad inflamatoria pélvica; HSG: histerosalpingografía; IMC: índice de masa corporal; SOP: síndrome del ovario poliquístico.",
+"c": "flecha"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 12-15.** Recomendaciones basadas en la evidencia sobre la cirugía ovárica laparoscópica en el tratamiento del síndrome del ovario poliquístico",
+"head": [],
+"rows": [
+[
+"EBR: la cirugía ovárica laparoscópica podría ser una terapia de segunda línea para mujeres con SOP resistentes al citrato de clomifeno, con clínica anovulatoria y sin otros factores de infertilidad"
+],
+[
+"CCR: la cirugía ovárica laparoscópica podría ofrecerse potencialmente como tratamiento de primera línea si la laparoscopia está indicada por otra razón en mujeres con SOP"
+],
+[
+"CPP: los riesgos deben explicarse a todas las mujeres con SOP que estén considerando la laparoscopia como alternativa para mejorar la ovulación"
+],
+[
+"CPP: cuando se recomiende la cirugía ovárica laparoscópica, es necesario tener en cuenta:\n• El coste comparativo\n• La experiencia necesaria para su uso en la inducción de la ovulación\n• Los riesgos intraoperatorios y postoperatorios son mayores en las mujeres con sobrepeso y obesas\n• Puede haber un pequeño riesgo asociado a una posible reducción de la reserva ovárica o pérdida de la función ovárica\n• La formación de adherencias perianexiales puede ser un riesgo asociado"
+]
+]
+},
+{
+"t": "p",
+"x": "CCR: recomendaciones por consenso clínico (del inglés, _clinical consensus recommendations_); CPP: observaciones en la práctica clínica (del inglés, _clinical practice pathways_); EBR: recomendaciones basadas en la evidencia (del inglés, _evidence-based recommendations_); SOP: síndrome del ovario poliquístico.",
+"c": "flecha"
+},
+{
+"t": "h2",
+"x": "1. INDUCTORES DE LA OVULACIÓN"
+},
+{
+"t": "p",
+"x": "!!**A. Citrato de clomifeno (CC)**!!"
+},
+{
+"t": "p",
+"x": "Inicio: Del 2º al 5º día de ciclo.\nDuración: 5 días consecutivos.\nConveniente realizar vigilancia ecográfica para comprobar el desarrollo folicular.\nPrincipales causas de resistencia al clomifeno: Obesidad, Resistencia a insulina e hiperandrogenismo.\nÍndice de ovulación: 50mg = 45%, 100mg = 65-75% (En total conseguirán ovular entre el 75-85%).\nÍndice de embarazo por ciclo: 20% y de embarazo acumulado: hasta un 30-45%.\nEstrategias terapéutica para mejorar el índice de embarazo:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Administración conjunta con estrógenos (para mejorar grosor endometrial)"
+},
+{
+"x": "Uso de dexametasona"
+},
+{
+"x": "Preparación previa con hormonales orales (para disminuir el hiperandrogenismo)"
+},
+{
+"x": "Uso de metformina (justificada utilizarla en mujeres con resistencia insulínica)"
+}
+]
+},
+{
+"t": "p",
+"x": "!!**B. Inhibidores de la aromatasa (IA)**!!"
+},
+{
+"t": "p",
+"x": "Inicio: Del 2º al 5º día de ciclo\nDuración: 5 días consecutivos\nMejores índices de ovulación y embarazo que CC.\nValorar su indicación en el SOP."
+},
+{
+"t": "p",
+"x": "!!**C. Gonadotropinas**!!"
+},
+{
+"t": "p",
+"x": "De elección en 2ª línea tras fracaso de CC / IA.\nTambién puede ser de 1ª línea si se dispone de monitorización ecográfica y se informa del mayor coste del tratamiento, sobre todo en pacientes >35 años.\nElección de protocolo: es preferible iniciar con dosis bajas y ascender semanalmente con la mitad de la dosis anterior. Por ello, la pauta lenta ascendente es hoy en día la más ampliamente utilizada, con una dosis inicial de 50 ó 75 UI.\nLa monitorización ecográfica es imprescindible para el control de la respuesta folicular y evitar hiperrespuesta con riesgo elevado de embarazo múltiple. No es necesario el control sistemático de los niveles de estradiol, pero puede ser interesante medirlo en algunas ocasiones cuando nos planteamos la cancelación del ciclo por hiperrespuesta."
+},
+{
+"t": "p",
+"x": "→ _Los peores resultados se observan en mujeres obesas e insulinoresistentes._",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "Se aconsejarán relaciones programadas a partir de las 24 horas de la inyección de hCG en adelante. Si existe factor masculino que lo justifique, se puede realizar inseminación artificial entre 24-48 horas después del trigger. No parece que haya ventajas en los resultados entre las relaciones programadas y las inseminaciones."
+},
+{
+"t": "h2",
+"x": "2. FECUNDACIÓN IN VITRO"
+},
+{
+"t": "p",
+"x": "Alternativa al fracaso de los tratamientos inductores de la ovulación o una necesidad cuando coexistan otros factores de esterilidad que la indiquen.\n**Podría considerarse de elección en mujeres con >38 años.**\nLa mayoría de las recomendaciones van encaminadas a evitar complicaciones por el SHO.\nDe elección: protocolo con antagonistas (permite sustituir la administración de hCG por la de un análogo de la GnRH para inducir la maduración ovocitaria final.\nNo existe evidencia de superioridad entre gonadotropinas y/o añadir LH.\nDosis: se elegirá en función de: Reserva ovárica, edad de la mujer y el IMC."
+},
+{
+"t": "p",
+"x": "Respecto a la **descarga ovulatoria**, es aconsejable usar agonistas de GnRH y congelar los embriones obtenidos, en lugar de hCG, cuando exista riesgo de SHO, con los mismos criterios que se utilizan para otras pacientes (en general, más de 18 folículos ≥ 11mm de diámetro medio el día del _trigger_), así como en los casos en los que no está prevista la transferencia embrionaria en fresco."
+},
+{
+"t": "p",
+"x": "**Transferencia diferida (_freeze-all_) versus transferencia en fresco**: se propone la transferencia diferida cuando el riesgo de SHO es elevado, o después de comentar con la paciente los pros y contras. Cabe tener en cuenta que, con la transferencia electiva de un embrión congelado, se obtiene una tasa de nacido vivo similar o incluso mayor que la transferencia en fresco, pero aumenta el riesgo de pre-eclampsia. De por sí, las pacientes con SOP tienen mayor riesgo de patología hipertensiva del embarazo y de pre-eclampsia."
+},
+{
+"t": "p",
+"x": "En relación con el **endometrio**, la disfunción endometrial podría predisponer a un aumento de los abortos y las complicaciones del embarazo en mujeres con SOP. La modificación del estilo de vida y el uso de metformina podrían mejorar la disfunción endometrial en pacientes obesas o con resistencia a la insulina.  Es importante empezar el ciclo de estimulación ovárica con un endometrio de aspecto normal y no hipertrófico. Si además se trata de una paciente con oligo o amenorreas, hay que dar tratamiento para provocar un sangrado por deprivación antes de iniciar el tratamiento, de preferencia con progestágenos."
+},
+{
+"t": "p",
+"x": "**Tratamiento co-adyuvante con Metformina:** en ciclos largos con agonistas de la GnRH, el uso de Metformina parece disminuir el riesgo de SHO y aumentar la tasa de embarazo clínico. En protocolos antagonistas, no hay suficiente evidencia para afirmar que aumente la tasa de embarazo, ni que disminuya el riesgo de SHO. En cualquier caso, hay que informar a la paciente de los posibles efectos secundarios de la metformina. Los estudios son heterogéneos y con una calidad de evidencia baja o muy baja."
+},
+{
+"t": "p",
+"x": "**Maduración in Vitro (IVM) de los ovocitos:** una alternativa a la estimulación convencional para la FIV es la maduración in vitro de los ovocitos. Su atracción principal recae en el hecho que se disminuye al máximo el riesgo de SHO; sin embargo, la técnica comporta menores tasas de embarazo y tasas de aborto superiores a la FIV convencional si se realiza transfer en fresco. La transferencia diferida podría igualar las tasas de embarazo. Sólo debe realizarse en aquellos laboratorios que dispongan de los conocimientos, la experiencia y los material necesarios."
+}
+]
+}
