@@ -1,0 +1,27 @@
+{
+"id": "marco-legal",
+"titulo": "Marco legal",
+"subtitulo": "",
+"fuente": "",
+"area": "Donación",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Marco legal.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Marco legal.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "⭐ **Donantes de óvulos: Máximo 6 veces (edad máxima 35)\nDonantes de semen: Máximo 40 veces (edad máxima 45)**"
+}
+],
+"orden": 1
+}

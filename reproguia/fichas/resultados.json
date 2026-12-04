@@ -1,0 +1,51 @@
+{
+"id": "resultados",
+"titulo": "Resultados",
+"subtitulo": "",
+"fuente": "",
+"area": "Donación",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Resultados.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Resultados.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "RESULTADOS Y EFICIENCIA DE ESTAS TÉCNICAS"
+},
+{
+"t": "p",
+"x": "La recepción de ovocitos donados constituye uno de los tratamientos con mayor eficiencia en los resultados de todos los que actualmente están disponibles para tratar a las pacientes. El hecho de utilizar óvulos de una mujer joven, sana y sometida a un cribado de salud integral comporta no solo resultados muy elevados de parto por ciclo y transferencia, sino también resultados perinatales como menos riesgos de enfermedad genética para los recién nacidos."
+},
+{
+"t": "p",
+"x": "Es cierto que, en el caso de la recepción de embriones donados, si bien consiste en un tratamiento con mucho recorrido aún, dado que se trata de embriones sobrantes de un ciclo de reproducción asistida previo, donde generalmente se han transferido en primer lugar los embriones de mejor calidad de desarrollo, no suelen tener el mismo potencial reproductivo que un ciclo de recepción de óvulos de donante."
+},
+{
+"t": "p",
+"x": "A ello hay que añadir que, si los embriones provienen de parejas con gametos propios que tienen o padecen problemas de esterilidad, el resultado no sería tan óptimo como cuando se trata de embriones sobrantes de ciclo de donaciones de óvulos o de ambos gametos."
+},
+{
+"t": "p",
+"x": "Los datos del registro de la SEF de 2018 sitúan la tasa de gestación por transferencia embrionaria en fresco de óvulos de donante en un 55,1 % y de parto por transferencia en un 41,4 %."
+},
+{
+"t": "p",
+"x": "Por regla general, se puede decir que, tras la aplicación de tres ciclos de recepción de ovocitos de donante, prácticamente el 100 % de receptoras ya han completado su deseo reproductivo con éxito."
+},
+{
+"t": "p",
+"x": "En el caso de la donación de embriones, por los motivos expuestos anteriormente, la tasa de gestación por transferencia se sitúa en torno al 44 %, y de parto por transferencia, en torno al 31 %."
+}
+],
+"orden": 3
+}

@@ -1,0 +1,123 @@
+{
+"id": "estudio-previo",
+"titulo": "Estudio previo",
+"subtitulo": "",
+"fuente": "",
+"area": "Donación",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Estudio previo.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Estudio previo.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "++Evaluación de los antecedentes médicos y psicológicos personales y familiares de interés:++"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Detectar posibles antecedentes enfermedad genética (3 generaciones previas) + psiquiátricas."
+},
+{
+"x": "Evaluación psicológica (incluido si repite donación)"
+}
+],
+"sty": "'- '"
+},
+{
+"t": "p",
+"x": "++Exploración física general y ginecológica/andrológica:++"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Hemograma/coagulación, perfiles hepáticos y renales."
+},
+{
+"x": "TA, datos de somatometría básicos."
+},
+{
+"x": "Exploración mamaria básica, ginecológica + ECO-TV."
+},
+{
+"x": "Se puede completara la exploración con una citología."
+},
+{
+"x": "Evaluación de RFA mediante ECO + Hormonal."
+}
+],
+"sty": "'- '"
+},
+{
+"t": "p",
+"x": "++Pruebas complementarias de descarte de enfermedades infecciosas transmisibles y evaluación de la carga genética de los donantes:++"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Serología básica: VIH 1-2, VHB, VHC y sífilis. (CMV controvertido)"
+},
+{
+"x": "HTLV I y II, Virus Zika (según procedencia de donante/viajes)"
+},
+{
+"x": "Para poder usar óvulos en fresco, se debe contar con una determinación serológica y de PCR de VIH, VHB y VHC durante el ciclo de donación concreto (entre el inicio de la estimulación y la punción folicular)."
+},
+{
+"x": "Como estudio de base, cariotipo y una batería de enfermedades recesivas genéticas que son prevalentes o graves y que pueden tener impacto grave en la vida del RN:",
+"sub": [
+"Estudio del gen CFTR (FQ), de forma que incluya las variantes patogénicas con elevada frecuencia poblacional y que se expresen con fenotipo grave.",
+"Estudio de las variantes patogénicas más prevalentes en nuestra población relacionadas con la atrofia muscular espinal (SMN1)",
+"Estudio de la sordera neurosensorial no sindrómica (GJB2)",
+"Estudio de hemoglobinopatías (HBA1/HBA2, HBB; alfa-talasemia y beta-talasemia)",
+"Estudio molecular del gen FMR1, relacionado con el síndrome del cromosoma X frágil."
+],
+"sty": "circle"
+}
+],
+"sty": "'- '"
+},
+{
+"t": "h2",
+"x": "Emparejamiento genético"
+},
+{
+"t": "p",
+"x": "Tal y como se ha comentado anteriormente, el emparejamiento inicial entre donante/embrión-receptora se lleva a cabo eminentemente basado en las características físicas. Sin embargo, la incorporación de las pruebas a los donantes y los receptores de las técnicas de las pruebas de cribado masivo de enfermedades genéticas recesivas abre la puerta a la introducción del concepto de «emparejamiento genético»."
+},
+{
+"t": "p",
+"x": "En este sentido, la aplicación de estas pruebas genéticas tiene como objetivo reducir el riesgo de este tipo de enfermedades en el recién nacido. De este modo, cuando se habla de emparejamiento genético desde un punto de vista práctico, significa que, a la hora de combinar dos gametos (femenino y masculino) en el laboratorio de embriología, se evitará unir gametos que sean portadores de la misma enfermedad. Es cierto que, para llevar a cabo este procedimiento, es necesario que las dos partes, en este caso donante de óvulos y la persona que aporte el semen, se hayan realizado estas pruebas de cribado."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! Es importante destacar que la aplicación de estas pruebas no descarta totalmente el riesgo de enfermedad genética en el recién nacido, dado que pueden aparecer mutaciones de novo en el embrión o transmitirse mutaciones raras no incluidas en el cribado de base."
+}
+]
+},
+{
+"t": "p",
+"x": "No se hace con el espíritu de descartar donantes, en el caso de que estos sean portadores.\nEn el caso de detectarlos, solamente se podrán usar sus gametos cuando el gameto con el que se vayan a combinar proceda de un individuo que se ha realizado el estudio de cribado genético y este haya resultado negativo para la enfermedad que porta el donante."
+},
+{
+"t": "p",
+"x": "Hay que potenciar una compatibilidad no sólo física, sino también genética."
+}
+],
+"orden": 2
+}
