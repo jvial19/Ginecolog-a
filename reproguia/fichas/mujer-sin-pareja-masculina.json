@@ -1,0 +1,96 @@
+{
+"id": "mujer-sin-pareja-masculina",
+"titulo": "Mujer sin pareja masculina",
+"subtitulo": "",
+"fuente": "",
+"area": "Estudio básico",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Mujer sin pareja masculina.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Mujer sin pareja masculina.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Los tratamientos que se pueden realizar son:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++Inseminación artificial (IA)++"
+},
+{
+"x": "++Fecundación in vitro (FIV) con semen de donante++"
+}
+]
+},
+{
+"t": "p",
+"x": "En el caso de parejas homosexuales femeninas también se puede optar por:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++Recepción de Ovocitos de la Pareja (ROPA):++ consiste en realizar una estimulación ovárica a una de ellas para obtener los óvulos y fecundarlos en el laboratorio como en una FIV, y transferir los embriones al útero de su pareja, que previamente habrá realizado una preparación del endometrio."
+}
+]
+},
+{
+"t": "h2",
+"x": "Estudio inicial básico:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Todo lo referido en ++anterior página++. Especial hincapié en:"
+}
+]
+},
+{
+"t": "ol",
+"items": [
+{
+"x": "**Confirmar la ovulación y la reserva funcional ovárica**",
+"sub": [
+"Historia menstrual (ciclos regulares y predecibles)",
+{
+"x": "Para establecer un diagnóstico etiológico y adecuar el tratamiento:",
+"sub": [
+"**MEDICIÓN DE PROGESTERONA EN EL DÍA 21 ó 22 (fase lútea) ≥ 10 ng/mL**"
+]
+},
+"RFA y AMH"
+],
+"st": "ol",
+"sty": "lower-roman"
+},
+{
+"x": "Descartar un factor tubo-peritoneal",
+"sub": [
+{
+"x": "Histerosalpingografía:",
+"sub": [
+"En caso de indicarse una FIV como estrategia inicial, el estudio de la permeabilidad tubárica NO estaría indicado.",
+"En caso de indicarse IA se puede ofrecer el estudio de permeabilidad tubárica, de inicio o tras 3 ciclos sin éxito."
+],
+"st": "ol"
+}
+],
+"st": "ol",
+"sty": "lower-roman"
+}
+]
+}
+]
+}

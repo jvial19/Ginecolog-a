@@ -1,0 +1,461 @@
+{
+"id": "estudio-basico-de-esterilidad",
+"titulo": "Estudio básico de esterilidad",
+"subtitulo": "",
+"fuente": "",
+"area": "Estudio básico",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Estudio básico de esterilidad.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Estudio básico de esterilidad.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Causas de disfunción reproductiva:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "30% causa femenina"
+},
+{
+"x": "30% causa masculina"
+},
+{
+"x": "25% causas mixtas"
+},
+{
+"x": "15% esterilidad de causa desconocida"
+}
+]
+},
+{
+"t": "h2",
+"x": "ESTUDIO INICIAL DE LA PAREJA ESTÉRIL"
+},
+{
+"t": "p",
+"x": "Las bases del diagnóstico de esterilidad se sustentan en:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Anamnesis y exploración física."
+},
+{
+"x": "Pruebas de laboratorio."
+},
+{
+"x": "Estudio de la función ovárica."
+},
+{
+"x": "Confirmación de la integridad anatómica del aparato genital."
+},
+{
+"x": "Estudio de la reserva ovárica."
+},
+{
+"x": "Estudio de la calidad seminal."
+}
+]
+},
+{
+"t": "h2",
+"x": "1. PLANTILLA ANAMNESIS DE LA MUJER"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "ul",
+"items": [
+{
+"x": "!!++Antecedentes familiares:++!!",
+"sub": [
+"¿Enfermedades hereditarias que requieren consejo genético? SI / NO",
+"¿Anomalías congénitas? SI / NO",
+"¿Retraso psicomotor? SI / NO",
+"¿Menopausia precoz? SI / NO",
+"¿Trastornos reproductivos? SI / NO",
+"¿Endometriosis? SI / NO",
+"¿Trombofilias? SI / NO"
+]
+},
+{
+"x": "!!++Antecedentes personales++!!",
+"sub": [
+"Hábitos tóxicos (Fumadora de____ con IPA_____) _Para calcular el Índice de Paquetes Año: paquetes/día x años fumando_",
+{
+"x": "FRCV: SI / NO",
+"sub": [
+"HTA: Confirmar buen control tensional. Revisar medicación (¿iECAs/ARA II?)",
+"DM-tipo",
+"Dislipemia"
+]
+},
+{
+"x": "Enfermedades crónicas: SI / NO",
+"sub": [
+"¿Epilepsia? Revisar tratamiento e iniciar toma de ácido fólico 5 mg/día desde 1 mes antes de gestación.",
+"¿Patología tiroidea? SI / NO",
+"Enfermedades inflamatorias crónicas, trastornos inmunitarios (LES, AR…), patología renal y trombofilias congénitas y adquiridas."
+]
+},
+"Cirugías previas",
+{
+"x": "Historia menstrual:",
+"sub": [
+"Edad menarquia",
+"Fórmula menstrual"
+]
+},
+{
+"x": "Historia obstétrica (pareja actual y previas):",
+"sub": [
+{
+"x": "Número y tipo de embarazos anteriores:",
+"sub": [
+"¿Gestaciones ectópicas? SI / NO (¿Tratamiento?)",
+"¿Abortos? SI / NO (¿Semana de gestación? ¿Tratamiento?)",
+"Fecha y tipo de parto. Complicaciones durante la gestación."
+]
+}
+]
+},
+{
+"x": "Historia ginecológica:",
+"sub": [
+"Antecedentes de enfermedades benignas/malignas",
+"Intervenciones quirúrgicas sobre aparato genital femenino y mamas.",
+"Cribado de cáncer de cérvix y de mama (si procede)"
+]
+},
+{
+"x": "Historia de infertilidad:",
+"sub": [
+"Duración",
+"Estudios diagnósticos y tratamientos de reproducción asistida realizados con anterioridad."
+]
+},
+{
+"x": "Historia sexual:",
+"sub": [
+"Frecuencia de RRSS",
+"Anticoncepción",
+"Dispareunia: SI / NO",
+"Antecedentes de ETS o EPI"
+]
+}
+]
+}
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "2. PLANTILLA ANAMNESIS DEL VARÓN"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "ul",
+"items": [
+{
+"x": "!!++Antecedentes familiares:++!!",
+"sub": [
+"¿Enfermedades hereditarias que requieren consejo genético? SI / NO",
+"¿Anomalías congénitas? SI / NO",
+"¿Esterilidad?"
+]
+},
+{
+"x": "!!++Antecedentes personales++!!",
+"sub": [
+"Hábitos tóxicos (Fumadora de____ con IPA_____) _Para calcular el Índice de Paquetes Año: paquetes/día x años fumando_",
+"FRCV: SI / NO (Enumerar)",
+"Enfermedades crónicas: SI / NO",
+"Antecedentes de tratamientos gonadotóxicos (Opiáceos, anabolizantes…)",
+{
+"x": "Exposición ambiental a tóxicos",
+"sub": [
+"Metales pesados, insecticidas, resinas."
+]
+},
+"Antecedentes traumáticos y procedimientos quirúrgicos realizados en el conducto inguinal o aparato genital masculino.",
+"Antecedentes urológicos, ETS y procesos inflamatorios del aparato genital masculino (Orquitis, epididimitis, prostatitis)",
+{
+"x": "Antecedentes de embarazos previos:",
+"sub": [
+"¿Requirió TRA o fueron espontáneos?"
+]
+},
+{
+"x": "Historia sexual:",
+"sub": [
+"Función sexual (erección y eyaculación)"
+]
+}
+]
+}
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "PRUEBAS DE LABORATORIO"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Bioquímica:",
+"sub": [
+"AMH, FSH, LH y 17B-Estradiol (días 2º a 4º ciclo)",
+"PRL y TSH (En caso de sospecha de anovulación-ciclos irregulares, amenorrea secundaria)",
+{
+"x": "En una mujer con ciclos regulares, carece de valor diagnóstico solicitar TSH en ausencia de signos de alteración de la función tiroidea:",
+"sub": [
+"Infertilidad + TSH >2.5-3.5 mUI/L + Anticuerpos antiperoxidasa positivos = Tratamiento Eutirox 25-50 µg/día"
+]
+}
+]
+},
+{
+"x": "Hemograma + Coagulación."
+},
+{
+"x": "Cribado de infecciones:",
+"sub": [
+"Rubéola (_en no inmunizadas, aconsejar vacuna y evitar embarazo en los 28 días posteriores_)",
+"Toxoplasma",
+"VHB, VHC",
+"VIH",
+"Sífilis (_Se realiza habitualmente mediante pruebas no treponémicas: VDRL, RPR_)."
+]
+},
+{
+"x": "Estudio de función ovárica:",
+"sub": [
+"En ciclos regulares: Progesterona una semana antes de fecha probable de regla.",
+"En ciclos irregulares: Progesterona semanal hasta menstruación."
+]
+}
+]
+},
+{
+"t": "p",
+"x": "_**Progesterona > 3 ng/mL en fase medio lútea (días 21º-22º ciclo)= indicativo de ovulación**_"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "TABLA 1 · _INTERPRETACIÓN DE LOS VALORES DE AMH CON RESPECTO A LA RESERVA OVÁRICA_",
+"head": [
+"AMH sérica",
+"Interpretación"
+],
+"rows": [
+[
+"> 5.5 ng/ ml",
+"Elevada (SOP)"
+],
+[
+"1.5 - 3,5 ng/ ml",
+"Normal"
+],
+[
+"1 - 0,6 ng/ ml",
+"Baja"
+],
+[
+"< o.3 ng/ ml",
+"Muy baja"
+]
+]
+},
+{
+"t": "p",
+"x": "En general... (y siempre que se solicite una FSH es recomendable solicitar también LH y 17-b-Estradiol)"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "FSH <1mUI/ml: sugestivo de hipogonadismo hipogonadotropo."
+},
+{
+"x": "FSH >10 mUI/ml: sugestivo de reserva ovárica comprometida."
+},
+{
+"x": "FSH >20 mUI/ml: sugestivo de reserva ovárica agotada."
+},
+{
+"x": "17-b-Estradiol >60-80pg/ml: sugestivo de baja respuesta a la estimulación ovárica."
+}
+]
+},
+{
+"t": "h2",
+"x": "PICO DE LH URINARIO (Kits de ovulación):"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "El valor de estos test presenta un insuficiente nivel de evidencia (hasta un 7% de FP)"
+},
+{
+"x": "No evidencia sobre qué nivel de concentración de LH en orina puede ser ideal para correlacionarse con la ovulación (amplia variación en los umbrales)"
+},
+{
+"x": "Además, la secreción ovulatoria de la LH no es exactamente en \"pico\", sino que es ondulatoria."
+},
+{
+"x": "En cualquier caso, NO utilizar el kit en la muestra de orina de primera hora de la mañana (la liberación de LH comienza después del despertar, ni tras haber ingerido muchos líquidos."
+},
+{
+"x": "El mejor intervalo horario para realizarlo -> entre 12 am y 8 pm"
+}
+]
+},
+{
+"t": "h2",
+"x": "ESTUDIO ECOGRÁFICO"
+},
+{
+"t": "p",
+"x": "**Recuento de folículos antrales (RFA):**\nDe acuerdo con el recuento de Folículos Antrales, la Reserva Ovárica se clasifica en 3 tipos:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "NORMAL: 5 a 10 folículos de 2-10 mm en cada ovario."
+},
+{
+"x": "BAJA: <5 folículos de 2-10 mm en cada ovario."
+},
+{
+"x": "ALTA: >10-12 folículos de 2-10 mm en cada ovario."
+}
+]
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Se puede realizar en cualquier momento del ciclo."
+},
+{
+"x": "Es más fiable en la fase folicular temprana."
+},
+{
+"x": "Los anticonceptivos y los agonistas de GnRH infravaloran el resultado y se obtienen resultados fiables tras 2-3 meses sin tratamiento hormonal."
+},
+{
+"x": "Una RFA < 5-7 se asocia a un menor porcentaje de embarazo por número reducido de ovocitos.\nUna RFA >20 se asocia a un aumento del riesgo de hiperestimulación ovárica."
+}
+]
+},
+{
+"t": "h3",
+"x": "Ecogenicidad endometrial"
+},
+{
+"t": "img",
+"src": "img/estudio-basico-de-esterilidad-1.jpg",
+"alt": "Figura 4. Fases del endometrio en el ciclo menstrual."
+},
+{
+"t": "p",
+"x": "Describirlo según grupo de expertos IETA (Figura):"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Endometrio en fase proliferativa"
+},
+{
+"x": "Endometrio en fase ovulatoria"
+},
+{
+"x": "Endometrio en fase secretora"
+}
+]
+},
+{
+"t": "img",
+"src": "img/estudio-basico-de-esterilidad-2.jpg",
+"alt": "Figura 6-2. Clasificación de las anomalías genitales ESHRE/ESGE."
+},
+{
+"t": "h2",
+"x": "HISTEROSALPINGOGRAFÍA:"
+},
+{
+"t": "p",
+"x": "Profilaxis antibiótica:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Azitromicina 1g dosis única 12 horas antes de procedimiento."
+},
+{
+"x": "Doxiciclina 100mg c/12 horas durante 5 días"
+}
+]
+},
+{
+"t": "p",
+"x": "Fase folicular temprana"
+},
+{
+"t": "p",
+"x": "En ayunas"
+},
+{
+"t": "p",
+"x": "Valorar realización de serología previa (especial interés en C.trachomatis), sobre todo si no se va a realizar profilaxis antibiótica o no se va a optar por solicitar la HSG de entrada."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Se considera que la paciente puede tener un daño tubárico o una infección tubárica activa o previa en caso de que presente títulos de anticuerpos (método ELISA) >1/256"
+}
+]
+},
+{
+"t": "h2",
+"x": "PROTOCOLO DIANÓSTICO-TERAPÉUTICO EN REPRODUCCIÓN"
+},
+{
+"t": "img",
+"src": "img/estudio-basico-de-esterilidad-3.jpg",
+"alt": "Protocolo diagnóstico-terapéutico en reproducción"
+},
+{
+"t": "img",
+"src": "img/estudio-basico-de-esterilidad-4.jpg",
+"alt": "Figura 9-2. Infertilidad masculina. Tipos y causas.",
+"pie": "**Figura 9-2.** Infertilidad masculina. Tipos y causas. ACBVD: ausencia congénita bilateral de los vasos deferentes; _CFTR_: [gen] regulador de la conductancia transmembrana de la fibrosis quística (del inglés, _cystic fibrosis transmembrane conductance regulator [gene]_)."
+}
+]
+}

@@ -1,0 +1,219 @@
+{
+"id": "hormonas",
+"titulo": "Hormonas",
+"subtitulo": "",
+"fuente": "",
+"area": "Estudio básico",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Hormonas.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Hormonas.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "CUANDO HACER EL ANÁLISIS HORMONAL:"
+},
+{
+"t": "img",
+"src": "img/hormonas-1.jpg",
+"alt": "Hormona y día del ciclo: FSH 3-5, LH 3-5, Estradiol 3-5, Prolactina 3-5, Progesterona 21, Antimülleriana (AMH) cualquier momento."
+},
+{
+"t": "h2",
+"x": "VALORES NORMALES:"
+},
+{
+"t": "img",
+"src": "img/hormonas-2.jpg",
+"alt": "Valores normales: FSH, LH, TSH, Estradiol, Progesterona, Prolactina, AMH."
+},
+{
+"t": "img",
+"src": "img/hormonas-3.jpg",
+"alt": "Valores normales: T3, T4, Testosterona, Inhibina."
+},
+{
+"t": "p",
+"x": "**FSH:** Ayuda a determinar la reserva ovárica."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "3 - 9 mUI/ml: buena reserva ovárica."
+},
+{
+"x": "< 6: reserva ovárica excelente"
+},
+{
+"x": "6 - 9: buena"
+},
+{
+"x": "9 – 10: moderada"
+},
+{
+"x": "10 - 13 indican una reserva ovárica disminuida."
+},
+{
+"x": "> 13 mUI/ml: reserva ovárica muy baja, lo cual suele coincidir con el inicio de la menopausia."
+}
+]
+},
+{
+"t": "p",
+"x": "**LH:**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Valores deben situarse entre 2 y 10 mUI/ml."
+},
+{
+"x": "> 20 mUI/ml muestra que la ovulación está a punto de producirse. Junto con la hormona progesterona, la LH ayuda a determinar si se produce la ovulación de forma normal. No obstante, una LH elevada al inicio del ciclo menstrual puede ser indicativa de algunos desórdenes como el síndrome de ovarios poliquísticos (SOP)."
+}
+]
+},
+{
+"t": "p",
+"x": "**TSH:**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Entre 0.2 y 4.7 mUI/ml en día 3 del ciclo."
+},
+{
+"x": "Valores por encima y por debajo indican hiper- e hipotiroidismo, respectivamente. Ambas alteraciones pueden influir negativamente en la ovulación y, por tanto, afectar a la fertilidad."
+}
+]
+},
+{
+"t": "p",
+"x": "**Estradiol (E2):**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "sus valores al inicio de ciclo van desde los 27 pg/ml hasta los 161 pg/ml aproximadamente."
+},
+{
+"x": "<50 pg/ml es lo ideal en una mujer fértil."
+},
+{
+"x": "Niveles anormalmente elevados pueden indicar presencia de quistes o baja reserva ovárica."
+}
+]
+},
+{
+"t": "p",
+"x": "**Progesterona (P4)**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Los valores normales de progesterona en día 21 de ciclo deben situarse entre los 5 y 20 ng/ml para afirmar que se ha producido la ovulación. Lo ideal es que superen las 10 ng/ml."
+},
+{
+"x": "En día 3, la progesterona debe ser menor a 1.5 ng/ml."
+}
+]
+},
+{
+"t": "p",
+"x": "**Prolactina:**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "En mujeres no embarazadas los valores oscilan entre 0 y 20 ng/ml y en mujeres embarazadas van de 10 a 300 ng/ml."
+},
+{
+"x": "Valores de prolactina superiores a 30 ng/ml indican que hay un problema de hiperprolactinemia, con lo que la regulación hormonal puede estar alterada y con ello también la ovulación. Además, valores fuera del embarazo por encima de 80 ng/ml sugieren un mal funcionamiento de la hipófisis que puede ser causado por un tumor o por SOP."
+}
+]
+},
+{
+"t": "p",
+"x": "**AMH:**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Entre 0,7-1 y 3,5 ng/ml es lo normal."
+},
+{
+"x": "Un nivel de AMH por debajo de 0,7-1 ng/ml indica baja reserva ovárica"
+},
+{
+"x": ">3.5 ng/ml pueden indicar un desarrollo ovárico excesivo y, por tanto, se debe tener especial cuidado con la estimulación ovárica en los tratamientos de reproducción asistida."
+}
+]
+},
+{
+"t": "p",
+"x": "**Triodotironina libre (T3):**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Su valor en día 3 debe estar entre 1.4 y 4.4 pg/ml aproximadamente."
+}
+]
+},
+{
+"t": "p",
+"x": "**Tiroxina libre (T4):**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Debe situarse entre 0.8 y 2 ng/dl. Valores bajos pueden indicar insuficiencia de la glándula tiroidea o mal funcionamiento de la hipófisis."
+}
+]
+},
+{
+"t": "p",
+"x": "**Testosterona total (T):**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Los valores normales en la mujer se sitúan entre los 24 y 47 ng/dl."
+},
+{
+"x": "Valores muy elevados pueden indicar síndrome de ovario poliquístico."
+}
+]
+},
+{
+"t": "p",
+"x": "**Inhibina B:**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "< 45 pg/ml muestran alteraciones de la reserva ovárica o mala respuesta a la estimulación."
+}
+]
+}
+]
+}

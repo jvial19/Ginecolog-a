@@ -1,0 +1,153 @@
+{
+"id": "fragmentacion-adn-espermatico",
+"titulo": "Fragmentación ADN espermático",
+"subtitulo": "",
+"fuente": "",
+"area": "Estudio básico",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Fragmentación ADN espermático.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Fragmentación ADN espermático.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "La fragmentación del ADN espermático hace referencia a **roturas en el material genético que contiene el espermatozoide**. Esta fragmentación puede ser de cadena sencilla o de cadena doble, según las cadenas de ADN que se vean afectadas por la rotura."
+},
+{
+"t": "p",
+"x": "Cualquier alteración en el ADN de los espermatozoides del varón podrá ser una causa de infertilidad masculina, ya que la integridad del material genético es esencial para que el desarrollo embrionario ocurra de manera normal."
+},
+{
+"t": "p",
+"x": "Por tanto, con un elevado número de lesiones en el ADN de los espermatozoides, la probabilidad de conseguir un embarazo y que este llegue a término puede verse reducida:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Menor tasa de fecundación."
+},
+{
+"x": "Peor calidad embrionaria."
+},
+{
+"x": "Menor tasa de implantación."
+},
+{
+"x": "Mayor tasa de abortos espontáneos."
+}
+]
+},
+{
+"t": "p",
+"x": "Es posible que hombres que presentan valores normales del seminograma tengan un alto índice de fragmentación en el ADN de sus espermatozoides. No obstante, lo más probable es que ++el nivel de fragmentación sea elevado cuando los parámetros seminales están alterados.++"
+},
+{
+"t": "h2",
+"x": "RESULTADOS:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Fragmentación **baja o normal (< 15-20%)**: se considera que la muestra seminal es de ++buena calidad++. Con estos niveles, el ovocito suele ser capaz de reparar el daño genético del espermatozoide tras la fecundación, permitiendo el desarrollo de un embrión sano."
+},
+{
+"x": "Fragmentación **intermedia (20% - 30%)**: existe un ++daño moderado++. En estos casos, la probabilidad de embarazo natural o mediante inseminación artificial puede verse reducida, siendo recomendable evaluar otras técnicas o tratamientos antioxidantes."
+},
+{
+"x": "Fragmentación **alta o patológica (> 30%)**: indica un ++daño severo en el material genético.++ Estos valores se asocian frecuentemente con tasas de fecundación bajas, mala calidad embrionaria y un mayor riesgo de aborto espontáneo. En este escenario, suelen recomendarse técnicas de selección espermática avanzada o el uso de espermatozoides testiculares."
+}
+]
+},
+{
+"t": "p",
+"x": "Es importante destacar que la interpretación de los resultados del análisis de la fragmentación espermática siempre debe realizarla un especialista, ya que un índice de fragmentación elevado no imposibilita necesariamente el embarazo. Sin embargo, será necesario proponer las opciones de tratamiento más adecuadas."
+},
+{
+"t": "h2",
+"x": "INDICACIONES:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Esterilidad de causa desconocida."
+},
+{
+"x": "Fallos de implantación repetidos."
+},
+{
+"x": "Embriones de mala calidad."
+},
+{
+"x": "Varicocele."
+},
+{
+"x": "Abortos de repetición."
+},
+{
+"x": "Varón mayor de 45 años."
+},
+{
+"x": "Enfermedades crónicas como la diabetes."
+},
+{
+"x": "Hombres fumadores."
+},
+{
+"x": "Resultados del seminograma alterados."
+}
+]
+},
+{
+"t": "h2",
+"x": "CAUSAS:"
+},
+{
+"t": "p",
+"x": "Existen diversos factores que pueden provocar el aumento de roturas en el ADN de los espermatozoides, pero entre las causas más frecuentes están las siguientes:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Elevada temperatura testicular:** debido a episodios de fiebre alta, presencia de varicocele o, incluso, por llevar ropa ajustada."
+},
+{
+"x": "**Tratamientos farmacológicos**"
+},
+{
+"x": "**Exposición a contaminantes:** los pesticidas y ciertos compuestos químicos pueden causar el daño del ADN del espermatozoide."
+},
+{
+"x": "**Tabaquismo**"
+},
+{
+"x": "**Edad avanzada:** la fragmentación del ADN espermático aumenta con la edad, sobre todo, a partir de los 45 años."
+}
+]
+},
+{
+"t": "h2",
+"x": "TRATAMIENTO:"
+},
+{
+"t": "p",
+"x": "Algunas de las causas que provocan fragmentación del ADN espermático no siempre se pueden tratar. En otros casos, puede ser útil un ++cambio en el estilo de vida++ o un tratamiento con ++antioxidantes++ para mejorar la calidad seminal."
+},
+{
+"t": "p",
+"x": "Como hemos mencionado, el estrés oxidativo causado por el aumento de radicales libres en el organismo del varón provoca daños en el ADN de los espermatozoides. Por tanto, será necesario llevar un estilo de vida saludable y una dieta variada y equilibrada para poder disminuir estos niveles de fragmentación en el ADN espermático."
+}
+]
+}

@@ -1,0 +1,177 @@
+{
+"id": "preservacion-ovocitaria",
+"titulo": "Preservación ovocitaria",
+"subtitulo": "",
+"fuente": "",
+"area": "Estudio básico",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Preservación ovocitaria.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Preservación ovocitaria.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Las principales indicaciones serían:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Edad"
+},
+{
+"x": "Procesos iatrogénicos (tratamiento gonadotóxicos y/o quirúrgicos)"
+},
+{
+"x": "Procesos NO iatrogénicos (genéticos, inmunes)"
+},
+{
+"x": "Identidad de género"
+}
+]
+},
+{
+"t": "p",
+"x": "**La vitrificación de ovocitos se considera actualmente el método de elección para preservación en edad reproductiva**"
+},
+{
+"t": "h2",
+"x": "1. EDAD"
+},
+{
+"t": "p",
+"x": "Los ovarios poseen un **++número++** fijo y limitado de folículos primordiales al nacimiento que constituyen la reserva ovárica (RO). Esta cantidad va disminuyendo a lo largo de la vida:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Al nacimiento: 2M de folículos"
+},
+{
+"x": "Menarquia: 500k"
+},
+{
+"x": ">37-38 años: 25k"
+},
+{
+"x": "50 años: Menopausia"
+}
+]
+},
+{
+"t": "p",
+"x": "El término \"**++calidad++** ovocitaria\" se refiere principalmente a la prevalencia que estos tienen en generar embriones aneuploides, en gran parte por la disfunción del huso meiótico asociado a la edad:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "20-34 años: ovocitos metafase II con aneuploidías entre 5,2-10%"
+},
+{
+"x": "35-40 años: 2.5-28,1%"
+},
+{
+"x": "42-43 años: en torno al 50%"
+},
+{
+"x": ">45 años: casi el 100%"
+}
+]
+},
+{
+"t": "p",
+"x": "_Si estudiáramos los embriones, estos datos serían superponibles_"
+},
+{
+"t": "h2",
+"x": "2. INDICACIÓN MÉDICA ONCOLÓGICA"
+},
+{
+"t": "p",
+"x": "La **radioterapia** causa ++daño ovárico++ y esterilidad permanente, ya que el DNA de los folículos ováricos es extremadamente vulnerable a las radiaciones ionizantes. Considerar también su efecto en el ++útero++ y en una gestación posterior, existiendo mayor riesgo de complicaciones obstétricas como el aborto, parto pretérmino y bajo peso al nacer."
+},
+{
+"t": "p",
+"x": "La **quimioterapia** lesiona las células de la granulosa, teca y los ovocitos, produciéndose una marcada pérdida folicular. Además, la lesión de los vasos sanguíneos y la fibrosis cortical ovárica focal son otras posibles consecuencias."
+},
+{
+"t": "h2",
+"x": "3. INDICACIÓN MÉDICA NO ONCOLÓGICA"
+},
+{
+"t": "p",
+"x": "Incluye todas aquellas indicaciones médicas de la preservación de la fertilidad en pacientes con riesgo de insuficiencia ovárica prematura por:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++Trasplante de médula ósea++: anemia de células falciformes, talasemia mayor, anemia aplásica, enfermedades autoinmunes que no responden a la terapia con inmunosupresores."
+},
+{
+"x": "Enfermedades autoinmunes que requiere inmunoterapia: LES, AR, Enfermedad de Behçet, enfermedad de Wegener, esclerosis múltiples…"
+},
+{
+"x": "Patología ovárica quirúrgica: quistes de ovario recurrentes, endometriosis…"
+},
+{
+"x": "Patologías genéticas: cromosomas sexuales, mutaciones genéticas del cr X, mutaciones de genes autosómicos, síndrome de Turner, Galactosemia, síndrome del X frágil, BRCA 1-2."
+}
+]
+},
+{
+"t": "h2",
+"x": "4. TRANSGÉNERO"
+},
+{
+"t": "p",
+"x": "Hombre transgénero -> Mujer a Hombre (FTM, _female to male_)\nLos tratamientos de reasignación de género, tanto hormonales como quirúrgicos, afectan al potencial reproductivo futuro del paciente transgénero."
+},
+{
+"t": "p",
+"x": "++Terapia hormonal:++ indicada para frenar el desarrollo puberal en el sexo asignado usando análogos de GnRH y posteriormente inducir el desarrollo de caracteres sexuales secundarios en el sexo sentido, con hormonas sexuales (testosterona), aliviando así la disforia de género."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "El tratamiento con testosterona:",
+"sub": [
+"Mantenimiento de por vida (niveles en rango fisiológico normal del sexo masculino)",
+{
+"x": "Produce efectos sobre las gónadas, que pueden afectar a la fertilidad:",
+"sub": [
+"Hiperplasia endometrial",
+"Hiperplasia del estroma ovárico",
+"Poliquistosis ovárica",
+"Atresia folicular",
+"Fallo ovárico prematuro"
+]
+},
+{
+"x": "Aunque estos efectos son reversibles (se han reportado nacimientos en hombres que habían recibido previamente tratamiento con testosterona), los datos sobre los efectos a largo plazo de los tratamientos hormonales sobre la preservación de la fertilidad son limitados.",
+"sub": [
+"Se desconoce si existe un umbral de tiempo a partir del cual existe un daño irreversible en las gónadas."
+]
+}
+]
+}
+]
+},
+{
+"t": "p",
+"x": "→ **Por todo ello, se recomienda que el asesoramiento reproductivo se dé ANTES de iniciar el tratamiento hormonal.**"
+}
+]
+}

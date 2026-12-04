@@ -140,6 +140,8 @@ details.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:cen
 .tile b{font-size:16.5px;line-height:1.2}.tile span{font-size:13.5px;color:var(--mut)}
 .ahead{display:flex;align-items:center;gap:12px;margin:4px 0 14px}.ahead .ic{width:48px;height:48px;border-radius:12px;background:light-dark(#fbe6f0,#3e2534);color:var(--plum);display:grid;place-items:center;flex:none}
 .ahead h2{font-size:26px;line-height:1.1;margin:0}.ahead p{margin:2px 0 0;color:var(--mut);font-size:14px}
+.tw{margin:12px 0;overflow-x:auto}.tt{font-weight:700;margin-bottom:6px}
+table.gt{border-collapse:collapse;min-width:min(100%,420px)}table.gt th,table.gt td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}table.gt th{background:var(--soft)}
 .box{border:1.5px solid var(--plum);border-radius:10px;padding:4px 14px;margin:12px 0}
 .hlr{color:var(--con)}
 p.flecha{color:var(--mut)}
@@ -232,16 +234,21 @@ function grade(ne,fr){
 /* --- render de una ficha --- */
 function sections(f){
   const out=[];let s=null;
-  for(const b of f.bloques){if(b.t==='h2'){s={title:b.x.replace(/^\d+\s*·\s*/,''),num:(b.x.match(/^(\d+)/)||[])[1],blocks:[]};out.push(s)}else if(s)s.blocks.push(b)}
+  for(const b of f.bloques){if(b.t==='h2'){s={title:b.x.replace(/^\d+\s*·\s*/,''),num:(b.x.match(/^(\d+)/)||[])[1],blocks:[]};out.push(s)}else{if(!s){s={title:'',num:null,blocks:[]};out.push(s)}s.blocks.push(b)}}
   return out;
 }
+const lsty=v=>v?` style="list-style-type:${esc(v)}"`:'';
+function subList(it){if(!it||typeof it==='string'||!it.sub)return'';const t=it.st==='ol'?'ol':'ul';
+  return`<${t}${lsty(it.sty)}>${it.sub.map(x=>typeof x==='string'?`<li>${fmt(x)}</li>`:`<li>${fmt(x.x)}${subList(x)}</li>`).join('')}</${t}>`}
+const flatIt=it=>typeof it==='string'?it:[it.x,...(it.sub||[]).map(flatIt)].join(' ');
 function blockHtml(b,fid,si,bi){
   const id=`${fid}-${si}-${bi}`;
   if(b.t==='h3')return`<h4 id="${id}">${fmt(b.x)}</h4>`;
   if(b.t==='p')return`<p id="${id}"${b.c?` class="${esc(b.c)}"`:''}>${fmt(b.x)}</p>`;
   if(b.t==='box')return`<div class="box" id="${id}">${b.blocks.map((x,j)=>blockHtml(x,fid,si,bi+'-'+j)).join('')}</div>`;
   if(b.t==='img')return`<figure class="fig" id="${id}"><img src="fichas/${esc(b.src)}" alt="${esc(b.alt||'')}" loading="lazy">${b.pie?`<figcaption>${fmt(b.pie)}</figcaption>`:''}</figure>`;
-  if(b.t==='ol'||b.t==='ul')return`<${b.t} id="${id}">${b.items.map((it,i)=>`<li id="${id}-${i}">${fmt(it.x)}${it.sub?'<ul>'+it.sub.map(x=>`<li>${fmt(x)}</li>`).join('')+'</ul>':''}</li>`).join('')}</${b.t}>`;
+  if(b.t==='ol'||b.t==='ul')return`<${b.t} id="${id}"${lsty(b.sty)}>${b.items.map((it,i)=>`<li id="${id}-${i}">${fmt(it.x)}${subList(it)}</li>`).join('')}</${b.t}>`;
+  if(b.t==='table'&&b.grid)return`<div class="tw" id="${id}">${b.titulo?`<div class="tt">${fmt(b.titulo)}</div>`:''}<table class="gt"><thead><tr>${b.head.map(h=>`<th>${fmt(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r,i)=>`<tr id="${id}-${i}">${r.map(c=>`<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   if(b.t==='table'){
     const H=b.head.map(norm);const ine=H.indexOf('ne'),ifr=H.indexOf('fr');
     const iln=H.indexOf('linea'),irs=H.indexOf('respaldo');
@@ -259,12 +266,12 @@ function showFicha(f,target,old){
   const secs=sections(f);
   const src=secs.find(s=>s.num==='0'),rest=secs.filter(s=>s!==src);
   main.innerHTML=`<div class="fhead"><h2>${esc(f.titulo)}</h2><p>${[f.subtitulo,f.fuente,'ficha del '+fdate(f.actualizada)].filter(Boolean).map(esc).join(' · ')}</p></div>
-  <nav class="chips" aria-label="Secciones">${rest.map(s=>`<button class="chip" data-go="${f.id}-s${secs.indexOf(s)}">${esc(s.title.replace('Claves en 30 segundos','Claves 30 s').replace('Seguimiento y derivación','Seguimiento'))}</button>`).join('')}${src?`<button class="chip" data-go="${f.id}-src">Fuente</button>`:''}</nav>
+  <nav class="chips" aria-label="Secciones">${rest.filter(s=>s.title).map(s=>`<button class="chip" data-go="${f.id}-s${secs.indexOf(s)}">${esc(s.title.replace('Claves en 30 segundos','Claves 30 s').replace('Seguimiento y derivación','Seguimiento'))}</button>`).join('')}${src?`<button class="chip" data-go="${f.id}-src">Fuente</button>`:''}</nav>
   ${old?`<div class="pend"><b>Versión antigua (${esc(old.v)}, ${esc(fdate(old.fecha))}).</b> Solo para consulta. <button class="chip" data-f="${f.id}">Volver a la versión actual</button></div>`:''}
   ${changesHtml(f,old)}
   ${f.bloques.some(b=>b.t==='table'&&b.head.map(norm).includes('ne'))?LEG_NE:''}
   ${f.pendiente?`<div class="pend"><b>Pendiente de decidir.</b> ${esc(f.pendiente)}</div>`:''}
-  ${rest.map(s=>{const si=secs.indexOf(s);return`<section class="s" id="${f.id}-s${si}"><h3>${esc(s.title)}</h3>${s.blocks.map((b,bi)=>b.t==='ol'&&/claves/i.test(s.title)?blockHtml(b,f.id,si,bi).replace('<ol','<ol class="keys"'):blockHtml(b,f.id,si,bi)).join('')}</section>`}).join('')}
+  ${rest.map(s=>{const si=secs.indexOf(s);return`<section class="s" id="${f.id}-s${si}">${s.title?`<h3>${esc(s.title)}</h3>`:''}${s.blocks.map((b,bi)=>b.t==='ol'&&/claves/i.test(s.title)?blockHtml(b,f.id,si,bi).replace('<ol','<ol class="keys"'):blockHtml(b,f.id,si,bi)).join('')}</section>`}).join('')}
   ${src?`<details class="src" id="${f.id}-src"><summary>Ficha de la fuente y leyenda</summary>${src.blocks.map((b,bi)=>blockHtml(b,f.id,secs.indexOf(src),bi)).join('')}</details>`:''}
   ${old?'':histHtml(f)}
   <footer>${f.pdf?'Fuente: '+esc(f.pdf):'Resumen de la guía para consulta rápida; no sustituye al documento original ni al juicio clínico.'}${f.doc?` <a href="${esc(f.doc)}">Ver ficha completa editable</a>.`:''}</footer>`;
@@ -282,7 +289,7 @@ function indexFicha(f){
   units.push({f,w:100,txt:norm(f.titulo+' '+f.subtitulo),where:'Ficha',show:f.subtitulo||f.titulo});
   units.push({f,w:70,txt:norm((f.sinonimos||[]).join(' · ')+' '+f.area),where:'Términos relacionados',show:(f.sinonimos||[]).join(' · ')});
   (f.aportes||[]).forEach(a=>units.push({f,w:16,head:norm(a.fila||''),txt:norm([a.seccion,a.fila,a.texto,srcOf(f,a.fuente).cita].join(' ')),where:(a.seccion||'Aporte')+(a.fila?' › '+a.fila:'')+(isNew(a.fecha)?' · Nuevo':''),show:a.texto,id:`${f.id}-ap-${a.id}`}));
-  secs.forEach((s,si)=>{let sub=s.title;
+  secs.forEach((s0,si)=>{const s={...s0,title:s0.title||f.titulo};let sub=s.title;
     units.push({f,w:30,txt:norm(s.title),where:s.title,show:'Ir a la sección',id:`${f.id}-s${si}`});
     const walk=(b,bi)=>{const id=`${f.id}-${si}-${bi}`;
       if(b.t==='box'){b.blocks.forEach((x,j)=>walk(x,bi+'-'+j));return}
@@ -290,7 +297,7 @@ function indexFicha(f){
       if(b.t==='h3'){sub=b.x.replace(/^\d+\.\d+\s*/,'');units.push({f,w:30,txt:norm(b.x),where:s.title,show:b.x,id});return}
       const where=sub===s.title?s.title:s.title+' › '+sub;
       if(b.t==='p')units.push({f,w:8,txt:norm(b.x),where,show:b.x,id});
-      if(b.t==='ol'||b.t==='ul')b.items.forEach((it,i)=>units.push({f,w:10,txt:norm(it.x+' '+(it.sub||[]).join(' ')),where,show:it.x,id:`${id}-${i}`}));
+      if(b.t==='ol'||b.t==='ul')b.items.forEach((it,i)=>units.push({f,w:10,txt:norm(flatIt(it)),where,show:it.x,id:`${id}-${i}`}));
       if(b.t==='table')b.rows.forEach((r,i)=>units.push({f,w:14,head:norm(r[0]),txt:norm(r.join(' ')),where,show:`**${plain(r[0])}** · ${plain(r[1]||'')}`,id:`${id}-${i}`}));
     };s.blocks.forEach(walk)});
 }

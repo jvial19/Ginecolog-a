@@ -1,0 +1,110 @@
+{
+"id": "fish",
+"titulo": "FISH",
+"subtitulo": "",
+"fuente": "",
+"area": "Estudio básico",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "FISH.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (FISH.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "La hibridación in situ fluorescente (FISH) es una técnica citogenética que consiste en aplicar sondas de ADN específicas para determinadas regiones cromosómicas. En el análisis habitual se evalúan los cromosomas 13, 18, 21, X e Y. Sin embargo, este estudio se puede ampliar a otros cromosomas."
+},
+{
+"t": "p",
+"x": "El objetivo del FISH espermático es detectar la **dotación cromosómica**, es decir, el número de copias de cada cromosoma en los espermatozoides. Así, se puede obtener un resultado normal o un resultado patológico con mayor probabilidad de generar embriones con alteraciones cromosómicas."
+},
+{
+"t": "p",
+"x": "El FISH se indica especialmente en parejas con **abortos de repetición** o **fallos de implantación** y en varones con **baja calidad seminal**. Esta técnica complementaria también se recomienda en aquellos varones con un **cariotipo alterado**."
+},
+{
+"t": "p",
+"x": "Los hombres pueden presentar un porcentaje de espermatozoides con un número de cromosomas diferente a 23. Sin embargo, si ese porcentaje está dentro de unos valores de referencia, se va a considerar normal. si el porcentaje de espermatozoides con un número de cromosomas diferente a 23 sobrepasa los valores de referencia, hay un mayor riesgo de transmitir anomalías cromosómicas a su descendencia"
+},
+{
+"t": "img",
+"src": "img/fish-1.jpg",
+"alt": "FISH normal y FISH alterado"
+},
+{
+"t": "h2",
+"x": "INDICACIONES:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Fallos de implantación"
+},
+{
+"x": "Abortos de repetición"
+},
+{
+"x": "Pacientes sometidos a un tratamiento oncológico"
+},
+{
+"x": "Embarazo previo con alguna alteración cromosómica"
+},
+{
+"x": "Alteraciones en el cariotipo"
+},
+{
+"x": "Esterilidad de origen desconocido"
+},
+{
+"x": "Edad avanzada"
+},
+{
+"x": "Alteraciones seminales: oligozoospermia, astenozoospermia y/o teratozoospermia"
+}
+]
+},
+{
+"t": "h2",
+"x": "RESULTADO:"
+},
+{
+"t": "p",
+"x": "Una vez se obtiene el resultado, se da al paciente unos índices de error en la meiosis de sus espermatozoides. Si estos índices están dentro de la normalidad (_valores > 3.1_), el FISH indica que ese hombre presenta espermatozoides con un contenido genético normal en su eyaculado."
+},
+{
+"t": "p",
+"x": "Si por el contrario se observa alguna alteración que indique una mayor proporción de espermatozoides con una alteración cromosómica determinada, sería recomendable recurrir a algunas de las siguientes opciones:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Realizar un diagnóstico genético preimplantacional (DGP)"
+},
+{
+"x": "Realizar un diagnóstico prenatal en caso de gestación"
+},
+{
+"x": "Recurrir a un tratamiento con semen de donante en los casos de alteraciones muy graves"
+}
+]
+},
+{
+"t": "p",
+"x": "El FISH **no es un método de selección espermática** sino que es una prueba diagnóstica que **ayuda a elegir la mejor opción reproductiva** en función de los resultados obtenidos."
+},
+{
+"t": "p",
+"x": "**++Si FISH alterado:++** Las consecuencias que se pueden esperar después de un resultado de FISH patológico son una menor tasa de implantación, una menor tasa de gestación, una mayor tasa de aborto y un mayor riesgo de malformación."
+}
+]
+}
