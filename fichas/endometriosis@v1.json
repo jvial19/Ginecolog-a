@@ -1,0 +1,755 @@
+{
+ "id": "endometriosis",
+ "titulo": "Endometriosis",
+ "subtitulo": "Diagnóstico y manejo integral",
+ "fuente": "GAP SEGO 2026",
+ "area": "Ginecología general",
+ "actualizada": "2026-12-04",
+ "doc": "https://claude.ai/artifact/C6aWdQp9ek7TYfUkFn9SK7",
+ "sinonimos": [
+  "endometrioma",
+  "quiste endometriósico",
+  "endometriosis profunda",
+  "EP",
+  "dismenorrea",
+  "dolor pélvico crónico",
+  "DPC",
+  "dispareunia",
+  "disquecia",
+  "ENZIAN",
+  "rASRM",
+  "EFI"
+ ],
+ "pendiente": "Discrepancias (*): falta decidir si se muestra el grado del texto o el de la tabla I. De momento se muestra el del texto y se anota el de la tabla.",
+ "version": 1,
+ "fuentes": [
+  {
+   "id": "sego2026",
+   "cita": "SEGO. Guía de Asistencia Práctica: Endometriosis, diagnóstico y manejo integral. Sección de Endoscopia, 2026.",
+   "tipo": "Guía base",
+   "base": true
+  }
+ ],
+ "aportes": [],
+ "historial": [
+  {
+   "v": 1,
+   "fecha": "2026-12-04",
+   "resumen": "Versión inicial a partir de la GAP SEGO 2026.",
+   "archivo": "endometriosis@v1.json"
+  }
+ ],
+ "bloques": [
+  {
+   "t": "h2",
+   "x": "0 · Ficha de la fuente"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Campo",
+    "Contenido"
+   ],
+   "rows": [
+    [
+     "Documento",
+     "GAP SEGO _Endometriosis: diagnóstico y manejo integral_, 2026 (Sección de Endoscopia), 58 recomendaciones (tabla I, pp. 38–44)"
+    ],
+    [
+     "Búsqueda",
+     "PubMed, Cochrane, Embase · enero 2000 – diciembre 2025"
+    ],
+    [
+     "Revisión prevista",
+     "≤ 5 años"
+    ],
+    [
+     "Fuera de alcance",
+     "Protocolos detallados de reproducción asistida y técnica quirúrgica paso a paso"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Leyenda usada en toda la ficha**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**NE** (nivel de evidencia): **A** alta · **M** moderada · **B** baja · **MB** muy baja."
+    },
+    {
+     "x": "**FR** (fuerza de recomendación): **↑↑** fuerte a favor · **↑** débil a favor · **↓** débil en contra · **↓↓** fuerte en contra."
+    },
+    {
+     "x": "**(*)** = el texto de la guía y su tabla I dan valores distintos; se muestra el del texto y se anota el de la tabla."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "1 · Claves en 30 segundos"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "**Diagnóstico clínico + ECO TV experta.** No hace falta laparoscopia para diagnosticar ni para iniciar tratamiento."
+    },
+    {
+     "x": "**Nada de CA-125 ni biomarcadores** para diagnosticar o seguir."
+    },
+    {
+     "x": "**1.ª línea: hormonal continuo** (AHC o progestágeno) si no hay deseo gestacional inmediato. Reevaluar a los 3–6 meses."
+    },
+    {
+     "x": "**2.ª línea (refractario):** agonistas GnRH + add-back o antagonistas orales GnRH; IA solo en casos puntuales."
+    },
+    {
+     "x": "**Cirugía solo con fin terapéutico:** dolor refractario o afectación orgánica. Profunda compleja, en centro con experiencia y equipo multidisciplinar."
+    },
+    {
+     "x": "**Endometrioma: individualizar** pensando en la reserva ovárica; stripping si se opera; escleroterapia con etanol como alternativa."
+    },
+    {
+     "x": "**Tras cirugía conservadora sin deseo gestacional: supresión hormonal** a largo plazo."
+    },
+    {
+     "x": "**Seguimiento clínico**, no por imagen sistemática. Sin cribado oncológico específico salvo signos sospechosos."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "2 · Diagnóstico"
+  },
+  {
+   "t": "p",
+   "x": "El diagnóstico es clínico y por imagen; la laparoscopia ya no es necesaria para diagnosticar ni para empezar tratamiento."
+  },
+  {
+   "t": "p",
+   "x": "**Cuándo sospechar:** dismenorrea secundaria progresiva, dolor pélvico crónico, dispareunia profunda, disquecia, dolor cíclico intestinal o urinario, infertilidad. Los síntomas digestivos son casi tan frecuentes como los ginecológicos y no implican por sí afectación intestinal. Factores de riesgo: menarquia precoz, ciclos cortos, flujo abundante, nuliparidad, familiar de 1.er grado (RR ×5–7)."
+  },
+  {
+   "t": "p",
+   "x": "**Exploración:** bimanual estructurada con palpación de uterosacros, tabique rectovaginal y órganos pélvicos; orienta pruebas y planificación quirúrgica."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Qué dice la guía",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "Alto índice de sospecha",
+     "Dismenorrea severa progresiva, DPC o infertilidad, sobre todo con factores de riesgo",
+     "A",
+     "↑↑"
+    ],
+    [
+     "ECO transvaginal experta",
+     "**Primera línea**; mapeo multicompartimental (ver GAP SEGO de ecografía en endometriosis profunda, 2020)",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Resonancia magnética",
+     "Complementaria en sospecha de profunda compleja o afectación intestinal extensa",
+     "M",
+     "↑↑"
+    ],
+    [
+     "CA-125",
+     "No de rutina para el diagnóstico",
+     "M",
+     "↓↓"
+    ],
+    [
+     "microARN, mARN, otros perfiles",
+     "Solo en investigación",
+     "M",
+     "↓↓"
+    ],
+    [
+     "Laparoscopia diagnóstica",
+     "No realizarla con fin diagnóstico; una negativa no excluye endometriosis",
+     "B",
+     "↓ (*) tabla: «baja a favor»"
+    ],
+    [
+     "Cribado en asintomáticas",
+     "No hacer cribado poblacional",
+     "M",
+     "↓↓"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Interpretar la imagen siempre junto con la anamnesis y la exploración. En casos dudosos o discordantes, valoración individualizada y, excepcionalmente, confirmación quirúrgica."
+  },
+  {
+   "t": "p",
+   "x": "**Fenotipos:** peritoneal superficial · endometrioma ovárico · profunda (infiltra > 5 mm bajo el peritoneo). Pueden coexistir."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Clasificación",
+    "Uso recomendado",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "rASRM (I–IV)",
+     "Describir la extensión en contexto quirúrgico",
+     "M",
+     "↑↑"
+    ],
+    [
+     "ENZIAN (u, m, s)",
+     "Completar rASRM en profunda para planificar cirugía; estimable por ECO (u) y RM (m)",
+     "M",
+     "↑↑"
+    ],
+    [
+     "EFI",
+     "Asesoramiento reproductivo en intervenidas con deseo gestacional",
+     "M",
+     "↑"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Adolescentes:** sospechar ante DPC o dismenorrea desde la menarquia, persistente o intensa, con alto consumo de analgésicos, impacto funcional (absentismo) o antecedente familiar; atender a síndromes de dolor crónico y salud mental (M, ↑↑). RM si la ECO no es diagnóstica, sobre todo si falla el tratamiento hormonal (M, ↑↑). Biomarcadores no determinantes; el CA-125 es más bajo a esta edad (B, ↓)."
+  },
+  {
+   "t": "h2",
+   "x": "3 · Tratamiento"
+  },
+  {
+   "t": "p",
+   "x": "El tratamiento hormonal continuo es la primera línea si no hay deseo gestacional inmediato; ningún fármaco hormonal ha demostrado ser superior a otro, así que se elige por perfil, tolerancia y objetivos (anticoncepción, fertilidad, efectos adversos)."
+  },
+  {
+   "t": "h3",
+   "x": "3.1 Secuencia práctica (algoritmos 1, 2 y 4 de la guía)"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "Sospecha clínica → ECO TV experta."
+    },
+    {
+     "x": "Imagen compatible, o no concluyente con alta sospecha → **iniciar hormonal, preferible pauta continua**."
+    },
+    {
+     "x": "**Reevaluar a los 3–6 meses:**",
+     "sub": [
+      "Buen control y tolerancia → mantener a largo plazo.",
+      "Sin mejoría o efectos adversos → cambiar a otro de 1.ª línea o pasar a 2.ª línea."
+     ]
+    },
+    {
+     "x": "Dolor persistente pese a 2.ª línea, o afectación orgánica → valoración multidisciplinar y **valorar cirugía** en centro con experiencia."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.2 Tratamiento médico"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación / matiz",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "**AHC** (continua o cíclica)",
+     "**1.ª línea** sin deseo gestacional inmediato. La continua parece controlar mejor al evitar el sangrado por deprivación",
+     "A",
+     "↑↑"
+    ],
+    [
+     "**Progestágenos continuos** (dienogest, AMP, noretisterona…)",
+     "**1.ª línea alternativa**, eficacia comparable a AHC; útiles si hay contraindicación de estrógenos",
+     "A",
+     "↑↑"
+    ],
+    [
+     "**DIU-LNG**",
+     "Dismenorrea y dolor pélvico, sobre todo tras cirugía conservadora",
+     "M",
+     "↑↑"
+    ],
+    [
+     "**Agonistas GnRH**",
+     "**2.ª línea** en refractario; add-back si el tratamiento es prolongado",
+     "A",
+     "↑↑"
+    ],
+    [
+     "**Antagonistas orales GnRH**",
+     "**2.ª línea** en dolor moderado-grave refractario a 1.ª línea",
+     "A",
+     "↑↑"
+    ],
+    [
+     "**Inhibidores de aromatasa**",
+     "Casos puntuales refractarios; profunda con cirugía contraindicada; menopausia con alto riesgo quirúrgico. Peor tolerancia",
+     "B",
+     "↑"
+    ],
+    [
+     "**Hormonal continuo a largo plazo**",
+     "Reduce la recurrencia sintomática",
+     "A",
+     "↑↑"
+    ],
+    [
+     "AINE / analgésicos simples",
+     "Solo en aparición o exacerbación puntual, no continuados",
+     "B",
+     "↑"
+    ],
+    [
+     "Opiáceos",
+     "No fuera de unidades del dolor",
+     "B",
+     "↓↓"
+    ],
+    [
+     "Neuromoduladores (tricíclicos, duloxetina, gabapentina, pregabalina)",
+     "Sin evidencia firme; no de forma sistemática fuera de unidad del dolor",
+     "B",
+     "↑"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Antagonistas orales GnRH: datos que da la guía**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "Relugolix 40 mg + noretisterona 0,5 mg + estradiol 1 mg en un solo comprimido; indicado en endometriosis en España desde 2024. Eficacia anticonceptiva tras 1 mes de uso continuo."
+    },
+    {
+     "x": "Linzagolix 200 mg; disponible en España desde 2024."
+    },
+    {
+     "x": "**Más de 6 meses de uso → add-back** (noretisterona 0,5 mg + estradiol 1 mg), según SPIRIT (relugolix) y EDELWEISS (linzagolix). Relugolix ya lo lleva integrado."
+    },
+    {
+     "x": "Supresión dosis-dependiente: parcial a dosis bajas (E2 30–60 pg/ml), completa a dosis altas. Sin efecto flare-up."
+    }
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Derivar a unidad del dolor** (sin grado): sospecha de neuralgia (dermatoma, alodinia, hiperalgesia, descriptores neuropáticos); dolor persistente pese a 1.ª línea hormonal o quirúrgica; factores de cronificación (sensibilización central, dolor en varios sitios, alteración del sueño, ansiedad, depresión, catastrofismo, abuso sexual)."
+  },
+  {
+   "t": "h3",
+   "x": "3.3 Tratamiento quirúrgico"
+  },
+  {
+   "t": "p",
+   "x": "**Indicaciones:** dolor persistente pese a tratamiento médico adecuado · endometrioma sintomático o grande · sospecha de compromiso rectal, ureteral o vesical · otros órganos con síntomas invalidantes (intestino, nervios pélvicos, diafragma, pulmón) · masa anexial atípica · preferencia informada tras fracaso terapéutico. La cirugía debe ser terapéutica, no solo diagnóstica."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación / matiz",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "Cirugía por dolor refractario o afectación orgánica significativa",
+     "Indicación general",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Lesiones superficiales visibles",
+     "Tratarlas si se hace laparoscopia por dolor",
+     "MB",
+     "↑"
+    ],
+    [
+     "Endometrioma: individualizar",
+     "Tamaño (sin punto de corte universal), síntomas, reserva ovárica (AMH), edad, deseo reproductivo, sospecha de malignidad, evolución",
+     "A",
+     "↑↑"
+    ],
+    [
+     "**Escisión de cápsula (stripping)**",
+     "**Técnica de elección** si se opera: menos recurrencia que la ablación, más impacto en reserva",
+     "A",
+     "↑↑ (*) tabla: M, ↑"
+    ],
+    [
+     "Ablación (incl. láser CO₂)",
+     "Casos seleccionados, si preservar reserva es prioritario",
+     "M",
+     "↑"
+    ],
+    [
+     "**Escleroterapia con etanol** (punción ecoguiada)",
+     "Alternativa segura y eficaz a la laparoscopia, sobre todo si se quiere preservar reserva",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Profunda compleja",
+     "Centro con experiencia y equipo multidisciplinar; objetivo resección completa preservando función",
+     "M",
+     "↑↑"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Endometrioma típico (algoritmo 3):** asintomático y < 5 cm → seguimiento individualizado. Sintomático o en crecimiento → valorar cirugía o escleroterapia, informando del impacto en la reserva ovárica."
+  },
+  {
+   "t": "h3",
+   "x": "3.4 Infertilidad"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación / matiz",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "Supresión ovárica para mejorar fertilidad espontánea",
+     "No (danazol, agonistas, progestágenos, ACO). Letrozol solo en inducción de la ovulación",
+     "B",
+     "↓↓"
+    ],
+    [
+     "Pentoxifilina u otros antiinflamatorios",
+     "No para fertilidad",
+     "MB",
+     "↓↓"
+    ],
+    [
+     "Dieta, acupuntura, fisioterapia, suplementos",
+     "No con fin de fertilidad; sí como complemento de bienestar",
+     "MB",
+     "↓↓"
+    ],
+    [
+     "Laparoscopia conservadora en rASRM I–II",
+     "Puede mejorar la fertilidad espontánea (ensayos con beneficio)",
+     "—",
+     "—"
+    ],
+    [
+     "Cirugía del endometrioma solo para mejorar TRA",
+     "No. Valorar si hay hidrosálpinx, endometrioma que dificulta la punción, acceso ovárico comprometido, sospecha de malignidad o complicaciones",
+     "B",
+     "↓↓"
+    ],
+    [
+     "IIU",
+     "Puede ser eficaz en I–II; en III–IV con al menos una trompa permeable, beneficio incierto",
+     "—",
+     "—"
+    ],
+    [
+     "FIV / TRA",
+     "Opción eficaz; la endometriosis no empeora de forma consistente embarazo ni nacido vivo",
+     "—",
+     "—"
+    ],
+    [
+     "TRA y riesgo de progresión",
+     "No contraindicadas por riesgo de progresión o recurrencia",
+     "M",
+     "↑"
+    ],
+    [
+     "Protocolo de estimulación",
+     "Ninguno superior (agonistas, antagonistas, progestágenos)",
+     "MB",
+     "↓"
+    ],
+    [
+     "Preparación endometrial para TEC",
+     "Ninguna superior (sustituido, natural, natural modificado); freeze-all no superior",
+     "MB",
+     "↓"
+    ],
+    [
+     "Profilaxis antibiótica en la punción con endometriomas",
+     "Puede considerarse",
+     "MB",
+     "↑"
+    ],
+    [
+     "Preservación de fertilidad",
+     "Individualizar; considerar si afectación ovárica extensa, endometriomas bilaterales o antes de cirugía ovárica. Tejido ovárico: evidencia insuficiente",
+     "MB",
+     "↑ (*) tabla: M, ↑↑"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.5 Situaciones especiales"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Situación",
+    "Qué hacer",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "**THM con antecedente de endometriosis**",
+     "Individualizar, esquemas combinados, evitar estrógeno solo. Tibolona: alternativa segura y eficaz. No hormonal: fezolinetant, ISRS/IRSN (paroxetina, venlafaxina, sertralina, fluoxetina)",
+     "B",
+     "↑"
+    ],
+    [
+     "**Endometriosis en la menopausia**",
+     "Con lesiones: cirugía de 1.ª elección. Sin lesiones claras, o cirugía inasumible con malignidad descartada: gestágenos o IA; retirar THM si la toma. Hacer diagnóstico diferencial (miofascial, SGM, pudendo, congestión pélvica, vulvodinia)",
+     "B",
+     "↑"
+    ],
+    [
+     "**Adolescentes**",
+     "Tratamiento precoz; fármaco antes que cirugía",
+     "M",
+     "↑↑"
+    ],
+    [
+     "Adolescentes: preservación",
+     "Si AMH baja, endometriomas bilaterales o cirugía ovárica: informar de criopreservación de gametos",
+     "B",
+     "↑"
+    ],
+    [
+     "**Embarazo**",
+     "Control obstétrico especializado (más placenta previa, prematuridad, CIR, aborto; más con TRA). El embarazo no es un tratamiento",
+     "B",
+     "↑"
+    ],
+    [
+     "Embarazo: endometrioma",
+     "Vigilancia ecográfica; conservador si los cambios son compatibles con decidualización",
+     "B",
+     "↑↑"
+    ],
+    [
+     "**Intestinal** sin obstrucción ni compromiso funcional",
+     "Hormonal continuo de 1.ª línea (~10 % acabará en cirugía)",
+     "M",
+     "↑↑"
+    ],
+    [
+     "Intestinal: si se opera",
+     "Shaving o resección discoide antes que segmentaria cuando sea posible",
+     "M",
+     "↑↑"
+    ],
+    [
+     "**Vesical**",
+     "Hormonal de 1.ª línea; cirugía (escisión completa) si fracasa o la afectación es importante",
+     "—",
+     "—"
+    ],
+    [
+     "**Ureteral** con obstrucción o deterioro renal",
+     "Cirugía precoz",
+     "B",
+     "↑↑"
+    ],
+    [
+     "**Torácica**: diagnóstico",
+     "RM con protocolo específico (T1 con supresión grasa); TC en urgencias",
+     "B",
+     "↑"
+    ],
+    [
+     "Torácica: tratamiento",
+     "Hormonal; si cirugía (VATS + laparoscopia, pleurodesis), supresión posterior. Neumotórax: estabilizar primero",
+     "B",
+     "↑↑"
+    ],
+    [
+     "**Pared abdominal**",
+     "Exéresis amplia con márgenes libres (recurrencia < 5 %)",
+     "M",
+     "↑↑"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.6 Estilo de vida (complementario, nunca sustituye)"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Qué dice la guía",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "Dieta mediterránea / baja en FODMAP",
+     "Puede recomendarse como complemento",
+     "B",
+     "↑"
+    ],
+    [
+     "Suplementos",
+     "No sistemáticos; individualizar informando de la escasa evidencia",
+     "B",
+     "↑"
+    ],
+    [
+     "Ejercicio regular",
+     "Fomentarlo por calidad de vida",
+     "B",
+     "↑↑"
+    ],
+    [
+     "Apoyo psicológico",
+     "Explorar ansiedad y depresión en dolor crónico",
+     "M",
+     "↑↑"
+    ],
+    [
+     "Información a la paciente",
+     "Enfermedad crónica, inflamatoria, con posible recurrencia",
+     "A",
+     "↑↑"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "4 · Seguimiento y derivación"
+  },
+  {
+   "t": "p",
+   "x": "El seguimiento se basa en la clínica y el control del dolor, no en imagen sistemática ni marcadores en asintomáticas."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Momento",
+    "Qué hacer",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "General",
+     "Seguimiento clínico (dolor, efectos adversos, recurrencia, impacto psicosocial, deseo reproductivo)",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Tras iniciar hormonal",
+     "Revisión a los **3–6 meses**; mantener a largo plazo si responde y tolera",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Tras cirugía conservadora sin deseo gestacional",
+     "Supresión hormonal (dolor RR 0,70; enfermedad RR 0,30)",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Endometrioma no operado",
+     "Ecografía individualizada según clínica, aspecto y paciente",
+     "M",
+     "↑↑"
+    ],
+    [
+     "Tras cirugía del endometrioma",
+     "Ofrecer hormonal a largo plazo (recurrencia 10 % con ACO frente a 40 % sin ellos)",
+     "M",
+     "↑"
+    ],
+    [
+     "Tras cirugía de profunda",
+     "Revisión a las **4–8 semanas, 6 y 12 meses**, luego anual si estable",
+     "M",
+     "↑↑ (*) texto con NE y FR invertidos"
+    ],
+    [
+     "Profunda con intestino o vía urinaria",
+     "Seguimiento multidisciplinar",
+     "A",
+     "↑↑ (*)"
+    ],
+    [
+     "Profunda: prevenir recurrencia",
+     "Puede considerarse hormonal a largo plazo",
+     "M",
+     "↑ (*)"
+    ],
+    [
+     "Riesgo de cáncer de ovario",
+     "Sin seguimiento oncológico específico salvo signos clínicos o ecográficos sospechosos",
+     "M",
+     "↓↓"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Señales de alarma en el endometrioma** (riesgo de transformación): edad ≥ 45 años al diagnóstico, nuliparidad, hiperestrogenismo, aparición de tabiques, papilas o áreas sólidas vascularizadas, crecimiento > 7 cm en la perimenopausia. Más seguimiento si hay antecedentes familiares o mutaciones germinales. Recuerda que la decidualización en el embarazo puede simular malignidad."
+  },
+  {
+   "t": "p",
+   "x": "**Cuándo derivar**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "Centro con experiencia y equipo multidisciplinar: profunda compleja o con afectación diafragmática, intestinal, vesical, ureteral o de nervios pélvicos."
+    },
+    {
+     "x": "Cirugía precoz: endometriosis ureteral con obstrucción o deterioro de la función renal."
+    },
+    {
+     "x": "Unidad del dolor: criterios del apartado 3.2."
+    },
+    {
+     "x": "Atención obstétrica especializada: gestantes con endometriosis."
+    }
+   ]
+  }
+ ]
+}
