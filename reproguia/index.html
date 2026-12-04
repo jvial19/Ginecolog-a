@@ -142,6 +142,7 @@ details.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:cen
 .ahead h2{font-size:26px;line-height:1.1;margin:0}.ahead p{margin:2px 0 0;color:var(--mut);font-size:14px}
 .tw{margin:12px 0;overflow-x:auto}.tt{font-weight:700;margin-bottom:6px}
 table.gt{border-collapse:collapse;min-width:min(100%,420px)}table.gt th,table.gt td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}table.gt th{background:var(--soft)}
+button.xl{background:none;border:0;padding:0;font:inherit;color:var(--plum);text-decoration:underline;cursor:pointer}
 .box{border:1.5px solid var(--plum);border-radius:10px;padding:4px 14px;margin:12px 0}
 .hlr{color:var(--con)}
 p.flecha{color:var(--mut)}
@@ -172,8 +173,8 @@ const $=s=>document.querySelector(s),main=$('#main'),q=$('#q'),root=document.bod
 try{history.scrollRestoration='manual'}catch(e){}
 const FICHAS=[];let units=[],cur=null;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\+\+(.+?)\+\+/g,'<u>$1</u>').replace(/!!(.+?)!!/g,'<span class="hlr">$1</span>').replace(/\n/g,'<br>').replace(/(^|[\s(«])_(.+?)_(?=[\s,.;:)»]|$)/g,'$1<i>$2</i>');
-const plain=s=>String(s).replace(/\+\+|!!/g,'').replace(/\*\*|(^|\s)_|_(?=\s|,|$)/g,'$1');
+const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\+\+(.+?)\+\+/g,'<u>$1</u>').replace(/!!(.+?)!!/g,'<span class="hlr">$1</span>').replace(/\[\[(.+?)\|([a-z0-9-]+)\]\]/g,'<button class="xl" data-f="$2">$1</button>').replace(/\n/g,'<br>').replace(/(^|[\s(«])_(.+?)_(?=[\s,.;:)»]|$)/g,'$1<i>$2</i>');
+const plain=s=>String(s).replace(/\[\[(.+?)\|[a-z0-9-]+\]\]/g,'$1').replace(/\+\+|!!/g,'').replace(/\*\*|(^|\s)_|_(?=\s|,|$)/g,'$1');
 const norm=s=>plain(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const AC={a:'aáàä',e:'eéèë',i:'iíìï',o:'oóòö',u:'uúùü',n:'nñ'};
 const rxFor=toks=>toks.length?new RegExp('('+toks.map(t=>[...t].map(c=>AC[c]?'['+AC[c]+']':c.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('')).join('|')+')','gi'):null;
