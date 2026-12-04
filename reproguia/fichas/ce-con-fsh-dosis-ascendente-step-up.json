@@ -1,0 +1,84 @@
+{
+"id": "ce-con-fsh-dosis-ascendente-step-up",
+"titulo": "CE con FSH dosis ascendente step-up",
+"subtitulo": "",
+"fuente": "",
+"area": "Inseminación artificial / Coito dirigido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "CE con FSH dosis ascendente step-up.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (CE con FSH dosis ascendente step-up.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía el 1er día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Iniciar FSH el 3er día de regla. Dosis de inicio: 37,5-75 UI de FSH durante 2-3 días"
+},
+{
+"x": "Control ecográfico seriado. Puede ser útil pedir el estradiol sérico"
+},
+{
+"x": "Si tras 7 días no hay respuesta, aumentar dosis 25-50 UI/ día. NO superar los 50UI al día. Mantener la dosis que consiga el reclutamiento folicular. Después control cada 2-3 días"
+},
+{
+"x": "Cuando los FA 16-18mm --> Ovitrelle 250"
+},
+{
+"x": "A las 36 horas --> IA. Dejar en reposo 10-15 minutos tras la inseminación"
+},
+{
+"x": "SFL: progesterona 200mg/24h. Iniciar el mismo día de la IA"
+}
+]
+},
+{
+"t": "img",
+"src": "img/ce-con-fsh-dosis-ascendente-step-up-1.svg",
+"alt": "Esquema del ciclo con FSH en dosis ascendente",
+"pie": "FSHr: folitropina recombinante; hCG-r: gonadotropina coriónica humana recombinante; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+{
+"x": "Coito programado o inseminación artificial en pacientes jóvenes con buena reserva ovárica y SOP",
+"rs": 3
+},
+"Desarrollo folicular múltiple",
+"Riesgo de SHO"
+],
+[
+"Máxima pureza, efectividad y seguridad",
+"Riesgo de embarazo múltiple"
+],
+[
+"",
+"Coste elevado"
+]
+],
+"pie": "SHO: síndrome de hiperestimulación ovárica; SOP: síndrome del ovario poliquístico."
+}
+],
+"orden": 6
+}

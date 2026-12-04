@@ -1,0 +1,85 @@
+{
+"id": "ce-con-hmg",
+"titulo": "CE con hMG",
+"subtitulo": "",
+"fuente": "",
+"area": "Inseminación artificial / Coito dirigido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "CE con hMG.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (CE con hMG.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía el 1er día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Iniciar hMG el 3er día de regla (dosis según características de paciente --> _ver cuadro_)"
+},
+{
+"x": "Al 6º día de la estimulación: ECO de control. Luego ecografías c/2-3 días"
+},
+{
+"x": "Cuando los FA 16-18mm --> Ovitrelle 250"
+},
+{
+"x": "A las 36 horas --> IA. Dejar en reposo 10-15 minutos tras la inseminación"
+},
+{
+"x": "SFL: progesterona 200mg/24h. Iniciar el mismo día de la IA"
+}
+]
+},
+{
+"t": "img",
+"src": "img/ce-con-hmg-1.svg",
+"alt": "Esquema del ciclo estimulado con hMG",
+"pie": "a: años; E2: estradiol; FA: folículos antrales; FSH: hormona foliculoestimulante; hCG-r: gonadotropina coriónica humana recombinante ;hMG: menotropina; IMC: índice de masa corporal; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Hipogonadismo hipogonadotropo",
+"Efecto LH",
+"Reacciones cutáneas ocasionales (eritema y prurito) en la zona de administración"
+],
+[
+"Fallo de respuesta al CC",
+"Desarrollo folicular múltiple adecuado para el empleo en TRA",
+"Debate sobre la eficacia y la variabilidad entre lotes de hMG urinaria frente a la ultrapurificada"
+],
+[
+"Inducción de la ovulación",
+"",
+"Riesgo de embarazo múltiple"
+],
+[
+"",
+"",
+"Riesgo de hiperestimulación"
+]
+],
+"pie": "CC: citrato de clomifeno; hMG: menotropina; LH: hormona luteinizante; TRA: técnicas de reproducción asistida."
+}
+],
+"orden": 8
+}

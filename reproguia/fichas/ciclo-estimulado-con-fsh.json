@@ -1,0 +1,97 @@
+{
+"id": "ciclo-estimulado-con-fsh",
+"titulo": "Ciclo estimulado con FSH",
+"subtitulo": "",
+"fuente": "",
+"area": "Inseminación artificial / Coito dirigido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Ciclo estimulado con FSH.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Ciclo estimulado con FSH.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía el 1er día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Iniciar FSH el 3er día de regla (dosis según características de paciente --> _ver cuadro_)"
+},
+{
+"x": "Al 6º día de la estimulación: ECO de control. Luego ecografías c/2-3 días"
+},
+{
+"x": "Cuando los FA 16-18mm --> Ovitrelle 250mcg"
+},
+{
+"x": "A las 36 horas --> IA. Dejar en reposo 10-15 minutos tras la inseminación"
+},
+{
+"x": "SFL: progesterona 200mg/24h. **Iniciar el mismo día de la IA**"
+}
+]
+},
+{
+"t": "p",
+"x": "**CANCELAR CICLO si >3 FA mayores de 16mm**\nEl objetivo es desarrollar 2 folículos como máximo."
+},
+{
+"t": "p",
+"x": "→ **¿Reconversión a ciclo FIV?**\nSe introduciría el antagonista de GnRH cuando al menos un folículo tuviese >14mm",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/ciclo-estimulado-con-fsh-1.svg",
+"alt": "Esquema del ciclo estimulado con FSH",
+"pie": "a: años; E2: estradiol; FA: folículos antrales; FSH: hormona foliculoestimulante; FSHr: folitropina recombinante; hCG-r: gonadotropina coriónica humana recombinante; IMC: índice de masa corporal; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Pacientes con niveles elevados de LH (SOP)",
+"Desarrollo folicular múltiple",
+"Riesgo de SHO"
+],
+[
+"Inducción de la ovulación",
+"Máxima pureza (recombinante), efectividad y seguridad",
+"Riesgo de embarazo múltiple"
+],
+[
+"Fallo de respuesta al CC",
+"",
+"Coste elevado"
+]
+],
+"pie": "CC: citrato de clomifeno; LH: hormona luteinizante; SHO: síndrome de hiperestimulación ovárica; SOP: síndrome del ovario poliquístico."
+},
+{
+"t": "p",
+"x": "⭐ La dosis inicial no debe ser mayor de 75 UI/día de FSH, siendo de gran utilidad la respuesta observada en ciclos previos de estimulación ovárica."
+},
+{
+"t": "p",
+"x": "⭐ Ninguno de los preparados disponibles ha demostrado tener superioridad.\nEn hipogonadismo hipogonadotropo suelen requerirse dosis más altas y más días de tratamiento. DEBEN UTILIZARSE preparados con actividad FSH y LH (hMG-_Menopur_/_Meriofert_, FSHr+LHr-_Pergoveris_)."
+}
+],
+"orden": 5
+}

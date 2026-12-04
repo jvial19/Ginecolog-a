@@ -1,0 +1,81 @@
+{
+"id": "ce-con-fsh-dosis-descendente-step-down",
+"titulo": "CE con FSH dosis descendente step-down",
+"subtitulo": "",
+"fuente": "",
+"area": "Inseminación artificial / Coito dirigido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "CE con FSH dosis descendente step-down.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (CE con FSH dosis descendente step-down.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía el 1er día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Iniciar FSH el 3er día de regla. Dosis de inicio: 75-100 UI de FSH durante 2-3 días"
+},
+{
+"x": "Control ecográfico con reducción de la dosis de FSH: entre 25-50 UI/día cada 2-3 días, hasta conseguir el crecimiento de 1-3 folículos."
+},
+{
+"x": "Cuando los FA 16-18mm --> Ovitrelle 250"
+},
+{
+"x": "A las 36 horas --> IA. Dejar en reposo 10-15 minutos tras la inseminación"
+},
+{
+"x": "SFL: progesterona 200mg/24h. Iniciar el mismo día de la IA"
+}
+]
+},
+{
+"t": "img",
+"src": "img/ce-con-fsh-dosis-descendente-step-down-1.svg",
+"alt": "Esquema del ciclo con FSH en dosis descendente",
+"pie": "FSHr: folitropina recombinante; hCG-r: gonadotropina coriónica humana recombinante; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+{
+"x": "Coito programado o inseminación artificial en pacientes jóvenes con buena reserva ovárica y SOP",
+"rs": 3
+},
+"Desarrollo folicular múltiple",
+"Riesgo de SHO"
+],
+[
+"Máxima pureza, efectividad y seguridad",
+"Riesgo de embarazo múltiple"
+],
+[
+"",
+"Coste elevado"
+]
+],
+"pie": "SHO: síndrome de hiperestimulación ovárica; SOP: síndrome del ovario poliquístico."
+}
+],
+"orden": 7
+}

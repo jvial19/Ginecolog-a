@@ -1,0 +1,214 @@
+{
+"id": "indicaciones-y-factor-pronostico",
+"titulo": "INDICACIONES Y FACTOR PRONÓSTICO",
+"subtitulo": "",
+"fuente": "",
+"area": "Inseminación artificial / Coito dirigido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "INDICACIONES Y FACTOR PRONÓSTICO.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (INDICACIONES Y FACTOR PRONÓSTICO.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "INDICACIONES"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "⭐ **Una pareja con esterilidad de larga evolución (>2-5 años), frecuencia coital adecuada y ausencia de otros problemas corregibles debe ser aconsejada hacia la realización de FIV, pues es poco probable que una IA, que reproduce en mayor o menor grado el proceso fisiológico, aporte una mayor tasa de éxito que la abstinencia terapéutica.**"
+}
+]
+},
+{
+"t": "ol",
+"items": [
+{
+"x": "**Esterilidad de origen desconocido**",
+"sub": [
+"El manejo expectante es una opción en la esterilidad de origen desconocido en mujeres <33 años.",
+"En mujeres >33 años o aquellas que ha fallado la actitud expectante está indicado la realización de IA."
+]
+},
+{
+"x": "**Anovulación**",
+"sub": [
+"Hipogonadismo hipogonadotropo: está indicada la inducción de la ovulación para conseguir gestación.",
+{
+"x": "SOP: debemos recurrir como primera opción a la inducción de la ovulación.",
+"sub": [
+"→ _Según la guía NICE, si tras 6 ciclos ovulatorios no se consigue embarazo estaría indicada la IA._"
+],
+"sty": "none"
+}
+]
+},
+{
+"x": "**Endometriosis**",
+"sub": [
+"Enfermedad leve/mínima: indicada la inducción de la ovulación e inseminación intrauterina.",
+"Enfermedad avanzada: FIV"
+]
+},
+{
+"x": "**Factor tubárico unilateral**",
+"sub": [
+{
+"x": "Distinguimos tipo de obstrucción:",
+"sub": [
+"Proximal: IA",
+"Media/Distal: FIV"
+],
+"sty": "'- '"
+}
+]
+},
+{
+"x": "**Factor masculino leve-moderado**",
+"sub": [
+{
+"x": "Podemos evaluar la calidad seminal respecto a:",
+"sub": [
+"++Formas normales:++ la teratospermia NO debe ser un factor limitante para la realización de una IA, cuando se tiene en cuenta el recuento total de espermatozoides móviles.",
+"++Recuento de espermatozoides móviles:++ cada laboratorio debe establecer el límite inferior de REM para realización de inseminaciones artificiales según sus propios resultados."
+],
+"sty": "'- '"
+}
+]
+},
+{
+"x": "**Disfunción sexual**",
+"sub": [
+"++Incapacidad de eyaculación por lesiones medulares:++ vibro-estimulación, será el REM el factor de elección para una técnica u otra.",
+"++Eyaculación retrógrada:++ puede realizarse IA supeditada a las cifras de REM.",
+"++Vaginismo:++ si la calidad seminal es buena se puede depositar el semen en la vagina, si no se consigue embarazo se puede recurrir a inseminaciones artificiales."
+]
+},
+{
+"x": "**Serodiscordancia**",
+"sub": [
+{
+"x": "Cuando un miembro de la pareja portador de VIH o VHC, para evitar el riesgo de contagio a la pareja y la descendencia:",
+"sub": [
+{
+"x": "IA o FIV mediante lavado de semen (en caso de varón infectado)",
+"sub": [
+"→ _Siempre que se recupere un REM suficiente_"
+],
+"sty": "none"
+},
+"IA o FIV sin lavar (en caso de mujer seropositiva)"
+],
+"sty": "'- '"
+}
+]
+}
+],
+"sty": "lower-alpha"
+},
+{
+"t": "h2",
+"x": "FACTOR PRONÓSTICO"
+},
+{
+"t": "ol",
+"items": [
+{
+"x": "**Tiempo de esterilidad**",
+"sub": [
+"No recomendar IA a pacientes con esterilidad de larga duración (>18 meses en algunas series, otras mencionan que las tasas de embarazo disminuyen progresivamente >4 años)"
+]
+},
+{
+"x": "**Edad materna**",
+"sub": [
+{
+"x": "Se recomienda realizar FIV a mujeres de > 38-40 años con esterilidad de origen desconocido.",
+"sub": [
+"→ _En el caso de mujeres sin pareja masculina o con parejas azoospérmicas, se debe valorar la posibilidad de realizar IAD, a pesar de tener edades algo más avanzadas, pues son pacientes SIN esterilidad demostrada._"
+],
+"sty": "none"
+}
+]
+},
+{
+"x": "**Test de reserva ovárica**",
+"sub": [
+"Estudios de nivel 1b y 3 concluyen que los test de reserva ovárica son pobres predictores de resultado negativo de IAH."
+]
+},
+{
+"x": "**Edad paterna**",
+"sub": [
+"La edad paterna no tiene un impacto en el resultado de IAH si la edad de la mujer <35 años y que la edad paterna de 40 años o más parece ser un factor de riesgo para aborto espontáneo."
+]
+},
+{
+"x": "**Influencia del peso**",
+"sub": [
+"Bajo peso de la mujer: estudios limitados. Hay que diferenciar alteraciones del metabolismo calórico de las mujeres constitucionalmente delgadas.",
+"Obesidad en la mujer: no está clara la influencia del peso materno en resultados de IAH.",
+{
+"x": "Obesidad del hombre: aumenta los riesgos reproductivos, incluyendo la subfertilidad.",
+"sub": [
+"Hay estudios que demuestran que el aumento de IMC se asocia negativamente a parámetros seminales, con disminuciones significativas en hombres con IMC >25 y mayores efectos en hombres con IMC ≥30"
+],
+"sty": "'- '"
+}
+]
+},
+{
+"x": "**Número de ciclos**",
+"sub": [
+"El 95% de los embarazos se consiguen en los 3 primeros ciclos, el 98% en los 4 primeros.",
+"++El mínimo de ciclos que deber ser ofertados es de 3++"
+]
+},
+{
+"x": "**Grosor endometrial**",
+"sub": [
+"No hay correlación entre el grosor endometrial y la tasa de embarazo, aunque un grosor endometrial < 6.3 mm indica menor posibilidad de implantación.",
+"++La línea endometrial persistentemente ecogénica en fase folicular requiere histeroscopia++"
+]
+},
+{
+"x": "**Trombofilia**",
+"sub": [
+"Los estudios se centran en fallos de implantación en FIV y abortos de repetición, pero no en resultados de IAH."
+]
+},
+{
+"x": "**Estilos de vida y hábitos tóxicos**",
+"sub": [
+"Abandono del ++hábito tabáquico++, limitar/abstención de consumir ++alcohol++ antes de la concepción y durante el embarazo.",
+"++Cafeína++: su consumo moderado no parece alterar la capacidad reproductiva.",
+"++Cannabis++: mayores tasas de anovulación e insuficiencia lútea en mujeres y alteraciones a nivel reproductivo en hombres.",
+"++Heroína++: provoca hipogonadismo por inhibición de la secreción de GnRH.",
+"++Cocaína++: el consumo >5 años en varones se asocia a peor calidad seminal. Estudios en animales han confirmado que el uso de cocaína en estimulación ovárica requiere mayores dosis, el número de folículos que crece es menor y los niveles de estradiol y progesterona están disminuidos."
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "ESQUEMA RESUMEN"
+},
+{
+"t": "img",
+"src": "img/indicaciones-y-factor-pronostico-1.svg",
+"alt": "Esquema resumen: inseminación artificial en pareja heterosexual"
+}
+],
+"orden": 1
+}

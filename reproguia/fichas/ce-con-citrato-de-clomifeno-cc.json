@@ -1,0 +1,91 @@
+{
+"id": "ce-con-citrato-de-clomifeno-cc",
+"titulo": "CE con citrato de clomifeno CC",
+"subtitulo": "",
+"fuente": "",
+"area": "Inseminación artificial / Coito dirigido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "CE con citrato de clomifeno CC.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (CE con citrato de clomifeno CC.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía el 1er día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Iniciar **CC** entre 2º-5º día de regla **durante 5 días**, 50-150 mg/día (los comprimidos son de 50 mg).\nDosis recomendada: **100mg/día**"
+},
+{
+"x": "Control ecográfico cada 2-3 días tras la estimulación"
+},
+{
+"x": "Cuando los FA 18mm --> Ovitrelle 250"
+},
+{
+"x": "A las 36 horas --> IA. Dejar en reposo 10-15 minutos tras la inseminación"
+},
+{
+"x": "SFL: progesterona 200mg/24h. Iniciar el mismo día de la IA"
+}
+]
+},
+{
+"t": "img",
+"src": "img/ce-con-citrato-de-clomifeno-cc-1.svg",
+"alt": "Esquema del ciclo estimulado con citrato de clomifeno",
+"pie": "hCG-r: gonadotropina coriónica humana recombinante; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+{
+"x": "Oligomenorreas del grupo II de la OMS (caso ideal: SOP). No es eficaz en la amenorrea hipotalámica ni en el fallo ovárico prematuro",
+"rs": 2
+},
+{
+"x": "Comodidad de administración al ser vía oral",
+"rs": 2
+},
+"Efectos secundarios (en el 11 % de las pacientes): sofocos, trastornos de la visión, congestión mamaria, náuseas y vómitos. Desaparecen al suspender el tratamiento"
+],
+[
+"Gestación múltiple, sobre todo, si se realiza sin control ecográfico"
+],
+[
+"Pacientes jóvenes con buena reserva ovárica con escasos años de EOD",
+{
+"x": "Económico",
+"rs": 2
+},
+"Riesgo de hiperestimulación ovárica"
+],
+[
+"Coito programado o inseminación: igual que en el ciclo natural con y sin inducir la ovulación",
+"Efectos antiestrogénicos periféricos del CC en tejidos estrógeno-dependientes:\n- Puede afectar tanto a la cantidad como a la calidad del moco cervical y, con ello, al transporte espermático.\n- Menor grosor endometrial, condicionando la implantación."
+]
+],
+"pie": "CC: citrato de clomifeno; EOD: esterilidad de origen desconocido; OMS: Organización Mundial de la Salud; SOP: síndrome del ovario poliquístico."
+}
+],
+"orden": 3
+}

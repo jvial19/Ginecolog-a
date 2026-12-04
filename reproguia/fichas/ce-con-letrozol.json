@@ -1,0 +1,88 @@
+{
+"id": "ce-con-letrozol",
+"titulo": "CE con letrozol",
+"subtitulo": "",
+"fuente": "",
+"area": "Inseminación artificial / Coito dirigido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "CE con letrozol.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (CE con letrozol.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía el 1er día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Iniciar **Letrozol** desde el 3º al 7º día del ciclo, 2,5-5 mg/día.\nDosis recomendada: **5mg/día (2,5mg/12h**)"
+},
+{
+"x": "Control ecográfico cada 2-3 días tras la estimulación"
+},
+{
+"x": "Cuando los FA 18mm --> Ovitrelle 250"
+},
+{
+"x": "A las 36 horas --> IA. Dejar en reposo 10-15 minutos tras la inseminación"
+},
+{
+"x": "SFL: progesterona 200mg/24h. Iniciar el mismo día de la IA"
+}
+]
+},
+{
+"t": "img",
+"src": "img/ce-con-letrozol-1.svg",
+"alt": "Esquema del ciclo estimulado con letrozol",
+"pie": "hCG-r: gonadotropina coriónica humana recombinante; P4: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Mujeres con respuesta inadecuada al CC: no ovulación o endometrios finos",
+"Se obtiene un número mayor de ciclos monofoliculares con una menor tasa de gestación múltiple",
+"Efectos secundarios: sofocos (11 %), fatiga (7 %), sangrado vaginal y alopecia. Relacionados con la administración prolongada"
+],
+[
+"SOP",
+"Medicación oral",
+"Riesgo de embarazo múltiple y de hiperestimulación"
+],
+[
+"Cáncer de mama con receptores estrogénicos positivos",
+"",
+""
+]
+],
+"pie": "CC: citrato de clomifeno; SOP: síndrome del ovario poliquístico."
+},
+{
+"t": "p",
+"x": "⭐ La ausencia de acción en los receptores de estrógenos hace que se produzcan menos alteraciones a nivel del moco cervical y el endometrio que las que a veces se observan con el citrato de clomifeno."
+},
+{
+"t": "p",
+"x": "⭐ Se ha demostrado que el letrozol es eficaz en pacientes con SOP y que no han tenido respuesta adecuada al citrato de clomifeno, ya que mejora la respuesta a la FSH."
+}
+],
+"orden": 4
+}

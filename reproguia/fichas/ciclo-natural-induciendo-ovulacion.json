@@ -1,0 +1,79 @@
+{
+"id": "ciclo-natural-induciendo-ovulacion",
+"titulo": "Ciclo natural induciendo ovulación",
+"subtitulo": "",
+"fuente": "",
+"area": "Inseminación artificial / Coito dirigido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Ciclo natural induciendo ovulación.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Ciclo natural induciendo ovulación.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía el 1er día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Controles ecográficos a partir del 9-12º día (en ciclos de 28 días) y luego cada 2-3 días"
+},
+{
+"x": "Cuando los FA 16-18mm --> Ovitrelle 250"
+},
+{
+"x": "Relaciones sexuales los 2 siguientes días"
+},
+{
+"x": "SFL: progesterona 200mg/24h. Iniciar el mismo día de la IA"
+}
+]
+},
+{
+"t": "img",
+"src": "img/ciclo-natural-induciendo-ovulacion-1.svg",
+"alt": "Esquema del ciclo natural",
+"pie": "hCG-r: gonadotropina coriónica humana recombinante; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Coito programado: igual que el ciclo natural sin desencadenamiento de la ovulación",
+"No requiere medicación",
+{
+"x": "Ovulación precoz: la hCG debe administrarse algo antes que en los ciclos de FIV, ya que no se emplean análogos de la GnRH que bloqueen la posibilidad de ovulación espontánea",
+"rs": 2
+}
+],
+[
+"Inseminación artificial: mujer sola, pareja de mujeres, sobre todo, primeros ciclos",
+"Evita la hiperestimulación"
+],
+[
+"FIV o vitrificación: contraindicación de hormonas, baja respuesta que no responde a otros protocolos",
+"Evita las gestaciones múltiples",
+"Sólo se desarrolla un folículo y disminuyen las probabilidades de embarazo"
+]
+],
+"pie": "FIV: fecundación _in vitro_; GnRH: hormona liberadora de gonadotropinas; hCG: gonadotropina coriónica humana"
+}
+],
+"orden": 2
+}
