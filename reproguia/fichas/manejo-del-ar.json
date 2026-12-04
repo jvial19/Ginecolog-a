@@ -1,0 +1,222 @@
+{
+"id": "manejo-del-ar",
+"titulo": "Manejo del AR",
+"subtitulo": "",
+"fuente": "",
+"area": "Aborto Recurrente",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Manejo del AR.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Manejo del AR.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "INVESTIGACIÓN Y MANEJO DE LA CAUSA GENÉTICA"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++**Cariotipos paternos:**++\nSu alteración sólo explica entre el 3-5% de los casos de AR, pero su coste-efectividad ha sido avalada en algunos estudios."
+},
+{
+"x": "++**Cariotipo de restos abortivos:**++\nPara el adecuado estudio de una posible aneuploidía recurrente, sería recomendable dicho cariotipado ya desde el segundo aborto."
+},
+{
+"x": "++**Cribado genético preimplantacional (PGT-A):**++\nCumple un doble objetivo: servir de diagnóstico del origen del aborto en caso de cromosomopatía y también de tratamiento al reducir la probabilidad de un nuevo aborto mediante la selección de embriones euploides para transferir.\nAunque no aumenta la tasa acumulada de recién nacido por ciclo de fecundación in vitro, sí acorta el tiempo hasta conseguir un embarazo evolutivo y parece resultar coste-efectivo."
+}
+]
+},
+{
+"t": "p",
+"x": "Por tanto, ante un caso de AR por aneuploidía recurrente demostrada o de AR idiopático (que frecuentemente es por aneuploidía recurrente), y considerando que la edad materna avanzada aumenta el riesgo de aborto y que ciertos tipos de infertilidad también se relacionan con problemas cromosómicos, se recomienda el PGT-A:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Con 2 o más abortos en pacientes mayor o igual a 35 años."
+},
+{
+"x": "Con tres o más abortos en menores de 35 años."
+},
+{
+"x": "Con dos o más abortos en pacientes menores de 35 años con problemas de fertilidad asociados."
+}
+]
+},
+{
+"t": "p",
+"x": "**Test NO recomendados:**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "FISH de espermatozoides"
+},
+{
+"x": "Test de fragmentación del DNA"
+},
+{
+"x": "Realización de perfiles genéticos de mutaciones supuestamente ligadas al AR."
+}
+]
+},
+{
+"t": "h2",
+"x": "INVESTIGACIÓN Y MANEJO DE LAS TROMBOFILIAS"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**SÍNDROME ANTIFOSFOLÍPIDO**\nPatología de carácter autoinmune caracterizada por el desarrollo de anticuerpos frente a los fosfolípidos."
+}
+]
+},
+{
+"t": "p",
+"x": "**ANTICUERPOS IMPLICADOS MÁS CONOCIDOS**"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "ul",
+"items": [
+{
+"x": "Ac anticardiolipina (ACA) IgG y/o IgM"
+},
+{
+"x": "Ac anti B2 glicoproteína I IgG y/o IgM"
+},
+{
+"x": "Anticoagulante lúpico (AL)"
+}
+]
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! Es muy importante recordar que una determinación positiva aislada de anticuerpos antifosfolipídicos no permite establecer el diagnóstico."
+}
+]
+},
+{
+"t": "p",
+"x": "**Mediciones separadas al menos 12 semanas**"
+},
+{
+"t": "p",
+"x": "Deben cumplirse, al menos, un criterio clínico y un criterio de laboratorio:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "++Criterios clínicos:++",
+"sub": [
+"Trombosis arterial o venosa.",
+"Aborto inexplicable después de la semana 10.",
+"Nacimiento prematuro antes de la semana 34.",
+"Tres abortos espontáneos antes de la semana 10."
+]
+},
+{
+"x": "++Criterios de laboratorio:++",
+"sub": [
+"Anticuerpos anticardiolipina IgG o IgM en títulos moderados o altos al menos en dos ocasiones con un intervalo de 6 semanas.",
+"Anticuerpos anticoagulante lúpico positivo al menos en dos ocasiones con un intervalo de 6 semanas."
+]
+}
+]
+},
+{
+"t": "p",
+"x": "En el contexto del fracaso repetido, muy pocas pacientes cumplen estos criterios. En estos casos podríamos afirmar que las pacientes con síndrome antifosfolipídico presentan peores resultados reproductivos, especialmente por complicaciones gestacionales en el tercer trimestre."
+},
+{
+"t": "p",
+"x": "En cambio, no se ha demostrado más esterilidad que en la población general. No se conoce con plena certeza el impacto de la positividad de los anticuerpos antifosfolipídicos en la implantación, pero esta no parece estar disminuida."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! Los anticuerpos antifosfolipídicos no parecen reducir la posibilidad de implantación."
+}
+]
+},
+{
+"t": "p",
+"x": "Los estudios sobre la influencia de los anticuerpos antifosfolipídicos en los resultados de los tratamientos de reproducción asistida poseen múltiples limitaciones metodológicas. Quizá por ello los resultados publicados son contradictorios y no han mostrado una asociación con el fracaso reproductivo. Aunque los estudios de casos y controles indican que las mujeres con fracaso de implantación repetido presentan con mayor frecuencia mutaciones del factor V de Leiden y positividad de anticuerpos antifosfolipídicos, la evidencia no es concluyente y no está respaldada por los estudios de cohortes."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! No hay evidencia para recomendar un cribado de trombofilias de forma sistemática en estas pacientes."
+}
+]
+},
+{
+"t": "p",
+"x": "El estudio de los anticuerpos antifosfolipídicos en pacientes con fracaso de implantación repetido debería limitarse a aquellos casos con sospecha fundada de enfermedad autoinmunitaria (antecedentes personales o familiares de celiaquía, trombosis o enfermedades autoinmunitarias)."
+},
+{
+"t": "p",
+"x": "En cuanto al tratamiento, hay sólida evidencia de que la terapia anticoagulante no es útil en ausencia de trombofilia. Por ello, se desaconseja su empleo empírico e indiscriminado: no está exenta de riesgos y carece de indicación terapéutica."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! En el fracaso repetido, la terapia anticoagulante no es útil en ausencia de trombofilia."
+}
+]
+},
+{
+"t": "p",
+"x": "Además, aun en el caso de trombofilia demostrada, la eficacia de los anticoagulantes parece muy limitada. De los múltiples estudios disponibles, solo un pequeño estudio prospectivo aleatorizado (42 pacientes) mostró mejoría del pronóstico reproductivo en pacientes con fracaso de implantación repetido con el uso de heparina."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**TROMBOFILIAS HEREDADAS**"
+}
+]
+},
+{
+"t": "ol",
+"items": [
+{
+"x": "**Mutación del Factor V de Leiden**"
+},
+{
+"x": "**Mutación 20210A del gen del factor II**"
+},
+{
+"x": "**Mutación C677T en el gen de la MTHFR (gen de la metilentetrahidrofolato-reductasa)**"
+}
+]
+}
+]
+}

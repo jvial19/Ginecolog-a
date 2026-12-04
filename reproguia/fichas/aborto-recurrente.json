@@ -1,0 +1,31 @@
+{
+"id": "aborto-recurrente",
+"titulo": "Aborto recurrente",
+"subtitulo": "",
+"fuente": "",
+"area": "Aborto Recurrente",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Aborto recurrente.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Aborto recurrente.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "★ **Pérdida de 2 o más gestaciones clínicas antes de la semana 22 de embarazo. No se considera que las pérdidas sean consecutivas.**"
+},
+{
+"t": "p",
+"x": "→ Factores pronósticos más importantes:\n**EDAD FEMENINA** y **NÚMERO DE ABORTOS.**",
+"c": "flecha"
+}
+]
+}
