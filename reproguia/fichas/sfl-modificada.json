@@ -1,0 +1,106 @@
+{
+"id": "sfl-modificada",
+"titulo": "SFL modificada",
+"subtitulo": "",
+"fuente": "",
+"area": "Soporte Fase Lútea",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "SFL modificada.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (SFL modificada.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Pauta para normalizar las deficiencias que aparecen en fase lútea de **ciclos con antagonistas GnRH en los que se ha inducido la ovulación con agonista de GnRH y se quiere realizar transferencia embrionaria en el mismo**. Evita la criopreservación con un mínimo riesgo de SHO."
+},
+{
+"t": "p",
+"x": "Esto permite:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "No cancelar ciclo"
+},
+{
+"x": "Transferencia en fresco"
+}
+]
+},
+{
+"t": "p",
+"x": "Los agonistas GnRH provocan una fase lútea deficiente por disminución de la actividad LH = luteólisis prematura = afecta a la implantación.\nLa progesterona oral  que se administra como SFL es insuficiente, hay que añadir hCG a dosis baja (efecto LH)."
+},
+{
+"t": "h2",
+"x": "PROTOCOLO"
+},
+{
+"t": "ol",
+"items": [
+{
+"x": "Ovulación con agonista GnRH: triptorelina 0,2mg"
+},
+{
+"x": "Punción a las 36h"
+},
+{
+"x": "El día de la punción: **1000-1500 UI de hCG (5 clicks de la pluma de Ovitrelle)**. Se puede repetir la dosis al 4º-5º día"
+},
+{
+"x": "SFL estándar con progesterona: Cyclogest 400mg/12h"
+},
+{
+"x": "Transferencia de embriones D5"
+}
+]
+},
+{
+"t": "p",
+"x": "Según el número de folículos el día de la inducción de la ovulación:"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Nº de FA",
+"Protocolo"
+],
+"rows": [
+[
+"≤ 14",
+"• 1500 UI de hCG el día de la PO\n• 1000 UI de hCG a los 5 días con SFL estándar"
+],
+[
+"15-25",
+"1500 UI de hCG el día de la PO + SFL estándar"
+],
+[
+"≥ 25",
+"Vitrificar ovocitos o embriones"
+]
+]
+},
+{
+"t": "p",
+"x": "Administrar fármacos que reduzcan el riesgo de SHO, como la cabergolina, en pacientes con ≥ 20 FA."
+},
+{
+"t": "img",
+"src": "img/sfl-modificada-1.svg",
+"alt": "Esquema del soporte de fase lútea modificado",
+"pie": "GnRHa: agonista de la hormona liberadora de gonadotropinas; hCGr: gonadotropina coriónica humana recombinante; P₄: progesterona; PO: punción ovocitaria."
+}
+],
+"orden": 1
+}
