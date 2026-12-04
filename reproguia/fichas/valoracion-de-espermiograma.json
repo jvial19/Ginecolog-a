@@ -1,0 +1,400 @@
+{
+"id": "valoracion-de-espermiograma",
+"titulo": "Valoración de espermiograma",
+"subtitulo": "",
+"fuente": "",
+"area": "Espermiograma",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Valoración de espermiograma.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Valoración de espermiograma.pdf)."
+}
+],
+"bloques": [
+{
+"t": "table",
+"grid": true,
+"titulo": "**TABLA 1.2-1.** Límites de referencia inferiores (percentiles 5 y sus intervalos de confianza del 95 %) para las características del semen",
+"head": [
+"Parámetro",
+"Límite de referencia inferior"
+],
+"rows": [
+[
+"Volumen seminal (mL)",
+"1,5 (1,4-1,7)"
+],
+[
+"Número total de espermatozoides",
+"(10⁶ por eyaculado) 39 (33-46)"
+],
+[
+"Concentración de espermatozoides",
+"(10⁶ por mL) 15 (12-16)"
+],
+[
+"Movilidad total (PR + NP, %)",
+"40 (38-42)"
+],
+[
+"Movilidad progresiva (PR, %)",
+"32 (31-34)"
+],
+[
+"Vitalidad (espermatozoides vivos, %)",
+"58 (55-63)"
+],
+[
+"Morfología de los espermatozoides (formas normales, %)",
+"4 (3,0-4,0)"
+],
+[
+"**Otros valores umbral de consenso**",
+""
+],
+[
+"pH",
+"> 7,2"
+],
+[
+"Leucocitos positivos para peroxidasa (106/mL)",
+"< 1,0"
+],
+[
+"Prueba MAR (espermatozoides móviles con partículas adheridas, %)",
+"< 50"
+],
+[
+"Análisis de inmunocuentas (espermatozoides móviles con microcuentas adheridas, %)",
+"< 50"
+],
+[
+"Zinc seminal (µmol/eyaculado)",
+"> 2,4"
+],
+[
+"Fructosa seminal (µmol/eyaculado)",
+"> 13"
+],
+[
+"Glucosidasa neutra seminal (mU/eyaculado)",
+"> 20"
+]
+]
+},
+{
+"t": "p",
+"x": "MAR: reacción mixta de antiglobulinas; NP: no progresivos; PR: progresivos.",
+"c": "flecha"
+},
+{
+"t": "p",
+"x": "Prueba MAR → Prueba directa para detectar los anticuerpos sobre los espermatozoides (_Mixed Antiglobulina Reaction_) - SpermMAR o Immunobead.",
+"c": "flecha"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Muestra seminal recogida por masturbación.",
+"sub": [
+{
+"x": "Aspectos físicos: Volumen, pH, apariencia y consistencia."
+},
+{
+"x": "Aspectos celulares: número, movilidad, morfología y presencia de otras células (como leucocitos o eritrocitos)."
+}
+]
+},
+{
+"x": "Los valores de referencia corresponden a población fértil pero NO indican fertilidad o esterilidad (con cifras inferiores se pueden conseguir gestaciones)."
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**TABLA 1.2-2.** Nomenclatura relacionada con la calidad seminal",
+"head": [],
+"rows": [
+[
+"Aspermia",
+"Ausencia de semen (eyaculación retrógrada, obstrucción del conducto eyaculador)"
+],
+[
+"Hipospermia",
+"Volumen < 1 mL"
+],
+[
+"Polizoospermia",
+"> 200 millones de espermatozoides/mL"
+],
+[
+"Astenozoospermia",
+"< 32 % de espermatozoides móviles"
+],
+[
+"Astenoteratozoospermia",
+"< 32 % de espermatozoides móviles\n< 4 % de formas normales"
+],
+[
+"Azoospermia",
+"Ausencia de espermatozoides en eyaculado"
+],
+[
+"Criptozoospermia",
+"Concentración de espermatozoides inferior a 1 × 106/mL"
+],
+[
+"Hemospermia",
+"Presencia de eritrocitos en eyaculado"
+],
+[
+"Leucospermia (leucocitospermia y piospermia)",
+"Presencia de leucocitos en eyaculado por encima del valor normal"
+],
+[
+"Necrozoospermia",
+"Bajo porcentaje de espermatozoides vivos"
+],
+[
+"Normozoospermia",
+"Concentración, movilidad y morfología normal, igual o por encima del límite de referencia inferior"
+],
+[
+"Oligoastenozoospermia",
+"< 15 millones de espermatozoides/mL\n< 32 % de espermatozoides móviles"
+],
+[
+"Oligoastenoteratozoospermia",
+"< 15 millones de espermatozoides/mL\n< 32 % de espermatozoides móviles\n< 4 % de formas normales"
+],
+[
+"Oligoteratozoospermia",
+"< 15 millones de espermatozoides/mL\n< 4 % de formas normales"
+],
+[
+"Oligozoospermia",
+"< 15 millones de espermatozoides/mL"
+],
+[
+"Teratozoospermia",
+"< 4 % de formas normales"
+]
+]
+},
+{
+"t": "h2",
+"x": "APLICACIÓN CLÍNICA"
+},
+{
+"t": "p",
+"x": "**La oligozoospermia** puede estar originada por alteraciones del eje hipotálamo-hipofisario, del aparato genitourinario, enfermedades crónicas o factores congénitos. Se debe realizar estudio urológico y hormonal para filiar el trastorno y, si es posible, tratar la deficiencia.\nSe indicará ++IAC (Inseminación Artificial Conyugal)++ si el REM es ≥ 6 × 106/mL y la morfología espermática es normal; en alteraciones más graves, se indicará ++FIV-ICSI++.\nA todas las parejas con esterilidad por factor masculino grave (< 5 millones de espermatozoides por mililitro en el eyaculado) se les debe ofrecer consejo genético antes de realizar el ciclo de ICSI."
+},
+{
+"t": "p",
+"x": "**Azoospermia:**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Obstructiva: puede deberse a traumatismos o infecciones seminales u origen genético (FQ)."
+},
+{
+"x": "Secretora: alteraciones de la hipófisis (sdr. Klinefelter) o por traumatismo o exposición a sustancias químicas (anabolizantes, quimioterapia y radioterapia)."
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 4.** Principales patrones bioquímicos del plasma seminal en alteraciones de la función reproductiva",
+"head": [
+"",
+"Volumen",
+"pH",
+"Citrato",
+"Fructuosa",
+"α-glucosidasa neutra"
+],
+"rows": [
+[
+"Obstrucción distal\nAgenesia deferentes",
+"Muy bajo",
+"Ácido",
+"Bajo",
+"Muy baja",
+"Baja"
+],
+[
+"Inflamación",
+"Bajo",
+"N-alcalino",
+"N",
+"Baja",
+"N"
+],
+[
+"Obstrucción proximal",
+"N",
+"N",
+"N",
+"N",
+"Baja"
+],
+[
+"Azoospermia secretora",
+"N",
+"N",
+"N",
+"N",
+"N"
+],
+[
+"Hipospermia funcional\nRecolección incompleta",
+"Bajo",
+"N",
+"N",
+"N",
+"N"
+]
+]
+},
+{
+"t": "h2",
+"x": "A TENER EN CUENTA:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Se realizarán 2 seminogramas con 1 a 3 meses de intervalo."
+},
+{
+"x": "Se debe tener presente a la hora de interpretarlo:",
+"sub": [
+{
+"x": "++Tiempo de abstinencia sexual++, de 2 a 7 días (preferiblemente 3-4)"
+},
+{
+"x": "++Obtención de todo el eyaculado++ (evitar pérdidas en la recogida)"
+},
+{
+"x": "++Método de recogida++ (por masturbación directamente en un frasco estéril y con la máxima asepsia)"
+},
+{
+"x": "++Condiciones y demora en el transporte del semen al laboratorio++ (se protegerá de la luz y del frío intenso y no debe transcurrir >1 hora desde obtención)"
+}
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "PRUEBAS COMPLEMENTARIAS"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Estudio seminal mediante análisis computarizado:** se puede determinar el recuento, la motilidad y morfología espermática."
+},
+{
+"x": "**Pruebas de función espermática:**",
+"sub": [
+{
+"x": "Interacción espermatozoides-moco cervical (prueba de Hühner), indicada en",
+"sub": [
+"→ Aumento o descenso del volumen seminal con buena densidad espermática",
+"→ Hiperviscosidad seminal",
+"→ Infertilidad no explicada",
+{
+"x": "Métodos in vivo: prueba postcoital"
+},
+{
+"x": "Métodos in vitro: prueba del porta, prueba de Kremer, prueba de migración en medios sintéticos et…"
+}
+]
+},
+{
+"x": "Prueba de capacitación espermática (Recuento de espermatozoides móviles, REM) →",
+"sub": [
+"La capacitación consiste en cambios fisiológicos que sufre el espermatozoide de forma natural para adquirir la capacidad de fecundar al ovocito. Para ello, se procesa la muestra eliminando el plasma seminal y seleccionando los espermatozoides de mejor movilidad. El recuento de espermatozoides móviles **(REM)** tras el lavado seminal aporta información de gran utilidad para aconsejar la técnica de reproducción asistida más adecuada en cada pareja (inseminación artificial, fecundación in vitro convencional o inyección intracitoplasmática de espermatozoides)."
+]
+},
+{
+"x": "Prueba de interacción espermatozoide-ovocito:",
+"sub": [
+"Prueba de unión a la zona pelúcida: prueba de la hemizona.",
+"Determinación de reacción acrosómica.",
+"Prueba de penetración de ovocitos de hámster sin zona pelúcida."
+]
+}
+]
+},
+{
+"x": "**Determinación de especies reactivas de oxígeno (ERO)** →",
+"sub": [
+{
+"x": "Habitualmente se encuentra elevadas en procesos infecciosos o inflamatorios crónicos de la vía seminal. La excesiva generación de ERO por espermatozoides y leucocitos es una etiología claramente asociada a infertilidad. →",
+"sub": [
+{
+"x": "Existen indicadores (signos centinela) que indican la presencia de estrés oxidativo:",
+"sub": [
+"→ Poca movilidad espermática",
+"→ Teratozoospermia",
+"→ Presencia de leucocitos en semen",
+"→ Aumento de la viscosidad",
+"→ Test HOST (hyposmotic test) positivo o Mala integridad de membrana"
+]
+}
+]
+}
+]
+},
+{
+"x": "**Estudios de fragmentación del ADN** (su índice, buen predictor de fertilidad)",
+"sub": [
+"Citometría de flujo",
+"Ensayo del TUNEL (Terminal Transferase dUTP Nick End Labeling)",
+"Ensayo del cometa o técnica de single cell gel electrophoresis",
+"→ Aunque todavía se desconoce la medida en la que esta fragmentación afectaría a la fecundación y al desarrollo embrionario, se le puede otorgar un papel etiológico importante en los abortos de repetición."
+]
+},
+{
+"x": "**Microdelecciones del cromosoma Y** →",
+"sub": [
+"Ciertos genes localizados en el brazo largo del cromosoma Y son responsables de la espermatogénesis, y las microdeleciones (AZFa, AZFb y AZFc) a este nivel se relacionan con azoospermias y oligozoospermias graves (son extremadamente raras para concentraciones > 5 millones de espermatozoides/mL). Sin embargo, el valor pronóstico de las distintas microdeleciones es bajo."
+]
+},
+{
+"x": "**Hibridación in situ fluorescente (FISH)**",
+"sub": [
+"Cromosomas 13, 18, 21, X e Y",
+"Si existen abortos de repetición se añaden cromosomas 16 y 22.",
+{
+"x": "→ Se aconseja realizar FISH en los siguientes casos ->",
+"sub": [
+"Oligozoospermia, astenozoospermia y teratozoospermia graves",
+"Fracasos repetidos de fecundación in vitro (FIV)",
+"Abortos de repetición",
+"Embarazos previos con alteraciones cromosómicas."
+]
+}
+]
+},
+{
+"x": "**Estudios meióticos**"
+}
+]
+}
+]
+}

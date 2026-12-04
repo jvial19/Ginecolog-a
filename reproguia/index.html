@@ -264,7 +264,7 @@ function blockHtml(b,fid,si,bi){
   if(b.t==='box')return`<div class="box" id="${id}">${b.blocks.map((x,j)=>blockHtml(x,fid,si,bi+'-'+j)).join('')}</div>`;
   if(b.t==='img')return`<figure class="fig" id="${id}"><img src="fichas/${esc(b.src)}" alt="${esc(b.alt||'')}" loading="lazy">${b.pie?`<figcaption>${fmt(b.pie)}</figcaption>`:''}</figure>`;
   if(b.t==='ol'||b.t==='ul')return`<${b.t} id="${id}"${lsty(b.sty)}>${b.items.map((it,i)=>`<li id="${id}-${i}">${fmt(it.x)}${subList(it)}</li>`).join('')}</${b.t}>`;
-  if(b.t==='table'&&b.grid)return`<div class="tw" id="${id}">${b.titulo?`<div class="tt">${fmt(b.titulo)}</div>`:''}<table class="gt"><thead><tr>${b.head.map(h=>`<th>${fmt(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r,i)=>`<tr id="${id}-${i}">${r.map(c=>`<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  if(b.t==='table'&&b.grid)return`<div class="tw" id="${id}">${b.titulo?`<div class="tt">${fmt(b.titulo)}</div>`:''}<table class="gt">${b.head&&b.head.length?`<thead><tr>${b.head.map(h=>`<th>${fmt(h)}</th>`).join('')}</tr></thead>`:''}<tbody>${b.rows.map((r,i)=>`<tr id="${id}-${i}">${r.map(c=>`<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   if(b.t==='table'){
     const H=b.head.map(norm);const ine=H.indexOf('ne'),ifr=H.indexOf('fr');
     const iln=H.indexOf('linea'),irs=H.indexOf('respaldo');
