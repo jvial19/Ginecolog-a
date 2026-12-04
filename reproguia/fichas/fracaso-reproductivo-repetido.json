@@ -1,0 +1,116 @@
+{
+"id": "fracaso-reproductivo-repetido",
+"titulo": "Fracaso reproductivo repetido",
+"subtitulo": "",
+"fuente": "",
+"area": "Fracaso Repetido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Fracaso reproductivo repetido.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Fracaso reproductivo repetido.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Pero ¿qué es un fallo?"
+},
+{
+"t": "p",
+"x": "Un fallo es un subtipo de fracaso que ha sido generado por un error. Al ser un fracaso evitable, conlleva una probable responsabilidad y una posible culpa. No solo genera tristeza y desconfianza, sino también enfado, ira y reclamación de compensación. Por ello, no se debe aceptar la palabra _fallo_ como sinónimo de _fracaso_, pues se estaría aceptando implícitamente que algo está mal hecho."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! No se debe aceptar la palabra _fallo_ como sinónimo de _fracaso_, pues se estaría aceptando implícitamente que algo está mal hecho."
+}
+]
+},
+{
+"t": "h2",
+"x": "Nomenclatura"
+},
+{
+"t": "p",
+"x": "Se deben evitar tres términos:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "_Fallo_, pues es un _fracaso_."
+},
+{
+"x": "_Implantación_, porque no abarca todo el problema."
+},
+{
+"x": "_Recurrente_, mejor _repetido_."
+}
+]
+},
+{
+"t": "p",
+"x": "Se debe evitar, entonces, el término _fallo de implantación recurrente_ (FIR), pues corresponde a una imprecisa traducción del término inglés _recurrent implantation failure_ (RIF)."
+},
+{
+"t": "p",
+"x": "Se deben favorecer dos términos:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "_Fracaso_."
+},
+{
+"x": "_Repetido_."
+}
+]
+},
+{
+"t": "p",
+"x": "Se debe hablar, entonces, de _fracaso reproductivo repetido_ y establecer diversas variantes:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Fracaso repetido tras inseminación."
+},
+{
+"x": "Fracaso repetido tras fecundación _in vitro_ (FIV)."
+},
+{
+"x": "Fracaso repetido tras cribado genético preimplantacional para la detección de aneuploidias (PGT-A; del inglés, _preimplantation genetic testing for aneuploidy_)."
+},
+{
+"x": "Fracaso repetido tras ovodonación."
+},
+{
+"x": "Fracaso repetido tras donación de embriones."
+}
+]
+},
+{
+"t": "p",
+"x": "Se denomina _fracaso reproductivo verdadero_ una vez descontado el factor del azar."
+},
+{
+"t": "h2",
+"x": "DEFINICIÓN DE FRACASO REPRODUCTIVO REPETIDO:"
+},
+{
+"t": "p",
+"x": "**La transferencia de al menos 3 blastocistos de buena calidad en mujeres hasta 37 años, o de 3 blastocistos euploides en mujeres >37 años, sin embarazo, en ausencia de causas evidentes de no implantación en el estudio básico de la pareja infértil.**"
+}
+]
+}

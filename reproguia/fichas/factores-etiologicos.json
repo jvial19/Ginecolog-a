@@ -1,0 +1,247 @@
+{
+"id": "factores-etiologicos",
+"titulo": "Factores etiológicos",
+"subtitulo": "",
+"fuente": "",
+"area": "Fracaso Repetido",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Factores etiológicos.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Factores etiológicos.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Fracaso por desarrollo embrionario defectuoso"
+},
+{
+"t": "p",
+"x": "★ Las alteraciones de la salud embrionaria son la principal causa de fracaso repetido"
+},
+{
+"t": "p",
+"x": "Puede deberse a:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Anomalías cromosómicas (progenitores/gametos/embriones): suponen la causa principal del fracaso reproductivo."
+},
+{
+"x": "Condiciones subóptimas de cultivo: aunque son difíciles de analizar, constituyen el motivo por el cual las tasas de embarazo van creciendo progresivamente conforme mejoran los sistemas de incubación."
+}
+]
+},
+{
+"t": "p",
+"x": "→",
+"c": "flecha"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**1. Cribado genético preimplantacional (PGT-A)**"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! Realizar PGT-A en parejas con fracaso reproductivo acorta el tiempo hasta conseguir la gestación."
+}
+]
+},
+{
+"t": "p",
+"x": "**2. Cariotipos de ambos progenitores**"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! En parejas con fracaso reproductivo, se recomienda la realización de los cariotipos de ambos progenitores."
+}
+]
+},
+{
+"t": "p",
+"x": "**3. Estudios específicos del factor masculino**"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! El incremento de la fragmentación del ADN espermático no se asocia con claridad al fracaso reproductivo."
+}
+]
+},
+{
+"t": "p",
+"x": "El estudio de aneuploidías espermáticas mediante hibridación fluorescente in situ (FISH) permite verificar la normalidad gonosómica, pero no hay consenso respecto a la conveniencia de su indicación sistemática."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! La determinación de aneuploidias espermáticas mediante la técnica FISH puede ser de gran ayuda en algunos casos."
+}
+]
+},
+{
+"t": "p",
+"x": "En caso de confirmarse el daño genético espermático, se debe aconsejar el PGT-A o un cambio de gameto masculino (como se hace cuando se es consciente de un intenso daño ovocitario)."
+},
+{
+"t": "p",
+"x": "**4. Valoración de la calidad ovocitaria**\nEl principal factor que contribuye al embrión de baja calidad es el óvulo de baja calidad, ya sea por edad o por factores ovocitarios puros.\nEstudio muy dificultoso. Tan sólo se puede deducir su presencia por la edad de la mujer o por los resultados desfavorables en los ciclos previos."
+},
+{
+"t": "p",
+"x": "**5. Transferencia en estadio de blastocisto**"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! En el entorno del fracaso reproductivo repetido, se recomienda el cultivo hasta blastocisto."
+}
+]
+},
+{
+"t": "p",
+"x": "**6. Morfocinética embrionaria**"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! No existe evidencia actual de que la selección mediante el estudio de la evolución de la morfología embrionaria mejore la capacidad de implantación."
+}
+]
+},
+{
+"t": "p",
+"x": "**7. Eclosión asistida**\nHa caído en desuso tanto por su falta de eficacia como por la agresión embrionaria innecesaria que conlleva."
+}
+]
+},
+{
+"t": "h2",
+"x": "Fracaso por receptividad endometrial disminuida"
+},
+{
+"t": "p",
+"x": "La receptividad endometrial disminuida puede tener su origen en diversas afecciones:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Anomalías morfológicas de la cavidad uterina: solo demostrado en pólipos, tabiques y miomas submucosos."
+},
+{
+"x": "Endometrio poco proliferado: secundario a patología submiometrial o posquirúrgica."
+},
+{
+"x": "Expresión alterada del patrón de receptividad (genómico, molecular): aunque todavía debatido, parece implicado."
+},
+{
+"x": "Endometritis: aunque poco frecuente, debe descartarse sistemáticamente."
+},
+{
+"x": "Otros posibles factores (inmunitarios, trombofilias, etc.): muy poco relacionados con la implantación."
+}
+]
+},
+{
+"t": "p",
+"x": "→",
+"c": "flecha"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**1. Miomas uterinos**\nLos miomas submucosos o los intramurales que deformen la cavidad (generalmente >4cm) deberían ser extirpados mediante HSC o cirugía abdominal."
+},
+{
+"t": "p",
+"x": "**2. Malformaciones müllerianas**\nIntervenir mediante HSC enfermedades corregibles como el útero septo, subsepto o útero en \"T\"."
+},
+{
+"t": "p",
+"x": "**3. Pólipos y sinequias**\nCorregir."
+},
+{
+"t": "p",
+"x": "**4. Endometrio fino**\nEl grosor endometrial es deficiente cuando es inferior a 7mm, siempre que se haya verificado un adecuado estímulo hormonal (concentraciones séricas de estradiol normales).\nDescartar endometritis mediante biopsia ecoguiada con cánula de Cornier."
+},
+{
+"t": "p",
+"x": "**5. Hidrosálpinx**\nSe ha demostrado la reducción en las tasas de gestación en FIV incluso en la afectación unilateral, así como la mejoría del pronóstico reproductivo tras su resolución.\nSe recomienda su corrección quirúrgica mediante salpinguectomía."
+},
+{
+"t": "p",
+"x": "**6. Adenomiosis**\nDiversos estudios han mostrado que la adenomiosis podría reducir las tasas de implantación y aumentar las tasas de aborto.\nAún sin evidencia científica, en la adenomiosis difusa puede recomendarse el tratamiento con agonistas de la GnRH durante 3-6 meses y la corrección quirúrgica en la adenomiosis focal."
+},
+{
+"t": "p",
+"x": "**7. Endometritis crónica. Disbiosis endometrial.**\nSu diagnóstico puede establecerse confirmando la presencia de células plasmáticas en una muestra de biopsia endometrial identificada mediante la tinción inmunohistoquímica de **CD138**.\nEn ocasiones, es posible conocer el agente infeccioso responsable del problema mediante técnicas de cultivo endometrial, pero es más preciso mediante técnicas de secuenciación masiva (NGS; del inglés, _next generation sequencing_)."
+}
+]
+},
+{
+"t": "h2",
+"x": "Fracaso por otras causas multifactoriales"
+},
+{
+"t": "p",
+"x": "Entre ellas se encuentran las siguientes:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Tabaco."
+},
+{
+"x": "Obesidad."
+},
+{
+"x": "Endometriosis."
+},
+{
+"x": "Hidrosálpinx."
+},
+{
+"x": "Estimulación folicular subóptima."
+}
+]
+},
+{
+"t": "p",
+"x": "Aunque la descripción anterior es clara, la tendencia actual en las publicaciones de las asociaciones científicas es fusionar la descripción teórica del problema con los posibles tratamientos, dedicando a cada concepto un único epígrafe."
+},
+{
+"t": "p",
+"x": "Siguiendo ese nuevo enfoque, la SEF publica en 2020 la _Guía de recomendaciones para el manejo del fracaso de implantación recurrente (RIF)_, que merece ser destacada por su claridad y concisión."
+}
+]
+}
