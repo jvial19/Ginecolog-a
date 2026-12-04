@@ -127,6 +127,8 @@ footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line);paddin
 details.hist{border:1px solid var(--line);border-radius:12px;padding:0 14px;margin-top:10px}
 details.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--mut)}
 .hv{border-top:1px solid var(--line);padding:8px 0;font-size:15px}
+.ln{display:inline-flex;align-items:center;height:28px;padding:0 9px;border-radius:7px;font-weight:700;font-size:13.5px;white-space:nowrap;background:light-dark(#f1d3e3,#4a1d36);color:var(--plum)}
+.rs{display:block;font-size:13.5px;color:var(--mut);margin-top:3px}
 .err{background:var(--warnbg);padding:14px;border-radius:12px}
 @media(max-width:600px){.brand h1 small{display:none}.chips{top:calc(64px + env(safe-area-inset-top))}section.s>h3{font-size:22px}.ne,.fr{min-width:30px;height:26px;font-size:13px}dl.kv{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.flash,.rec.flash{animation:none}html{scroll-behavior:auto}}
@@ -223,13 +225,15 @@ function blockHtml(b,fid,si,bi){
   if(b.t==='ol'||b.t==='ul')return`<${b.t} id="${id}">${b.items.map((it,i)=>`<li id="${id}-${i}">${fmt(it.x)}${it.sub?'<ul>'+it.sub.map(x=>`<li>${fmt(x)}</li>`).join('')+'</ul>':''}</li>`).join('')}</${b.t}>`;
   if(b.t==='table'){
     const H=b.head.map(norm);const ine=H.indexOf('ne'),ifr=H.indexOf('fr');
+    const iln=H.indexOf('linea'),irs=H.indexOf('respaldo');
+    if(iln>-1)return`<div class="recs" id="${id}">${b.rows.map((r,i)=>{const ln=(r[iln]||'').trim();return`<div class="rec" id="${id}-${i}"><div class="o">${fmt(r[0])}</div><div class="i">${fmt(r[1])}${irs>-1&&r[irs]?`<span class="rs">${fmt(r[irs])}</span>`:''}</div><div class="g">${ln&&ln!=='—'?`<span class="ln" title="Línea de tratamiento">${esc(ln)} línea</span>`:''}</div></div>`}).join('')}</div>`;
     if(ine>-1&&ifr>-1)return`<div class="recs" id="${id}">${b.rows.map((r,i)=>{const g=grade(r[ine],r[ifr]);
       return`<div class="rec" id="${id}-${i}"><div class="o">${fmt(r[0])}</div><div class="i">${fmt(r[1])}</div><div class="g">${g.html}</div>${g.disc?`<div class="d">Discrepancia${g.note?': '+esc(g.note):' texto/tabla'}</div>`:''}</div>`}).join('')}</div>`;
     return`<dl class="kv" id="${id}">${b.rows.map((r,i)=>`<dt id="${id}-${i}">${fmt(r[0])}</dt><dd>${fmt(r.slice(1).join(' · '))}</dd>`).join('')}</dl>`;
   }
   return'';
 }
-const LEG=`<div class="legend"><span><span class="ne A">A</span><span class="ne M">M</span><span class="ne B">B</span><span class="ne MB">MB</span> evidencia</span><span><span class="fr uu">↑↑</span><span class="fr u">↑</span><span class="fr d">↓</span><span class="fr dd">↓↓</span> recomendación</span><span><span class="ast">*</span> discrepancia texto/tabla</span></div>`;
+const LEG_NE=`<div class="legend"><span><span class="ne A">A</span><span class="ne M">M</span><span class="ne B">B</span><span class="ne MB">MB</span> evidencia</span><span><span class="fr uu">↑↑</span><span class="fr u">↑</span><span class="fr d">↓</span><span class="fr dd">↓↓</span> recomendación</span><span><span class="ast">*</span> discrepancia texto/tabla</span></div>`;
 function showFicha(f,target,old){
   cur=f;root.classList.add('ficha-open');root.classList.remove('searching');
   $('#ttl').innerHTML=`${esc(f.titulo)} <small>${esc(f.fuente)}</small>`;$('#sbtn').style.display='block';
@@ -239,7 +243,7 @@ function showFicha(f,target,old){
   <nav class="chips" aria-label="Secciones">${rest.map(s=>`<button class="chip" data-go="${f.id}-s${secs.indexOf(s)}">${esc(s.title.replace('Claves en 30 segundos','Claves 30 s').replace('Seguimiento y derivación','Seguimiento'))}</button>`).join('')}${src?`<button class="chip" data-go="${f.id}-src">Fuente</button>`:''}</nav>
   ${old?`<div class="pend"><b>Versión antigua (${esc(old.v)}, ${esc(fdate(old.fecha))}).</b> Solo para consulta. <button class="chip" data-f="${f.id}">Volver a la versión actual</button></div>`:''}
   ${changesHtml(f,old)}
-  ${LEG}
+  ${f.bloques.some(b=>b.t==='table'&&b.head.map(norm).includes('ne'))?LEG_NE:`<div class="legend"><span><span class="ln">1.ª línea</span> lugar en el algoritmo</span><span>Esta guía no gradúa la evidencia (NE/FR)</span></div>`}
   ${f.pendiente?`<div class="pend"><b>Pendiente de decidir.</b> ${esc(f.pendiente)}</div>`:''}
   ${rest.map(s=>{const si=secs.indexOf(s);return`<section class="s" id="${f.id}-s${si}"><h3>${esc(s.title)}</h3>${s.blocks.map((b,bi)=>b.t==='ol'&&/claves/i.test(s.title)?blockHtml(b,f.id,si,bi).replace('<ol','<ol class="keys"'):blockHtml(b,f.id,si,bi)).join('')}</section>`}).join('')}
   ${src?`<details class="src" id="${f.id}-src"><summary>Ficha de la fuente y leyenda</summary>${src.blocks.map((b,bi)=>blockHtml(b,f.id,secs.indexOf(src),bi)).join('')}</details>`:''}
@@ -312,14 +316,28 @@ addEventListener('hashchange',route);addEventListener('popstate',route);
 addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();if(cur)root.classList.add('searching');q.focus()}});
 try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent|claude\.site/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 /* --- carga: fichas/index.json lista los id; cada ficha es fichas/<id>.json --- */
+let SNAP='';
+async function loadAll(){
+  const ids=await (await fetch('fichas/index.json',{cache:'no-cache'})).json();
+  const all=(await Promise.all(ids.map(id=>fetch('fichas/'+encodeURIComponent(id)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
+  const snap=JSON.stringify(all);if(snap===SNAP)return false;SNAP=snap;
+  FICHAS.length=0;units=[];all.forEach(f=>{FICHAS.push(f);indexFicha(f)});return true;
+}
 (async()=>{
-  try{
-    const ids=await (await fetch('fichas/index.json',{cache:'no-cache'})).json();
-    const all=await Promise.all(ids.map(id=>fetch('fichas/'+encodeURIComponent(id)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)));
-    all.filter(Boolean).forEach(f=>{FICHAS.push(f);indexFicha(f)});
-    route();
-  }catch(err){main.innerHTML='<p class="err">No se han podido cargar las fichas. Recarga la página.</p>'}
+  try{await loadAll();route()}catch(err){main.innerHTML='<p class="err">No se han podido cargar las fichas. Comprueba la conexión y vuelve a abrir la app.</p>'}
 })();
+/* --- actualización automática: al volver a la app (iPhone la deja en segundo plano) se buscan fichas nuevas o cambiadas --- */
+let lastCheck=Date.now(),CODE=null;
+fetch('index.html',{cache:'no-cache'}).then(r=>r.text()).then(t=>CODE=t).catch(()=>{});
+async function checkUpdates(){
+  if(Date.now()-lastCheck<30000)return;lastCheck=Date.now();
+  try{const reg=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(reg)reg.update()}catch(e){}
+  try{const t=await (await fetch('index.html',{cache:'no-cache'})).text();if(CODE&&t!==CODE&&!cur){location.reload();return}}catch(e){}
+  try{if(await loadAll()){const id=cur&&cur.id,y=scrollY;if(id){const f=FICHAS.find(x=>x.id===id);if(f){showFicha(f);scrollTo({top:y,behavior:'instant'})}}else if(q.value.trim())showSearch();else showHome()}}catch(e){}
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkUpdates()});
+addEventListener('pageshow',e=>{if(e.persisted)checkUpdates()});
+addEventListener('online',checkUpdates);
 }
 </script>
 </body>

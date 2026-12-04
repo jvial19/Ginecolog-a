@@ -1,0 +1,497 @@
+{
+ "id": "neuralgia-pudendo",
+ "titulo": "Neuralgia del pudendo",
+ "subtitulo": "Diagnóstico y tratamiento escalonado",
+ "fuente": "GAP SEGO 2024",
+ "area": "Suelo pélvico y dolor pélvico",
+ "actualizada": "2026-12-04",
+ "doc": "https://claude.ai/artifact/Nkzp8HEsa7oFY3YUJ35DB7",
+ "sinonimos": [
+  "neuralgia pudenda",
+  "NP",
+  "SANP",
+  "síndrome de atrapamiento del nervio pudendo",
+  "atrapamiento pudendo",
+  "dolor perineal",
+  "dolor pélvico crónico",
+  "dolor vulvar",
+  "dolor al sentarse",
+  "criterios de Nantes",
+  "bloqueo del pudendo",
+  "TENS",
+  "amitriptilina",
+  "duloxetina",
+  "gabapentina",
+  "pregabalina"
+ ],
+ "version": 1,
+ "fuentes": [
+  {
+   "id": "sego2024np",
+   "cita": "SEGO. Guía de Asistencia Práctica: Neuralgia del pudendo. Sección de Suelo Pélvico, 2024.",
+   "tipo": "Guía base",
+   "base": true
+  }
+ ],
+ "aportes": [],
+ "historial": [
+  {
+   "v": 1,
+   "fecha": "2026-12-04",
+   "resumen": "Versión inicial a partir de la GAP SEGO 2024.",
+   "archivo": "neuralgia-pudendo@v1.json"
+  }
+ ],
+ "bloques": [
+  {
+   "t": "h2",
+   "x": "0 · Ficha de la fuente"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Campo",
+    "Contenido"
+   ],
+   "rows": [
+    [
+     "Documento",
+     "GAP SEGO _Neuralgia del pudendo_, 2024 (Sección de Suelo Pélvico)"
+    ],
+    [
+     "Población",
+     "Mujeres con dolor continuo, persistente y de tipo neuropático en el territorio del nervio pudendo, con o sin relación con el coito, que afecta a su calidad de vida"
+    ],
+    [
+     "Grados",
+     "**La guía no asigna NE ni FR.** La mayoría de los estudios son descriptivos; se indica la línea de tratamiento y el respaldo que describe el texto"
+    ],
+    [
+     "Fuera de alcance",
+     "Técnica detallada de bloqueos, neuromodulación y cirugía descompresora"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Leyenda usada en esta ficha**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Línea:** 1.ª, 2.ª o 3.ª según el algoritmo de la guía (fig. 2 y tabla V)."
+    },
+    {
+     "x": "**NP** neuralgia del pudendo · **SANP** síndrome de atrapamiento del nervio pudendo (NP con causa anatómica)."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "1 · Claves en 30 segundos"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "**Diagnóstico clínico:** anamnesis + exploración + bloqueo diagnóstico. Ninguna prueba confirma ni descarta la NP."
+    },
+    {
+     "x": "**Pista típica:** dolor neuropático de ano a clítoris que **empeora sentada**, mejora de pie o **sentada en el inodoro**, aumenta a lo largo del día y **no despierta** por la noche."
+    },
+    {
+     "x": "**Criterios de Nantes:** 5 esenciales (4 clínicos + alivio con el bloqueo) sugieren SANP."
+    },
+    {
+     "x": "**RM de pelvis** (y lumbosacra antes de cirugía) para descartar otras causas, no para diagnosticar."
+    },
+    {
+     "x": "**Tratamiento precoz, multimodal y escalonado** para evitar la sensibilización central."
+    },
+    {
+     "x": "**1.ª línea:** medidas generales + amitriptilina, duloxetina, gabapentina o pregabalina en monoterapia + TENS; fisioterapia si hay síndrome miofascial y TCC si hay factores de cronificación."
+    },
+    {
+     "x": "**Reevaluar a las 6–8 semanas.** Éxito = reducción del dolor basal > 50 % con calidad de vida aceptable."
+    },
+    {
+     "x": "**Si no responde:** bloqueo diagnóstico del pudendo. Positivo → 2.ª línea (bloqueo terapéutico, radiofrecuencia pulsada, cirugía descompresora, neuromodulación). Negativo → fármacos de 3.ª línea o neuromodulación central."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "2 · Diagnóstico"
+  },
+  {
+   "t": "p",
+   "x": "Se basa en la anamnesis, el examen físico y el bloqueo diagnóstico. Hay que excluir otras causas de dolor con síntomas parecidos."
+  },
+  {
+   "t": "p",
+   "x": "**Cuándo sospechar:** dolor neuropático (ardor, prurito, descarga eléctrica, continuo con crisis) en periné, vulva, vagina externa, clítoris, ano o recto, uni o bilateral. Peor en sedestación y a lo largo del día; mejora en bipedestación o sentada en el inodoro. Hiperalgesia, alodinia, parestesias. Edad habitual de inicio 50–70 años; retraso diagnóstico medio de 4 años."
+  },
+  {
+   "t": "p",
+   "x": "**Causas:** mecánicas (las más frecuentes: cirugía vaginal, traumatismo pélvico, parto, sedestación prolongada, ciclismo, radioterapia), inmunológicas (esclerosis múltiple, diabetes) e inflamatorias (herpes, endometriosis, quimioterapia). En el SANP, por orden: cirugía, traumatismo pélvico y parto. Punto de atrapamiento más frecuente: pinza interligamentaria a nivel de la espina isquiática (42 %); otros: canal de Alcock y proceso falciforme del sacrotuberoso."
+  },
+  {
+   "t": "p",
+   "x": "**Síntomas asociados:** urinarios irritativos (los más frecuentes), defecación dificultosa o dolorosa, incontinencia urinaria o anal, dispareunia, excitación genital persistente, sensación de cuerpo extraño en vagina o recto («pelota de golf»)."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Prueba",
+    "Qué aporta según la guía",
+    "Línea",
+    "Respaldo"
+   ],
+   "rows": [
+    [
+     "Exploración en bipedestación y litotomía",
+     "Localizar el dolor y comprobar que es territorio pudendo; valorar suelo pélvico y diagnósticos diferenciales",
+     "—",
+     "Recomendada siempre"
+    ],
+    [
+     "Skin rolling test",
+     "Positivo si al rodar la piel del periné y la vulva se provoca el dolor",
+     "—",
+     "Exploración"
+    ],
+    [
+     "Test del hisopo",
+     "Alodinia o hiperalgesia en el trayecto del pudendo; comprobar que no hay déficit sensitivo",
+     "—",
+     "Exploración"
+    ],
+    [
+     "Tacto digital",
+     "Contracturas, puntos gatillo, bandas tensas e hipertonía (incluidos obturadores internos)",
+     "—",
+     "Exploración"
+    ],
+    [
+     "Signo de Tinel",
+     "Reproduce el dolor al comprimir el nervio bajo la espina ciática; positivo sugiere SANP",
+     "—",
+     "Exploración"
+    ],
+    [
+     "**Bloqueo diagnóstico del pudendo**",
+     "Positivo si alivia > 50 % el dolor, con anestesia solo del territorio pudendo; leer en los primeros 10–20 min. Vía transvaginal la más usada en la mujer; guiado por eco evita radiación",
+     "—",
+     "Criterio esencial de Nantes; > 20 % de bloqueos técnicamente fallidos"
+    ],
+    [
+     "RM de pelvis y lumbosacra",
+     "Descartar compresión externa (tumores, endometriosis, varices); la lumbosacra antes de cualquier cirugía de liberación. La neurografía visualiza el nervio",
+     "—",
+     "Recomendada para diagnóstico diferencial"
+    ],
+    [
+     "TAC",
+     "Diagnóstico diferencial y guía de bloqueos",
+     "—",
+     "Opcional"
+    ],
+    [
+     "Eco-Doppler de alta resolución",
+     "Alteraciones del nervio en ~70 % de sospechas; flujo normal descarta atrapamiento (alto VPN)",
+     "—",
+     "Uso creciente"
+    ],
+    [
+     "Electrofisiología (St. Mark, EMG, reflejo sacro)",
+     "Baja sensibilidad y especificidad; no de rutina. Útil para indicar y seguir la cirugía descompresora",
+     "—",
+     "No de rutina"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Diagnóstico diferencial:** síndrome de dolor vesical, vulvodinia, síndrome miofascial del elevador del ano, síndrome piriforme, coccigodinia, cola de caballo, neuralgias del obturador, genitofemoral o ilioinguinal."
+  },
+  {
+   "t": "h3",
+   "x": "2.1 Criterios de Nantes (tabla II)"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Esenciales (los 5 sugieren SANP):** dolor en el territorio pudendo (ano a clítoris) · más intenso sentada · no despierta por la noche · sin alteración sensitiva objetivable · alivio con el bloqueo diagnóstico."
+    },
+    {
+     "x": "**Complementarios:** dolor neuropático · alodinia o hiperpatía · cuerpo extraño en recto o vagina · empeora a lo largo del día · predominio unilateral · desencadenado por la defecación · dolor intenso al palpar la espina ciática · hallazgos neurofisiológicos en nulíparas."
+    },
+    {
+     "x": "**Exclusión:** dolor solo coccígeo, glúteo o hipogástrico · dolor exclusivamente paroxístico · prurito · otra causa en la imagen."
+    },
+    {
+     "x": "**No excluyen:** dolor en nalgas sentada, ciático referido o en cara medial del muslo, suprapúbico, polaquiuria o dolor con vejiga llena, dispareunia, neurofisiología normal."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "3 · Tratamiento"
+  },
+  {
+   "t": "p",
+   "x": "No hay evidencia suficiente para una estrategia basada en efectividad. La guía propone un abordaje **rápido, secuencial, progresivo y multimodal** (fig. 2)."
+  },
+  {
+   "t": "h3",
+   "x": "3.1 Secuencia práctica (algoritmo, fig. 2)"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "Sospecha de NP o SANP → iniciar **1.ª línea** a la vez: medidas generales, fármaco de 1.ª línea, TENS; fisioterapia si hay síndrome miofascial (elevador del ano, piriforme, obturador interno); TCC si hay factores de cronificación."
+    },
+    {
+     "x": "**Reevaluar a las 6–8 semanas** (duración máxima sin respuesta):",
+     "sub": [
+      "Respuesta (> 50 % menos dolor basal y calidad de vida aceptable) → mantener y espaciar controles.",
+      "Sin respuesta → **bloqueo diagnóstico del pudendo**."
+     ]
+    },
+    {
+     "x": "Bloqueo positivo (> 50 % o > 30 puntos en EVA de 100) → **2.ª línea:** fármacos de 2.ª línea, bloqueo terapéutico, radiofrecuencia pulsada, cirugía descompresora, neuromodulación pudenda o central."
+    },
+    {
+     "x": "Bloqueo negativo → opciones limitadas: **fármacos de 3.ª línea** o **neuromodulación central**."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.2 Medidas generales (todas las pacientes)"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "Implicar a la paciente: explicar la enfermedad y los mecanismos del dolor (anexo 1, guía para la paciente)."
+    },
+    {
+     "x": "Cojín con agujero central o sillas que eviten la presión sobre el isquion."
+    },
+    {
+     "x": "Evitar ciclismo, montar a caballo, moto y actividades que presionen el periné."
+    },
+    {
+     "x": "Evitar el estreñimiento. Adaptar el puesto de trabajo para estar menos tiempo sentada."
+    },
+    {
+     "x": "Dieta equilibrada, ejercicio con estiramientos y 20–30 min al día de relajación."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.3 Tratamiento farmacológico (NeuPSIG)"
+  },
+  {
+   "t": "p",
+   "x": "Sin tratamiento específico para la NP: se siguen las recomendaciones para dolor neuropático. **Empezar en monoterapia, a dosis baja, subir progresivamente** y retirar también de forma gradual. Valorar eficacia y tolerancia en 3–8 semanas."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Dosis e indicación (tabla IV)",
+    "Línea",
+    "Respaldo"
+   ],
+   "rows": [
+    [
+     "**Amitriptilina**",
+     "25–150 mg/día en 1–2 dosis. Somnolencia y efectos anticolinérgicos; mal tolerada en mayores. CI: IAM reciente, bloqueo o arritmias, cardiopatía isquémica, IMAO, hepatopatía grave",
+     "1.ª",
+     "Fuerte (NeuPSIG)"
+    ],
+    [
+     "**Duloxetina**",
+     "60–120 mg/día en 1 dosis. CI: IMAO, hepatopatía, IR grave, HTA no controlada; no con fluvoxamina, ciprofloxacino ni enoxacino",
+     "1.ª",
+     "Fuerte (NeuPSIG)"
+    ],
+    [
+     "**Gabapentina**",
+     "1.200–3.600 mg/día en 3 dosis. Precaución en ancianos, patología respiratoria o neurológica, IR, depresores del SNC; retirar gradualmente",
+     "1.ª",
+     "Fuerte (NeuPSIG)"
+    ],
+    [
+     "**Pregabalina**",
+     "300–600 mg/día en 2 dosis. Precaución en ancianos, diabetes, abuso de sustancias; ajustar en IR",
+     "1.ª",
+     "Fuerte (NeuPSIG)"
+    ],
+    [
+     "Parche de lidocaína 5 % / capsaicina 8 %",
+     "Si el dolor neuropático está localizado. Útiles en dolor pélvico crónico, sin estudios en NP",
+     "2.ª",
+     "Débil"
+    ],
+    [
+     "Tramadol",
+     "200–400 mg en 2–3 dosis. Genera dependencia; CI: abuso de sustancias, riesgo suicida, IMAO",
+     "2.ª",
+     "Débil"
+    ],
+    [
+     "Opioides mayores",
+     "Solo en dolor cronificado sin respuesta a otras opciones, con control muy estrecho por riesgo de dependencia",
+     "3.ª",
+     "Débil"
+    ],
+    [
+     "Combinar dos fármacos de distinto mecanismo",
+     "Alternativa si no responde en monoterapia a dosis moderadas",
+     "—",
+     "Escasa evidencia"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Algoritmo de la tabla V:** ineficaz o mal tolerado → cambiar antidepresivo por antiepiléptico (o al revés). Respuesta parcial (< 30 % menos dolor) → asociar antidepresivo + antiepiléptico. Si sigue igual → asociar o cambiar a tramadol u opioides mayores. Dolor de difícil manejo → **derivar a unidad específica**."
+  },
+  {
+   "t": "h3",
+   "x": "3.4 Técnicas no farmacológicas e invasivas"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación / matiz",
+    "Línea",
+    "Respaldo"
+   ],
+   "rows": [
+    [
+     "**TENS**",
+     "En combinación con tratamiento multimodal: perineal, parasacra o en el trayecto del tibial; alta frecuencia (75–100 Hz) parece mejor",
+     "1.ª",
+     "Escasa en NP; eficaz en dolor pélvico crónico"
+    ],
+    [
+     "Fisioterapia",
+     "Si hay síndrome miofascial del elevador del ano o rotadores laterales (piriforme, obturador interno); técnicas de relajación muscular",
+     "1.ª",
+     "Sin estudios en NP"
+    ],
+    [
+     "Terapia cognitivo-conductual",
+     "Complemento si hay depresión, ansiedad, catastrofismo, kinesiofobia, estrés postraumático, hipervigilancia, disfunción sexual u otros factores de cronificación",
+     "1.ª",
+     "Extrapolada (dispareunia, vestibulitis)"
+    ],
+    [
+     "Bloqueo terapéutico del pudendo",
+     "Efectividad del 11,8 % al 84,2 %. Añadir corticoide o suero al anestésico no mejora los resultados a 3 meses (ECA, 201 pacientes)",
+     "2.ª",
+     "Insuficiente"
+    ],
+    [
+     "Radiofrecuencia pulsada",
+     "Efectividad > 85 % a 3 meses; asociada a infiltración parece mejor que la infiltración sola. No de 1.ª línea por morbilidad y evidencia",
+     "2.ª",
+     "Limitada"
+    ],
+    [
+     "**Cirugía descompresora**",
+     "Tras fracaso del tratamiento médico o de bloqueos o radiofrecuencia. Seleccionar con los 5 criterios de Nantes y bloqueo positivo. Mejoría del 71,4 % frente al 13,3 % a 12 meses (único ECA, vía transglútea); 40–80 % en otras series. RM lumbosacra y de pelvis antes",
+     "2.ª",
+     "Un ECA + series; eficacia a largo plazo"
+    ],
+    [
+     "Neuromodulación pudenda",
+     "Mala respuesta previa, sola o con cirugía de liberación (técnica ENTRAMI). Mejoría del 80–100 % a corto plazo en 2 estudios",
+     "2.ª",
+     "Insuficiente"
+    ],
+    [
+     "Neuromodulación central (cono medular, sacra, ganglio de la raíz dorsal)",
+     "Fracaso o imposibilidad de la cirugía; también si el bloqueo es negativo",
+     "2.ª",
+     "Escasa en NP; eficaz en dolor pélvico crónico"
+    ],
+    [
+     "Lipofilling, crioterapia, balón perineal",
+     "No fuera de estudios de investigación",
+     "—",
+     "No recomendado"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "4 · Seguimiento y derivación"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Momento",
+    "Qué hacer",
+    "Línea",
+    "Respaldo"
+   ],
+   "rows": [
+    [
+     "Al iniciar 1.ª línea",
+     "Revisar a las **6–8 semanas**; si no hay respuesta en ese plazo, cambiar",
+     "—",
+     "Algoritmo"
+    ],
+    [
+     "Respuesta eficaz",
+     "Mantener el tratamiento y espaciar controles",
+     "—",
+     "Algoritmo"
+    ],
+    [
+     "Fármacos",
+     "Valorar eficacia y tolerancia en 3–8 semanas; subir y retirar de forma gradual",
+     "—",
+     "NeuPSIG"
+    ],
+    [
+     "Sin respuesta",
+     "Bloqueo diagnóstico para confirmar el diagnóstico y elegir 2.ª línea",
+     "—",
+     "Algoritmo"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Cuándo derivar**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "Unidad específica del dolor: dolor de difícil manejo tras fármacos de 1.ª y 2.ª línea (tabla V)."
+    },
+    {
+     "x": "Equipo con experiencia en bloqueos, radiofrecuencia, cirugía descompresora o neuromodulación: sin respuesta a la 1.ª línea en 6–8 semanas."
+    },
+    {
+     "x": "Fisioterapia de suelo pélvico: síndrome miofascial asociado."
+    },
+    {
+     "x": "Psicología (TCC): factores psicológicos de cronificación."
+    }
+   ]
+  }
+ ]
+}
