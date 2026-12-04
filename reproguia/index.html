@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ReproGuía</title>
+<meta name="theme-color" content="#607179">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ReproGuía">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png?v=3">
+<link rel="icon" href="icon-192.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+/* VOICE: clínico, sereno, de bolsillo; se lee en 5 segundos entre paciente y paciente.
+   IDEA: el fichero de fichas de la consulta de Reproducción: un buscador que abre la ficha justa.
+   PICTURE: el propio buscador y la ficha abierta, con grados NE/FR como sellos.
+   COLOUR and TYPE: blanco, tinta casi negra, gris pizarra y rosa como colores propios; verde azulado a favor, rojo en contra. Atkinson Hyperlegible.
+   LAYOUT: una columna de lectura (máx. 820px), barra de búsqueda fija arriba, chips de secciones. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#131116);--ink:light-dark(#17151a,#ece8ee);--mut:light-dark(#5f5866,#a79fae);
+--line:light-dark(#e6e1e8,#2c2731);--soft:light-dark(#f7f3f7,#1c1920);
+--plum:light-dark(#b8457e,#f29cc4);--plumbg:light-dark(#607179,#3a454b);
+--fav:light-dark(#0b6e66,#4fc1b5);--con:light-dark(#b0281f,#f2867c);--warn:light-dark(#8a5a00,#f0c062);--warnbg:light-dark(#fff6e0,#2b2412)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+a{color:var(--plum)}
+.wrap{max-width:820px;margin:0 auto;padding:0 max(4vw,14px)}
+header.top{position:sticky;top:0;z-index:5;background:var(--plumbg);color:#fff;padding:calc(10px + env(safe-area-inset-top)) env(safe-area-inset-right) 12px env(safe-area-inset-left)}
+.brand{display:flex;align-items:center;gap:10px;min-height:44px}
+.hero{display:none;align-items:center;gap:16px;padding:6px 0 16px}
+body:not(.ficha-open):not(.has-q) .hero{display:flex}
+body:not(.ficha-open):not(.has-q) .brand{display:none}
+.hero .ht{flex:1}
+.hero h1{font-size:clamp(34px,8vw,48px);line-height:1.02;margin:0;font-weight:700;letter-spacing:-.01em}
+.hero p{margin:6px 0 0;font-size:16px;opacity:.85;max-width:30ch}
+.hero svg{width:clamp(110px,28vw,170px);height:auto;flex:none}
+header.top{background:var(--plumbg);overflow:hidden}
+.wave{display:none;position:absolute;left:0;right:0;bottom:-1px;width:100%;height:34px;pointer-events:none}
+body:not(.ficha-open):not(.has-q) header.top{padding-bottom:40px}
+body:not(.ficha-open):not(.has-q) .wave{display:block}
+header.top>.wrap{position:relative;z-index:1}
+.brand h1{font-size:19px;margin:0;font-weight:700;letter-spacing:.01em;flex:1}
+.brand h1 small{font-weight:400;opacity:.75;font-size:14px;margin-left:6px}
+.back{background:none;border:0;color:#fff;width:44px;height:44px;margin-left:-10px;border-radius:10px;cursor:pointer;display:none;font-size:22px}
+.ficha-open .back{display:block}
+.back:focus-visible,.chip:focus-visible,.hit:focus-visible,.card:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+.sbox{position:relative}
+.sbox input{width:100%;height:50px;border-radius:12px;border:0;padding:0 44px 0 46px;font-size:17px;background:#fff;color:#17151a;outline:none;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+.sbox input:focus{box-shadow:0 0 0 3px #f6c3dc}
+.sbox svg{position:absolute;left:14px;top:14px;width:22px;height:22px;color:#607179}
+input[type=search]::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.clr{position:absolute;right:3px;top:3px;width:44px;height:44px;border:0;background:none;color:#5f5866;font-size:22px;cursor:pointer;display:none}
+.has-q .clr{display:block}
+.ficha-open .sbox{display:none}
+.ficha-open.searching .sbox{display:block}
+main{padding:18px 0 60px}
+h2.k{font-size:14px;color:var(--mut);font-weight:700;margin:22px 0 8px}
+.card{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:14px;padding:14px 16px;margin:0 0 10px;cursor:pointer}
+.card:hover{border-color:var(--plum)}
+.card b{font-size:20px;display:block;line-height:1.2}
+.card span{color:var(--mut);font-size:14.5px}
+.ex{display:flex;flex-wrap:wrap;gap:8px}
+.ex button{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer;font-size:15px}
+.res{border:1px solid var(--line);border-radius:14px;margin:0 0 14px;overflow:hidden}
+.res>button.card{border:0;border-radius:0;margin:0;background:var(--soft)}
+.hit{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:var(--bg);padding:11px 16px;cursor:pointer;min-height:44px}
+.hit:hover{background:var(--soft)}
+.hit .where{font-size:13px;color:var(--plum);font-weight:700;display:block}
+.hit .txt{font-size:15px}
+mark{background:light-dark(#fbe1ee,#4a2236);color:inherit;border-radius:3px;padding:0 1px}
+.empty{color:var(--mut);padding:20px 2px}
+/* ficha */
+.fhead h2{font-size:clamp(30px,6vw,44px);line-height:1.05;margin:4px 0 4px;text-wrap:balance}
+.fhead p{margin:0;color:var(--mut)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0 4px;scrollbar-width:none;position:sticky;top:calc(68px + env(safe-area-inset-top));background:var(--bg);z-index:4}
+.chip{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:0 14px;min-height:40px;cursor:pointer;font-size:15px;white-space:nowrap}
+.chip.on{background:var(--plum);color:var(--bg);border-color:var(--plum)}
+.pend{background:var(--warnbg);color:var(--ink);border-radius:12px;padding:10px 14px;margin:12px 0;font-size:14.5px;border:1px solid light-dark(#f0d9a0,#4a3c1c)}
+.pend b{color:var(--warn)}
+section.s{scroll-margin-top:130px;padding-top:6px}
+section.s>h3{font-size:24px;line-height:1.15;margin:26px 0 10px;color:var(--plum)}
+h4{font-size:18px;margin:22px 0 8px;scroll-margin-top:130px}
+details.src{border:1px solid var(--line);border-radius:12px;padding:0 14px;margin-top:14px}
+details.src summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--mut)}
+p{margin:8px 0}
+ol,ul{padding-left:1.3em;margin:8px 0}
+li{margin:5px 0}
+li::marker{color:var(--plum);font-weight:700}
+.keys{counter-reset:k;list-style:none;padding:0}
+.keys li{counter-increment:k;position:relative;padding:10px 12px 10px 46px;border-bottom:1px solid var(--line);margin:0}
+.keys li::before{content:counter(k);position:absolute;left:8px;top:10px;width:26px;height:26px;border-radius:50%;background:var(--plum);color:var(--bg);font-weight:700;font-size:14px;display:grid;place-items:center}
+.recs{border-top:1px solid var(--line);margin:10px 0 14px}
+.rec{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:10px 4px;border-bottom:1px solid var(--line);scroll-margin-top:130px}
+.rec .o{font-weight:700}
+.rec .i{grid-column:1;color:var(--ink);font-size:15.5px}
+.rec .g{grid-column:2;grid-row:1/span 2;display:flex;gap:6px;align-items:flex-start;padding-top:2px}
+.rec .d{grid-column:1/-1;font-size:13.5px;color:var(--warn);background:var(--warnbg);border-radius:8px;padding:4px 8px;justify-self:start}
+.rec.flash,.flash{animation:fl 1.6s ease}
+@keyframes fl{0%,40%{background:light-dark(#fbe1ee,#3e2534)}100%{background:transparent}}
+.ne,.fr{display:inline-flex;align-items:center;justify-content:center;gap:1px;min-width:34px;height:28px;padding:0 6px;border-radius:7px;font-weight:700;font-size:14px;white-space:nowrap}
+.ne{border:1.5px solid var(--plum);color:var(--plum)}
+.ne.A{background:var(--plum);color:var(--bg)}
+.ne.M{background:light-dark(#f8dbe9,#46283a)}
+.ne.MB{border-style:dashed}
+.fr.uu{background:var(--fav);color:var(--bg)}.fr.u{border:1.5px solid var(--fav);color:var(--fav)}
+.fr.dd{background:var(--con);color:var(--bg)}.fr.d{border:1.5px solid var(--con);color:var(--con)}
+.fr.n,.ne.n{border:1.5px solid var(--line);color:var(--mut);background:none}
+.ast{color:var(--warn);font-weight:700;margin-left:2px}
+dl.kv{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 14px;margin:10px 0}
+dl.kv dt{color:var(--mut);font-size:14.5px}dl.kv dd{margin:0}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--mut);align-items:center;margin:10px 0}
+.legend span{display:inline-flex;gap:5px;align-items:center}
+footer{color:var(--mut);font-size:13.5px;border-top:1px solid var(--line);padding-top:12px;margin-top:30px}
+.ap{grid-column:1/-1;border-left:3px solid var(--fav);background:var(--soft);border-radius:0 8px 8px 0;padding:7px 10px;font-size:14.5px;margin-top:6px;scroll-margin-top:130px}
+.ap.discrepa{border-color:var(--con)}.ap.actualiza{border-color:var(--plum)}.ap.solo{margin:10px 0}
+.ap .tg{font-weight:700;font-size:12.5px;color:var(--mut);display:block}
+.ap.discrepa .tg{color:var(--con)}
+.ap .cit{font-size:12.5px;color:var(--mut);display:block;margin-top:3px}
+.ap .g2{display:inline-flex;gap:5px;margin-left:6px;vertical-align:middle}
+.nuevo{background:var(--plum);color:var(--bg);font-size:11.5px;font-weight:700;border-radius:999px;padding:1px 8px;margin-left:6px;white-space:nowrap}
+.chg{border:1px solid var(--line);border-radius:12px;padding:4px 14px 10px;margin:12px 0}
+.chg h5{font-size:15px;margin:8px 0 4px}.chg ul{font-size:15px}
+.chg button.lnk,.vers button{background:none;border:0;color:var(--plum);text-decoration:underline;cursor:pointer;padding:0;font-size:inherit;min-height:32px}
+.vers{font-size:14.5px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin:6px 0}
+details.hist{border:1px solid var(--line);border-radius:12px;padding:0 14px;margin-top:10px}
+details.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700;color:var(--mut)}
+.hv{border-top:1px solid var(--line);padding:8px 0;font-size:15px}
+.ln{display:inline-flex;align-items:center;height:28px;padding:0 9px;border-radius:7px;font-weight:700;font-size:13.5px;white-space:nowrap;background:light-dark(#f8dbe9,#46283a);color:var(--plum)}
+.rs{display:block;font-size:13.5px;color:var(--mut);margin-top:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{border:1px solid var(--line);border-radius:16px;padding:14px;min-height:122px;display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:var(--bg);cursor:pointer;text-align:left}
+.tile:hover{border-color:var(--plum)}.tile:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+.tile .ic{width:44px;height:44px;border-radius:12px;background:light-dark(#fbe6f0,#3e2534);color:var(--plum);display:grid;place-items:center}
+.tile b{font-size:16.5px;line-height:1.2}.tile span{font-size:13.5px;color:var(--mut)}
+.ahead{display:flex;align-items:center;gap:12px;margin:4px 0 14px}.ahead .ic{width:48px;height:48px;border-radius:12px;background:light-dark(#fbe6f0,#3e2534);color:var(--plum);display:grid;place-items:center;flex:none}
+.ahead h2{font-size:26px;line-height:1.1;margin:0}.ahead p{margin:2px 0 0;color:var(--mut);font-size:14px}
+.err{background:var(--warnbg);padding:14px;border-radius:12px}
+@media(max-width:600px){.brand h1 small{display:none}.chips{top:calc(64px + env(safe-area-inset-top))}section.s>h3{font-size:22px}.ne,.fr{min-width:30px;height:26px;font-size:13px}dl.kv{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.flash,.rec.flash{animation:none}html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<header class="top"><svg class="wave" viewBox="0 0 300 34" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 C60 0 120 34 190 16 C240 4 270 10 300 14 V34 H0Z" fill="#ef7fb1"/><path d="M0 26 C70 12 130 38 200 24 C250 14 275 20 300 22 V34 H0Z" fill="var(--bg)"/></svg><div class="wrap">
+ <div class="hero"><div class="ht"><h1>ReproGuía</h1></div><svg viewBox="0 0 200 170" aria-hidden="true"><circle cx="160" cy="34" r="42" fill="#fff" fill-opacity=".08"/><circle cx="34" cy="138" r="28" fill="#fff" fill-opacity=".06"/>
+<circle cx="112" cy="86" r="52" fill="#fff" fill-opacity=".10" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="3 6"/>
+<circle cx="112" cy="86" r="38" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-width="7"/>
+<circle cx="104" cy="80" r="11" fill="#ef7fb1"/><circle cx="124" cy="96" r="5" fill="#fff" fill-opacity=".7"/>
+<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M20 52 C34 44 44 60 58 52"/><path d="M30 92 C40 84 48 98 58 90"/></g>
+<ellipse cx="64" cy="51" rx="7" ry="5" fill="#fff"/><ellipse cx="64" cy="89" rx="7" ry="5" fill="#fff"/>
+<path d="M18 160 H182" stroke="#fff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/></svg></div>
+ <div class="brand"><button class="back" id="back" aria-label="Volver al buscador">←</button><h1 id="ttl">ReproGuía <small>Reproducción</small></h1><button class="back" id="sbtn" aria-label="Buscar" style="display:none"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg></button></div>
+ <div class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.8-4.8"/></svg>
+ <input id="q" type="search" placeholder="Tema, fármaco o situación…" autocomplete="off" aria-label="Buscar en las fichas"><button class="clr" id="clr" aria-label="Borrar">×</button></div>
+</div></header>
+<main class="wrap" id="main"><p class="empty">Cargando fichas…</p></main>
+<script>
+{
+const $=s=>document.querySelector(s),main=$('#main'),q=$('#q'),root=document.body;
+try{history.scrollRestoration='manual'}catch(e){}
+const FICHAS=[];let units=[],cur=null;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[\s(«])_(.+?)_(?=[\s,.;:)»]|$)/g,'$1<i>$2</i>');
+const plain=s=>String(s).replace(/\*\*|(^|\s)_|_(?=\s|,|$)/g,'$1');
+const norm=s=>plain(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const AC={a:'aáàä',e:'eéèë',i:'iíìï',o:'oóòö',u:'uúùü',n:'nñ'};
+const rxFor=toks=>toks.length?new RegExp('('+toks.map(t=>[...t].map(c=>AC[c]?'['+AC[c]+']':c.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('')).join('|')+')','gi'):null;
+const hl=(s,rx)=>{const h=fmt(s);return rx?h.replace(/(<[^>]+>)|([^<]+)/g,(m,tag,txt)=>tag||txt.replace(rx,'<mark>$1</mark>')):h};
+const NUEVO_DIAS=90;
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const daysAgo=iso=>{if(!iso)return 1e9;const[a,b,c]=iso.split('-').map(Number);const t=new Date();return Math.round((new Date(t.getFullYear(),t.getMonth(),t.getDate())-new Date(a,b-1,c))/864e5)};
+const isNew=iso=>daysAgo(iso)<=NUEVO_DIAS;
+const fdate=iso=>iso?iso.split('-').reverse().join('/'):'';
+const TIPO={complementa:'Complementa a la guía',actualiza:'Actualiza a la guía',discrepa:'Discrepa con la guía base',nueva:'Nueva recomendación'};
+const srcOf=(f,id)=>(f.fuentes||[]).find(x=>x.id===id)||{cita:id};
+function apHtml(f,a,solo){const src=srcOf(f,a.fuente);
+  return`<div class="ap ${esc(a.tipo||'complementa')}${solo?' solo':''}" id="${f.id}-ap-${esc(a.id)}"><span class="tg">${esc(TIPO[a.tipo]||TIPO.complementa)}${isNew(a.fecha)?'<span class="nuevo">Nuevo</span>':''}</span>${solo&&a.fila?`<b>${fmt(a.fila)}</b> · `:''}${fmt(a.texto)}${a.ne||a.fr?`<span class="g2">${grade(a.ne||'',a.fr||'').html}</span>`:''}<span class="cit">${esc(src.cita)}${src.enlace?` · <a href="${esc(src.enlace)}">enlace</a>`:''} · añadido el ${esc(fdate(a.fecha))}</span></div>`}
+function placeAportes(f){
+  const orphans=[];
+  for(const a of f.aportes||[]){
+    const sec=norm(a.seccion||''),fila=norm(a.fila||'');let h3='',h4='',scopeLast=null,hit=null;
+    for(const el of main.querySelectorAll('section.s>h3,section.s>h4,section.s>*,.rec')){
+      if(el.matches('section.s>h3')){h3=norm(el.textContent);h4=''}
+      else if(el.matches('section.s>h4'))h4=norm(el.textContent);
+      const inScope=!sec||(h3&&h3.includes(sec))||(h4&&h4.includes(sec));
+      if(!inScope)continue;
+      if(el.matches('section.s>*'))scopeLast=el;
+      if(fila&&el.matches('.rec')&&norm(el.querySelector('.o').textContent).includes(fila)){hit=el;break}
+    }
+    if(hit&&a.tipo!=='nueva')hit.insertAdjacentHTML('beforeend',apHtml(f,a));
+    else if(scopeLast&&sec)scopeLast.insertAdjacentHTML('afterend',apHtml(f,a,true));
+    else orphans.push(a);
+  }
+  const o=main.querySelector('#'+f.id+'-orph');if(o&&orphans.length)o.innerHTML=`<h5>Aportes sin ubicar en una sección</h5>`+orphans.map(a=>apHtml(f,a,true)).join('');
+}
+function changesHtml(f,old){
+  const h=(f.historial||[]).slice().sort((a,b)=>b.v-a.v);const last=h[0];
+  const recent=(f.aportes||[]).filter(a=>isNew(a.fecha)).sort((a,b)=>b.fecha.localeCompare(a.fecha));
+  let out=`<div class="vers"><span>Versión ${esc(f.version||1)}${last?' · '+esc(fdate(last.fecha)):''}</span>${(f.fuentes||[]).length>1?`<span>${f.fuentes.length} fuentes</span>`:''}${h.length>1&&!old?`<button data-go="${f.id}-hist">Historial (${h.length} versiones)</button>`:''}</div>`;
+  if(recent.length&&!old)out+=`<div class="chg"><h5>Qué ha cambiado (últimos ${NUEVO_DIAS} días)</h5><ul>${recent.map(a=>`<li><button class="lnk" data-go="${f.id}-ap-${esc(a.id)}">${esc(a.seccion||'General')}${a.fila?' › '+esc(a.fila):''}</button>: ${esc(TIPO[a.tipo]||TIPO.complementa).toLowerCase()} · ${esc(srcOf(f,a.fuente).cita)} (${esc(fdate(a.fecha))})</li>`).join('')}</ul><div id="${f.id}-orph"></div></div>`;
+  else out+=`<div id="${f.id}-orph"></div>`;
+  return out;
+}
+function histHtml(f){
+  const h=(f.historial||[]).slice().sort((a,b)=>b.v-a.v);if(!h.length)return'';
+  return`<details class="hist" id="${f.id}-hist"><summary>Historial de versiones y fuentes</summary>
+  <h5>Fuentes</h5><ul>${(f.fuentes||[]).map(x=>`<li>${x.base?'<b>Guía base.</b> ':''}${esc(x.cita)}${x.enlace?` · <a href="${esc(x.enlace)}">enlace</a>`:''}</li>`).join('')}</ul>
+  ${h.map((x,i)=>`<div class="hv vers"><b>Versión ${esc(x.v)}</b><span>${esc(fdate(x.fecha))}</span><span style="color:var(--ink)">${esc(x.resumen||'')}</span>${i>0&&x.archivo?`<button data-old="${esc(x.archivo)}" data-f="">Ver esta versión</button>`:i===0?'<span>(actual)</span>':''}</div>`).join('')}</details>`;
+}
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+let store={};try{store=JSON.parse(localStorage.getItem('reproguia-v1')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('reproguia-v1',JSON.stringify(store))}catch(e){}};
+
+/* --- grados --- */
+function frClass(v){v=v.trim();if(v.startsWith('↑↑'))return'uu';if(v.startsWith('↑'))return'u';if(v.startsWith('↓↓'))return'dd';if(v.startsWith('↓'))return'd';return'n'}
+function grade(ne,fr){
+  const [frv,...rest]=String(fr).split('(*)');const disc=fr.includes('(*)');
+  const n=String(ne).trim(),f=frv.trim();
+  return{html:`<span class="ne ${/^(A|M|B|MB)$/.test(n)?n:'n'}" title="Nivel de evidencia">${esc(n||'—')}</span><span class="fr ${frClass(f)}" title="Fuerza de recomendación">${esc(f||'—')}${disc?'<span class="ast" title="Discrepancia texto/tabla">*</span>':''}</span>`,
+    disc,note:rest.join('').trim()}
+}
+/* --- render de una ficha --- */
+function sections(f){
+  const out=[];let s=null;
+  for(const b of f.bloques){if(b.t==='h2'){s={title:b.x.replace(/^\d+\s*·\s*/,''),num:(b.x.match(/^(\d+)/)||[])[1],blocks:[]};out.push(s)}else if(s)s.blocks.push(b)}
+  return out;
+}
+function blockHtml(b,fid,si,bi){
+  const id=`${fid}-${si}-${bi}`;
+  if(b.t==='h3')return`<h4 id="${id}">${fmt(b.x)}</h4>`;
+  if(b.t==='p')return`<p id="${id}">${fmt(b.x)}</p>`;
+  if(b.t==='ol'||b.t==='ul')return`<${b.t} id="${id}">${b.items.map((it,i)=>`<li id="${id}-${i}">${fmt(it.x)}${it.sub?'<ul>'+it.sub.map(x=>`<li>${fmt(x)}</li>`).join('')+'</ul>':''}</li>`).join('')}</${b.t}>`;
+  if(b.t==='table'){
+    const H=b.head.map(norm);const ine=H.indexOf('ne'),ifr=H.indexOf('fr');
+    const iln=H.indexOf('linea'),irs=H.indexOf('respaldo');
+    if(iln>-1)return`<div class="recs" id="${id}">${b.rows.map((r,i)=>{const ln=(r[iln]||'').trim();return`<div class="rec" id="${id}-${i}"><div class="o">${fmt(r[0])}</div><div class="i">${fmt(r[1])}${irs>-1&&r[irs]?`<span class="rs">${fmt(r[irs])}</span>`:''}</div><div class="g">${ln&&ln!=='—'?`<span class="ln" title="Línea de tratamiento">${esc(ln)} línea</span>`:''}</div></div>`}).join('')}</div>`;
+    if(ine>-1&&ifr>-1)return`<div class="recs" id="${id}">${b.rows.map((r,i)=>{const g=grade(r[ine],r[ifr]);
+      return`<div class="rec" id="${id}-${i}"><div class="o">${fmt(r[0])}</div><div class="i">${fmt(r[1])}</div><div class="g">${g.html}</div>${g.disc?`<div class="d">Discrepancia${g.note?': '+esc(g.note):' texto/tabla'}</div>`:''}</div>`}).join('')}</div>`;
+    return`<dl class="kv" id="${id}">${b.rows.map((r,i)=>`<dt id="${id}-${i}">${fmt(r[0])}</dt><dd>${fmt(r.slice(1).join(' · '))}</dd>`).join('')}</dl>`;
+  }
+  return'';
+}
+const LEG_NE=`<div class="legend"><span><span class="ne A">A</span><span class="ne M">M</span><span class="ne B">B</span><span class="ne MB">MB</span> evidencia</span><span><span class="fr uu">↑↑</span><span class="fr u">↑</span><span class="fr d">↓</span><span class="fr dd">↓↓</span> recomendación</span><span><span class="fr n">BPC</span> buena práctica · <span class="fr n">Inv.</span> solo investigación</span><span><span class="ast">*</span> discrepancia texto/tabla</span></div>`;
+function showFicha(f,target,old){
+  cur=f;root.classList.add('ficha-open');root.classList.remove('searching');
+  $('#ttl').innerHTML=`${esc(f.titulo)} <small>${esc(f.fuente)}</small>`;$('#sbtn').style.display='block';
+  const secs=sections(f);
+  const src=secs.find(s=>s.num==='0'),rest=secs.filter(s=>s!==src);
+  main.innerHTML=`<div class="fhead"><h2>${esc(f.titulo)}</h2><p>${esc(f.subtitulo||'')} · ${esc(f.fuente)} · ficha del ${esc(f.actualizada.split('-').reverse().join('/'))}</p></div>
+  <nav class="chips" aria-label="Secciones">${rest.map(s=>`<button class="chip" data-go="${f.id}-s${secs.indexOf(s)}">${esc(s.title.replace('Claves en 30 segundos','Claves 30 s').replace('Seguimiento y derivación','Seguimiento'))}</button>`).join('')}${src?`<button class="chip" data-go="${f.id}-src">Fuente</button>`:''}</nav>
+  ${old?`<div class="pend"><b>Versión antigua (${esc(old.v)}, ${esc(fdate(old.fecha))}).</b> Solo para consulta. <button class="chip" data-f="${f.id}">Volver a la versión actual</button></div>`:''}
+  ${changesHtml(f,old)}
+  ${f.bloques.some(b=>b.t==='table'&&b.head.map(norm).includes('ne'))?LEG_NE:`<div class="legend"><span><span class="ln">1.ª línea</span> lugar en el algoritmo</span><span>Esta guía no gradúa la evidencia (NE/FR)</span></div>`}
+  ${f.pendiente?`<div class="pend"><b>Pendiente de decidir.</b> ${esc(f.pendiente)}</div>`:''}
+  ${rest.map(s=>{const si=secs.indexOf(s);return`<section class="s" id="${f.id}-s${si}"><h3>${esc(s.title)}</h3>${s.blocks.map((b,bi)=>b.t==='ol'&&/claves/i.test(s.title)?blockHtml(b,f.id,si,bi).replace('<ol','<ol class="keys"'):blockHtml(b,f.id,si,bi)).join('')}</section>`}).join('')}
+  ${src?`<details class="src" id="${f.id}-src"><summary>Ficha de la fuente y leyenda</summary>${src.blocks.map((b,bi)=>blockHtml(b,f.id,secs.indexOf(src),bi)).join('')}</details>`:''}
+  ${old?'':histHtml(f)}
+  <footer>Resumen de la guía para consulta rápida; no sustituye al documento original ni al juicio clínico.${f.doc?` <a href="${esc(f.doc)}">Ver ficha completa editable</a>.`:''}</footer>`;
+  placeAportes(f);
+  if(old){scrollTo({top:0,behavior:'instant'});return}
+  store.recent=[f.id,...(store.recent||[]).filter(x=>x!==f.id)].slice(0,5);save();
+  if(location.hash!=='#'+f.id)history.pushState(null,'','#'+f.id);
+  if(target)requestAnimationFrame(()=>jump(target));else scrollTo({top:0,behavior:'instant'});
+}
+function jump(id){const el=document.getElementById(id);if(!el)return;const d=el.closest('details');if(d)d.open=true;
+  el.scrollIntoView({block:el.matches('section,details')?'start':'center'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}
+/* --- índice de búsqueda --- */
+function indexFicha(f){
+  const secs=sections(f);
+  units.push({f,w:100,txt:norm(f.titulo+' '+f.subtitulo),where:'Ficha',show:f.subtitulo||f.titulo});
+  units.push({f,w:70,txt:norm((f.sinonimos||[]).join(' · ')+' '+f.area),where:'Términos relacionados',show:(f.sinonimos||[]).join(' · ')});
+  (f.aportes||[]).forEach(a=>units.push({f,w:16,head:norm(a.fila||''),txt:norm([a.seccion,a.fila,a.texto,srcOf(f,a.fuente).cita].join(' ')),where:(a.seccion||'Aporte')+(a.fila?' › '+a.fila:'')+(isNew(a.fecha)?' · Nuevo':''),show:a.texto,id:`${f.id}-ap-${a.id}`}));
+  secs.forEach((s,si)=>{let sub=s.title;
+    units.push({f,w:30,txt:norm(s.title),where:s.title,show:'Ir a la sección',id:`${f.id}-s${si}`});
+    s.blocks.forEach((b,bi)=>{const id=`${f.id}-${si}-${bi}`;
+      if(b.t==='h3'){sub=b.x.replace(/^\d+\.\d+\s*/,'');units.push({f,w:30,txt:norm(b.x),where:s.title,show:b.x,id});return}
+      const where=sub===s.title?s.title:s.title+' › '+sub;
+      if(b.t==='p')units.push({f,w:8,txt:norm(b.x),where,show:b.x,id});
+      if(b.t==='ol'||b.t==='ul')b.items.forEach((it,i)=>units.push({f,w:10,txt:norm(it.x+' '+(it.sub||[]).join(' ')),where,show:it.x,id:`${id}-${i}`}));
+      if(b.t==='table')b.rows.forEach((r,i)=>units.push({f,w:14,head:norm(r[0]),txt:norm(r.join(' ')),where,show:`**${plain(r[0])}** · ${plain(r[1])}`,id:`${id}-${i}`}));
+    })});
+}
+function search(raw){
+  const toks=norm(raw).split(/[\s,;]+/).filter(t=>t.length>1||/\d/.test(t));
+  if(!toks.length)return null;
+  const by=new Map();
+  for(const u of units){if(!toks.every(t=>u.txt.includes(t)))continue;
+    let sc=u.w;for(const t of toks){if(u.head&&u.head.includes(t))sc+=12;if(new RegExp('(^|[^a-z0-9])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(u.txt))sc+=4}
+    const e=by.get(u.f)||{f:u.f,sc:0,hits:[]};e.sc=Math.max(e.sc,sc)+1;e.hits.push({u,sc});by.set(u.f,e)}
+  return{toks,res:[...by.values()].sort((a,b)=>b.sc-a.sc)}
+}
+function showSearch(){
+  const v=q.value.trim();root.classList.toggle('has-q',!!v);
+  if(!v){showHome();return}
+  const r=search(v);const rx=r&&rxFor(r.toks);
+  if(!r||!r.res.length){main.innerHTML=`<p class="empty">Sin resultados para «${esc(v)}». Prueba con otra palabra (fármaco, síntoma, situación) o revisa la lista de fichas.</p>`+homeList();return}
+  main.innerHTML=r.res.map(e=>{const hits=e.hits.filter(h=>h.u.id).sort((a,b)=>b.sc-a.sc).slice(0,6);
+    return`<div class="res"><button class="card" data-f="${e.f.id}"><b>${hl(e.f.titulo,rx)}</b><span>${esc(e.f.fuente)} · ${esc(e.f.area)}</span></button>${hits.map(h=>`<button class="hit" data-f="${e.f.id}" data-t="${h.u.id}"><span class="where">${esc(h.u.where)}</span><span class="txt">${hl(h.u.show.length>170?h.u.show.slice(0,170)+'…':h.u.show,rx)}</span></button>`).join('')}${e.hits.filter(h=>h.u.id).length>6?`<button class="hit" data-f="${e.f.id}"><span class="txt">Abrir la ficha completa (${e.hits.length} coincidencias)</span></button>`:''}</div>`}).join('');
+}
+const AICON={gen:'<path d="M8 7c0 5 2 7 3 8v3h2v-3c1-1 3-3 3-8 0-1.5-8-1.5-8 0z"/><path d="M8 7.5C6 6 4.5 6.5 4 8m12-.5c2-1.5 3.5-1 4 .5"/>',suelo:'<path d="M4 9c0 6 4 10 8 10s8-4 8-10"/><path d="M8 12c1.2 1.6 2.6 2.4 4 2.4s2.8-.8 4-2.4"/><path d="M12 5v4"/>',onco:'<path d="M12 4c-2.5 0-4 2-4 4 0 3 4 7 4 7s4-4 4-7c0-2-1.5-4-4-4z"/><path d="M9.5 13.5 6 20m8.5-6.5L18 20"/>',repro:'<circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><path d="M18 6l2-2"/>',obst:'<circle cx="11" cy="5" r="2"/><path d="M10 8c-1 2-1 5 0 7l-1 5m3-12c2 1 4 3 4 6 0 2-2 3-4 3l1 3"/>',meno:'<path d="M6 18c0-7 5-12 12-12 0 7-5 12-12 12z"/><path d="M6 18 13 11"/>',mama:'<circle cx="12" cy="13" r="6"/><circle cx="12" cy="13" r="1.5"/>',lab:'<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7.5 15h9"/>',pareja:'<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5"/>',otro:'<rect x="6" y="4" width="12" height="16" rx="2"/><path d="M9 9h6M9 13h6"/>'};
+const aic=(k,sz=24)=>`<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${AICON[k]||AICON.otro}</svg>`;
+let AREAS=[],fromArea=null;
+function areaList(){const known=AREAS.map(a=>a.nombre);const extra=[...new Set(FICHAS.map(f=>f.area))].filter(n=>!known.includes(n)).map(n=>({id:slug(n),nombre:n,icono:'otro'}));
+  return [...AREAS,...extra].map(a=>({...a,fichas:FICHAS.filter(f=>f.area===a.nombre).sort((x,y)=>x.titulo.localeCompare(y.titulo,'es'))})).filter(a=>a.fichas.length)}
+const fcard=f=>`<button class="card" data-f="${f.id}"><b>${esc(f.titulo)}${(f.aportes||[]).some(a=>isNew(a.fecha))?'<span class="nuevo">Novedades</span>':''}</b><span>${esc(f.subtitulo||'')} · ${esc(f.fuente)} · v${esc(f.version||1)}, ${esc(fdate(f.actualizada))}</span></button>`;
+function areaGrid(){return`<h2 class="k">Áreas</h2><div class="grid">${areaList().map(a=>`<button class="tile" data-area="${esc(a.id)}"><span class="ic">${aic(a.icono,26)}</span><b>${esc(a.nombre)}</b><span>${a.fichas.length} ficha${a.fichas.length===1?'':'s'}${a.fichas.some(f=>(f.aportes||[]).some(x=>isNew(x.fecha)))?' · novedades':''}</span></button>`).join('')}</div>`}
+function showArea(id,push=true){const a=areaList().find(x=>x.id===id);if(!a){showHome();return}
+  cur=null;fromArea=id;root.classList.add('ficha-open');root.classList.remove('searching');$('#ttl').innerHTML='ReproGuía';$('#sbtn').style.display='block';
+  main.innerHTML=`<div class="ahead"><span class="ic">${aic(a.icono,28)}</span><div><h2>${esc(a.nombre)}</h2><p>${a.fichas.length} ficha${a.fichas.length===1?'':'s'}</p></div></div>${a.fichas.map(fcard).join('')}`;
+  if(push&&location.hash!=='#area-'+id)history.pushState(null,'','#area-'+id);scrollTo({top:0,behavior:'instant'})}
+function homeList(){return areaList().map(a=>`<h2 class="k">${esc(a.nombre)}</h2>`+a.fichas.map(fcard).join('')).join('')}
+function showHome(){
+  cur=null;fromArea=null;root.classList.remove('ficha-open','searching');$('#ttl').innerHTML='ReproGuía <small>Reproducción</small>';$('#sbtn').style.display='none';
+  const rec=(store.recent||[]).map(id=>FICHAS.find(f=>f.id===id)).filter(Boolean);
+  main.innerHTML=`${rec.length?`<h2 class="k">Recientes</h2><div class="ex">${rec.map(f=>`<button data-f="${f.id}">${esc(f.titulo)}</button>`).join('')}</div>`:''}
+  ${FICHAS.length?areaGrid():'<p class="empty">Todavía no hay fichas. Se irán añadiendo a partir de los PDF de las guías.</p>'}<footer>${FICHAS.length} ficha${FICHAS.length===1?'':'s'} · basadas en guías clínicas (ESHRE y otras). Resúmenes para consulta rápida; no sustituyen al documento original.</footer>`;
+}
+function route(){const id=location.hash.slice(1);const f=FICHAS.find(x=>x.id===id);if(id.startsWith('area-')&&!f){showArea(id.slice(5),false);return}if(f){if(cur!==f)showFicha(f)}else if(q.value.trim())showSearch();else showHome()}
+/* --- eventos --- */
+let tm;q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{fromArea=null;if(cur||root.classList.contains('ficha-open')){cur=null;root.classList.remove('ficha-open');history.pushState(null,'',location.pathname)}showSearch()},120)});
+q.addEventListener('keydown',e=>{if(e.key==='Enter'){const b=main.querySelector('.hit,.card');if(b)b.click();q.blur()}if(e.key==='Escape'){q.value='';showSearch()}});
+$('#clr').onclick=()=>{q.value='';q.focus();showSearch()};
+$('#back').onclick=()=>{if(cur&&fromArea){showArea(fromArea);return}fromArea=null;cur=null;history.pushState(null,'',location.pathname);q.value.trim()?(root.classList.remove('ficha-open'),showSearch()):showHome();scrollTo({top:0})};
+$('#sbtn').onclick=()=>{root.classList.add('searching');q.focus();q.select()};
+main.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.area){showArea(b.dataset.area);return}
+  if(b.dataset.q){q.value=b.dataset.q;showSearch();return}
+  if(b.dataset.go){jump(b.dataset.go);main.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));return}
+  if(b.dataset.old){const id=cur&&cur.id,base=cur;fetch('fichas/'+encodeURIComponent(b.dataset.old),{cache:'no-cache'}).then(r=>r.json()).then(o=>{const meta=(base.historial||[]).find(x=>x.archivo===b.dataset.old)||{v:o.version,fecha:o.actualizada};showFicha(o,null,meta)}).catch(()=>{});return}
+  if(b.dataset.f){const f=FICHAS.find(x=>x.id===b.dataset.f);if(f)showFicha(f,b.dataset.t)}});
+addEventListener('hashchange',route);addEventListener('popstate',route);
+addEventListener('keydown',e=>{if(e.key==='/'&&document.activeElement!==q){e.preventDefault();if(cur)root.classList.add('searching');q.focus()}});
+try{if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent|claude\.site/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+/* --- carga: fichas/index.json lista los id; cada ficha es fichas/<id>.json --- */
+let SNAP='';
+async function loadAll(){
+  const ids=await (await fetch('fichas/index.json',{cache:'no-cache'})).json();
+  const all=(await Promise.all(ids.map(id=>fetch('fichas/'+encodeURIComponent(id)+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)))).filter(Boolean);
+  try{const ar=await fetch('fichas/areas.json',{cache:'no-cache'});AREAS=ar.ok?await ar.json():[]}catch(e){AREAS=[]}
+  const snap=JSON.stringify([AREAS,all]);if(snap===SNAP)return false;SNAP=snap;
+  FICHAS.length=0;units=[];all.forEach(f=>{FICHAS.push(f);indexFicha(f)});return true;
+}
+(async()=>{
+  try{await loadAll();route()}catch(err){main.innerHTML='<p class="err">No se han podido cargar las fichas. Comprueba la conexión y vuelve a abrir la app.</p>'}
+})();
+/* --- actualización automática: al volver a la app (iPhone la deja en segundo plano) se buscan fichas nuevas o cambiadas --- */
+let lastCheck=Date.now(),CODE=null;
+fetch('index.html',{cache:'no-cache'}).then(r=>r.text()).then(t=>CODE=t).catch(()=>{});
+async function checkUpdates(){
+  if(Date.now()-lastCheck<30000)return;lastCheck=Date.now();
+  try{const reg=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(reg)reg.update()}catch(e){}
+  try{const t=await (await fetch('index.html',{cache:'no-cache'})).text();if(CODE&&t!==CODE&&!cur){location.reload();return}}catch(e){}
+  try{if(await loadAll()){const id=cur&&cur.id,y=scrollY;if(id){const f=FICHAS.find(x=>x.id===id);if(f){showFicha(f);scrollTo({top:y,behavior:'instant'})}}else if(fromArea)showArea(fromArea,false);else if(q.value.trim())showSearch();else showHome()}}catch(e){}
+}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkUpdates()});
+addEventListener('pageshow',e=>{if(e.persisted)checkUpdates()});
+addEventListener('online',checkUpdates);
+}
+</script>
+</body>
+</html>
