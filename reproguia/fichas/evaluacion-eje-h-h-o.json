@@ -1,0 +1,172 @@
+{
+"id": "evaluacion-eje-h-h-o",
+"titulo": "Evaluación eje H-H-O",
+"subtitulo": "",
+"fuente": "",
+"area": "Fisiología",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Evaluación eje H-H-O.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Evaluación eje H-H-O.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Recuerdo anatómico y fisiología"
+},
+{
+"t": "p",
+"x": "Hipófisis anterior (adenohipófisis): tres tipos de células"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Eosinófilas: GH, PRL."
+},
+{
+"x": "Basófilas: LH, FSH."
+},
+{
+"x": "Cromófobas: TSH"
+}
+]
+},
+{
+"t": "p",
+"x": "Hipófisis posterior (neurohipófisis): oxitocina (N. supraóptico) y vasopresina (N. paraventricular)."
+},
+{
+"t": "p",
+"x": "GnRH -> + FSH y LH\n-> - PRL"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "ul",
+"items": [
+{
+"x": "FSH (2 a 4 del ciclo): 3-20 mUI/mL (>10 indicativo de RF comprometida; >20 agotada)"
+},
+{
+"x": "LH (primera fase): 5 a 20 mUI/mL, llegando a 40-150 en el pico de LH."
+},
+{
+"x": "Relación LH/FSH aumentada (normal 1/1) + contexto clínico/ecográfico: SOP o feminización testicular. FSH<1, hipogonadismo hipogonadotropo."
+}
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "GONADOTROPINAS"
+},
+{
+"t": "p",
+"x": "Los niveles de FSH siempre son superiores a los de LH, y ambas alcanzan un máximo para posteriormente sufrir una declinación gradual a partir de los 3 años tras la menopausia."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Interfase luteofolicular:",
+"sub": [
+"Leve aumento de FSH que rescata de la atresia algunos folículos provenientes de un pool seleccionado por el ovario unos 80 días antes.",
+"Posteriormente, FSH estimula el desarrollo de las células de la granulosa para la producción de estrógenos, el desarrollo de los receptores para la LH y controla la actividad de la aromatasa.",
+"**El aumento de estradiol hasta concentraciones máximas deriva en el gran pico de LH, lo cual desencadena la ovulación unas horas después.**"
+]
+},
+{
+"x": "Tras ovulación:",
+"sub": [
+"Disminuye la concentración de LH por pérdida de retroalimentación positiva de estradiol y frenación de la progesterona. El proceso luteínico dependerá de la existencia de gestación que, si no ocurre, derivará en caída de los niveles de progesterona y estradiol, dando lugar al inicio de un nuevo ciclo menstrual."
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "17B-ESTRADIOL"
+},
+{
+"t": "p",
+"x": "Durante ciclo menstrual, sus concentraciones describen una curva parecida a FSH."
+},
+{
+"t": "p",
+"x": "> ++7º-8º ciclo (antes del pico LH)++ = 90-330 pg/mL que inmediatamente antes de la ovulación desciende, pero a partir del ++2º día postovulación++ vuelve a elevarse, alcanzando hacia el ++6º tras ovulación++ 65-189. ++A partir del 10º++, los niveles descienden hasta las cifras iniciales en fase folicular (25-75 pg/mL)."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Aumento de estradiol en fase folicular -> estimula espesamiento del revestimiento uterino"
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "ul",
+"items": [
+{
+"x": ">70-80 pg/mL en día 3: Baja respuesta a estimulación ovárica."
+},
+{
+"x": "El control de la estimulación ovárica se realiza mediante mediciones seriadas de estradiol sérico + ECO-TV de los folículos ováricos."
+},
+{
+"x": "La concentración de estradiol debe concordar con el tamaño global de los folículos:",
+"sub": [
+"**200 pg/mL por cada folículo >14mm**"
+]
+},
+{
+"x": "**Estradiol >3000 pg/mL**: gran riesgo de síndrome de hiperestimulación ovárica."
+}
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "PROGESTERONA"
+},
+{
+"t": "p",
+"x": "Tasas plasmáticas bajas hasta la ovulación con !!pico el día 21-23º del ciclo!!."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "ul",
+"items": [
+{
+"x": "**++Ciclos regulares:++** una determinación basal entre 21-23º >30 nmol/L ó 10 ng/mL muy sugestivo de ovulación."
+},
+{
+"x": "**++Ciclos irregulares:++** al menos 2 extracciones los días 21 y 26º, incrementos >16nmol/mL ó 6,5 ng/mL con un intervalo de 5 días indican ovulación."
+}
+]
+}
+]
+},
+{
+"t": "p",
+"x": "↓\nPrueba más útil para evaluar la presencia de ovulación ante cualquier alteración menstrual o reproductora. Debido a la variabilidad interciclo actualmente está en desuso.",
+"c": "flecha"
+}
+]
+}
