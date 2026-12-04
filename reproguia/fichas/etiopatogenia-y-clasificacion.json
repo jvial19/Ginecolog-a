@@ -1,0 +1,119 @@
+{
+"id": "etiopatogenia-y-clasificacion",
+"titulo": "Etiopatogenia y Clasificación",
+"subtitulo": "",
+"fuente": "",
+"area": "Endometriosis",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Etiopatogenia y Clasificación.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Etiopatogenia y Clasificación.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Denominada _**\"La enfermedad de las teorías\"**_"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 9.3-1.** Etiopatogenia de la endometriosis. Visión global\n**ETIOPATOGENIA:** Para que se produzca la enfermedad endometriósica creemos que se precisa",
+"head": [],
+"rows": [
+[
+"• Predisposición genética, constitucional, hereditaria. Susceptibilidad inmunotolerante\n• **Factores de riesgo:**\n   – Influencia hormonal, **Estrógenos** (L,G o Exógeno) y **resist. P**.\n   – Factores etiopatogénicos contribuyentes o desencadenantes",
+"• Edad, jóvenes\n• Constitución, color de los ojos (HR, «_behind blue eyes_», EIP)\n• Raza, Estado socioeconómico y educativo\n• Talla y peso\n• Estilo de vida, hábitos y costumbres Menarquia temprana, Patrón menstrual Historia obstétrica, anticoncepción? Antecedentes familiares\n• Anomalías genitales\n• Esterilidad e infertilidad\n• Trabajo, Turnos de trabajo, turno de noche\n• **Disruptores endocrinos**: pesticidas, antioxidantes alimentarios, esteroides, fitoestrógenos, quimicos, Dioxinas, PCBs, ftalatos"
+]
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 15-2.** Factores epidemiológicos asociados a la endometriosis",
+"head": [
+"Factores «protectores»",
+"Factores «de riesgo»"
+],
+"rows": [
+[
+"• Tabaquismo\n• Bajo nivel de estrógenos, deportistas intensivas\n• Menarquia tardía\n• Multiparidad\n• Gestaciones múltiples\n• Edad precoz de la primera gestación\n• Lactancia prolongada",
+"• Menstruaciones abundantes\n• Menarquia precoz y menopausia tardía\n• Nuliparidad\n• Anomalías de salida del tracto genital (malformaciones müllerianas)"
+]
+]
+},
+{
+"t": "img",
+"src": "img/etiopatogenia-y-clasificacion-1.jpg",
+"alt": "Figura 15-2. Clasificación ASRM frente a fenotipos de endometriosis."
+},
+{
+"t": "p",
+"x": "_**Se tiende a hablar más de fenotipos de endometriosis más que de grados de enfermedad:**_"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Endometriosis peritoneal superficial."
+},
+{
+"x": "Endometrioma ovárico."
+},
+{
+"x": "Endometriosis profunda."
+}
+]
+},
+{
+"t": "h2",
+"x": "FACTORES ETIOLÓGICOS QUE CONTRIBUYEN A LA INFERTILIDAD"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Distorsión anatómica secundaria a la inflamación crónica que tiene lugar en casos de enfermedad avanzada:",
+"sub": [
+"Trompas"
+]
+},
+{
+"x": "Ovarios:",
+"sub": [
+"Endometriomas: Estrés oxidativo causado por los residuos de hemosiderina + inflamación (lesión de tejido circundante, disminuyendo la RFA)"
+]
+},
+{
+"x": "Alteración de la calidad ovocitaria",
+"sub": [
+"Presencia de citoquinas y otros mediadores de inflamación"
+]
+},
+{
+"x": "Dificultad para la implantación embrionaria",
+"sub": [
+"Secundaria a modificaciones del endometrio eutópico de las pacientes con endometriosis"
+]
+},
+{
+"x": "Disfunción espermática:",
+"sub": [
+"Presencia de mediadores inflamatorios en estas pacientes en el momento de la fecundación"
+]
+}
+]
+},
+{
+"t": "p",
+"x": "**ALREDEDOR DEL 50% DE LAS PACIENTES CON ENDOMETRIOSIS VAN A PRESENTAR DIFICULTADES PARA CONCEBIR.**"
+}
+]
+}

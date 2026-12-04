@@ -1,0 +1,65 @@
+{
+"id": "estadisticas",
+"titulo": "Estadísticas",
+"subtitulo": "",
+"fuente": "",
+"area": "Endometriosis",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Estadísticas.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Estadísticas.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ul",
+"items": [
+{
+"x": "Afecta hasta al **8-10% de las mujeres menstruantes**."
+},
+{
+"x": "Hasta en el **30% de los casos, esterilidad primaria o secundaria**."
+},
+{
+"x": "En nuestro medio, representa **más del 20% de las consultas ginecológicas**."
+},
+{
+"x": "**Alrededor del 50%** de pacientes con endometriosis van a presentar **dificultades para concebir.**"
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "**Tabla 15-1.** Datos de prevalencia de la endometriosis",
+"head": [],
+"rows": [
+[
+"• El 1-3 % en población general no seleccionada"
+],
+[
+"• El 1 % de las pacientes sometidas a cirugía mayor ginecológica"
+],
+[
+"• El 1-7 % de las pacientes sometidas a ligadura de trompas"
+],
+[
+"• El 12-32 % de las pacientes en edad reproductiva sometidas a laparoscopia diagnóstica por dolor pélvico"
+],
+[
+"• El 9-50 % de las pacientes sometidas a laparoscopia por infertilidad"
+],
+[
+"• El 50 % de las adolescentes sometidas a laparoscopia por dolor pélvico crónico o dismenorrea"
+]
+]
+}
+]
+}

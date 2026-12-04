@@ -1,0 +1,114 @@
+{
+"id": "tratamiento",
+"titulo": "Tratamiento",
+"subtitulo": "",
+"fuente": "",
+"area": "Endometriosis",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Tratamiento.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Tratamiento.pdf)."
+}
+],
+"bloques": [
+{
+"t": "img",
+"src": "img/tratamiento-1.jpg",
+"alt": "Figura 15-5. Estrategias terapéuticas en las pacientes con endometriosis y deseo genésico."
+},
+{
+"t": "p",
+"x": "**No tratamiento farmacológico**"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! En la guía de la SEF de 2018 no se recomienda el tratamiento farmacológico en una paciente con endometriosis y deseo gestacional, ya que no mejora los resultados y puede alargar el tiempo hasta la consecución del embarazo."
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "💡 No se recomienda ofrecer tratamiento farmacológico a las pacientes con endometriosis y deseo inmediato de gestación para el control de la enfermedad, ya que no mejora la fertilidad y, al suprimir la ovulación, puede conducir a un retraso de la consecución del embarazo."
+}
+]
+},
+{
+"t": "p",
+"x": "**No tratamiento quirúrgico**"
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! La guía de la SEF de 2018 no recomienda la realización de una laparoscopia con el único objetivo de identificar y, si es necesario, extirpar las lesiones peritoneales."
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "💡 No se debería realizar una laparoscopia de forma sistemática para la búsqueda y escisión de lesiones peritoneales, ya que no se incrementa de forma significativa la probabilidad de gestación espontánea y se trata de una técnica invasiva."
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "!!**!**!! La guía de la SEF de 2018 no recomienda en líneas generales la cirugía previa a la FIV con el único objetivo de mejorar las posibilidades de embarazo, si bien, ante la presencia de otros factores, como paciente joven, endometriosis sintomática y ausencia de otras causas de infertilidad, se puede plantear esta posibilidad."
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "💡"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Aunque la evidencia disponible es escasa y de baja calidad, es posible que la cirugía de la endometriosis profunda mejore la probabilidad de embarazo en FIV, por lo que se podría considerar, sobre todo, en casos seleccionados."
+},
+{
+"x": "Dada la complejidad de estas cirugías, deben realizarse en una unidad especializada."
+}
+]
+}
+]
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "💡 Salvo circunstancias especiales, no se recomienda realizar cirugía del endometrioma antes de la FIV, ya que no mejora los resultados y existe el riesgo de disminución de la reserva ovárica."
+}
+]
+},
+{
+"t": "img",
+"src": "img/tratamiento-2.jpg",
+"alt": "Figura 15-6. Manejo de la paciente con infertilidad y endometriosis."
+}
+]
+}
