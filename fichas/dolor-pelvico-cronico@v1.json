@@ -1,0 +1,645 @@
+{
+ "id": "dolor-pelvico-cronico",
+ "titulo": "Dolor pélvico crónico",
+ "subtitulo": "Diagnóstico (2021) y tratamiento (2022)",
+ "fuente": "GAP SEGO 2021 + 2022",
+ "area": "Suelo pélvico y dolor pélvico",
+ "actualizada": "2026-12-04",
+ "doc": "https://claude.ai/artifact/BnodRUf6o21BscjGUA2dcR",
+ "sinonimos": [
+  "DPC",
+  "SDPC",
+  "síndrome de dolor pélvico crónico",
+  "dolor pélvico",
+  "dolor abdominal bajo",
+  "dolor miofascial",
+  "puntos gatillo",
+  "sensibilización central",
+  "vulvodinia",
+  "dismenorrea",
+  "dolor tras malla",
+  "dolor posparto",
+  "neuromoduladores",
+  "amitriptilina",
+  "gabapentina",
+  "pregabalina",
+  "duloxetina",
+  "toxina botulínica",
+  "TCC",
+  "adhesiolisis",
+  "Carnett",
+  "Convergences"
+ ],
+ "version": 1,
+ "fuentes": [
+  {
+   "id": "sego2021dpc",
+   "cita": "SEGO. GAP Dolor pélvico crónico en la mujer: definición, clasificación, terminología y diagnóstico (parte I). Sección de Suelo Pélvico, octubre de 2021.",
+   "tipo": "Guía base (diagnóstico)",
+   "base": true
+  },
+  {
+   "id": "sego2022dpc",
+   "cita": "SEGO. GAP Dolor pélvico crónico en la mujer: manejo y tratamiento (parte II). Sección de Suelo Pélvico, noviembre de 2022.",
+   "tipo": "Guía base (tratamiento)",
+   "base": true
+  }
+ ],
+ "aportes": [],
+ "historial": [
+  {
+   "v": 1,
+   "fecha": "2026-12-04",
+   "resumen": "Versión inicial: diagnóstico de la GAP 2021 (parte I) y tratamiento de la GAP 2022 (parte II).",
+   "archivo": "dolor-pelvico-cronico@v1.json"
+  }
+ ],
+ "bloques": [
+  {
+   "t": "h2",
+   "x": "0 · Ficha de la fuente"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Campo",
+    "Contenido"
+   ],
+   "rows": [
+    [
+     "Documento base (diagnóstico)",
+     "GAP SEGO _Dolor pélvico crónico en la mujer: definición, clasificación, terminología y diagnóstico_ (parte I), Sección de Suelo Pélvico, actualizada en octubre de 2021"
+    ],
+    [
+     "Documento base (tratamiento)",
+     "GAP SEGO _Dolor pélvico crónico en la mujer: manejo y tratamiento_ (parte II), Sección de Suelo Pélvico, actualizada en noviembre de 2022"
+    ],
+    [
+     "Cómo se combinan",
+     "La de 2022 no sustituye a la de 2021: es su continuación. Diagnóstico (apartado 2) sale de 2021 y tratamiento y seguimiento (apartados 3 y 4) de 2022"
+    ],
+    [
+     "Población",
+     "Mujeres con dolor continuo, persistente y no resuelto en hemiabdomen inferior, periné, vagina, uretra, vulva o ano, con o sin relación con el coito, que afecta a su calidad de vida"
+    ],
+    [
+     "Grados",
+     "2022: **NE A** (evidencia buena y consistente) con **GR fuerte**; **NE B** (limitada o inconsistente) con **GR débil**. 2021 solo da GR fuerte en tres puntos, sin NE"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Leyenda usada en esta ficha**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**NE:** A buena y consistente · B limitada o inconsistente (escala de la GAP 2022). «—» = la guía no lo gradúa."
+    },
+    {
+     "x": "**FR:** ↑↑ GR fuerte a favor · ↑ GR débil a favor · ↓↓ fuerte en contra."
+    },
+    {
+     "x": "**DPC** dolor pélvico crónico · **SDPC** síndrome de dolor pélvico crónico (sin patología identificable) · **DN** dolor neuropático · **PG** punto gatillo · **MSP** musculatura del suelo pélvico."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "1 · Claves en 30 segundos"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "**DPC:** dolor persistente en estructuras pélvicas, ≥ 6 meses (o antes si hay sensibilización central documentada). Iniciar el estudio aunque lleve menos de 6 meses."
+    },
+    {
+     "x": "**Valoración precoz y simultánea** de causas, función, emociones, sexualidad y calidad de vida (GR fuerte). El 25–50 % tiene más de un diagnóstico."
+    },
+    {
+     "x": "**La anamnesis es la herramienta principal:** escuchar, creer y preguntar por su explicación del dolor (GR fuerte). Preguntar por abusos."
+    },
+    {
+     "x": "**Explorar siempre la musculatura del suelo pélvico** (PG, tono) y el trayecto del pudendo; el dolor miofascial debe considerarse en toda mujer con DPC."
+    },
+    {
+     "x": "**Sospechar sensibilización central** con dolor desproporcionado, difuso, mala respuesta a analgésicos y otros síndromes de dolor; criterios de Convergences ≥ 5/10."
+    },
+    {
+     "x": "**Pruebas solo dirigidas:** ecografía básica; RM, TAC o laparoscopia solo con sospecha firme."
+    },
+    {
+     "x": "**Tratamiento multimodal desde el inicio:** analgesia, neuromoduladores para el DN (amitriptilina, gabapentina, pregabalina), hormonal si hay dolor cíclico o endometriosis, fisioterapia miofascial, TCC."
+    },
+    {
+     "x": "**Revisar a las 6–8 semanas.** Sin respuesta, casos complejos o catastrofismo → unidad multidisciplinar. Opioides a largo plazo solo en unidades del dolor; no adhesiolisis rutinaria."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "2 · Diagnóstico"
+  },
+  {
+   "t": "p",
+   "x": "_Fuente: GAP SEGO 2021 (parte I)._ Distinguir **dolor asociado a una enfermedad específica** del **síndrome de dolor pélvico crónico**, en el que el dolor es la enfermedad (sensibilización central y periférica). Detectarla pronto evita pruebas excesivas."
+  },
+  {
+   "t": "p",
+   "x": "**Tipos de dolor (IASP 2017):** nociceptivo somático (pared, suelo pélvico, periné) o visceral (sordo, mal localizado) · neuropático (punzante, eléctrico, urente) · nociplástico (nocicepción alterada sin lesión demostrable)."
+  },
+  {
+   "t": "p",
+   "x": "**Clasificación ICS 2017 por dominios:** tracto urinario inferior, genital, digestivo, musculoesquelético, neurológico, psicológico, sexual y comorbilidad. Evaluar los síntomas de todos los dominios."
+  },
+  {
+   "t": "p",
+   "x": "**Cuadros ginecológicos principales:** dismenorrea primaria · endometriosis (la más asociada; explorar siempre la MSP) · vulvodinia (≥ 3 meses, sin causa) · dolor perineal posparto (descartar infección, dehiscencia, hematoma, neuropatía pudenda, fibrosis) · dolor tras cirugía ginecológica o con mallas · dolor miofascial del suelo pélvico (14–23 % de las mujeres con DPC) · neuralgia del pudendo y otras neuropatías (iliohipogástrico, ilioinguinal, genitofemoral, femorocutáneo)."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Qué dice la guía",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "Evaluación precoz y simultánea",
+     "Todos los procesos etiológicos y los problemas funcionales, emocionales, sexuales, conductuales y de calidad de vida, a la vez y no en secuencia",
+     "—",
+     "↑↑"
+    ],
+    [
+     "Anamnesis",
+     "Tiempo suficiente; que la paciente se sienta escuchada y creída; preguntar por su propia explicación del dolor",
+     "—",
+     "↑↑"
+    ],
+    [
+     "Calidad de vida y repercusión",
+     "Valorar trabajo, vida social y sexual (HAD, MOS, SF-12, Oswestry)",
+     "—",
+     "↑↑"
+    ],
+    [
+     "Características del dolor",
+     "Tipo, localización, irradiación, desencadenantes y alivio, tratamientos previos; cuantificar con EVA o escala numérica, diario de dolor y escala de DN (positiva ≥ 4)",
+     "—",
+     "—"
+    ],
+    [
+     "Antecedentes",
+     "Cirugía o infección pélvica, partos distócicos o instrumentales, desgarros, ciclismo, equitación, caídas, sedestación prolongada; fibromialgia, migraña, colon irritable, fatiga crónica",
+     "—",
+     "—"
+    ],
+    [
+     "Factores psicológicos",
+     "Depresión, sueño, ansiedad, catastrofismo (peor pronóstico); preguntar por historia de abusos",
+     "—",
+     "—"
+    ],
+    [
+     "Exploración en bipedestación y abdominal",
+     "Postura, columna, sacroilíaca, piramidal; cicatrices, hernias, sensibilidad; **signo de Carnett** (dolor que persiste al contraer = pared abdominal)",
+     "—",
+     "—"
+    ],
+    [
+     "Exploración pélvica",
+     "Reflejos, test del hisopo, skin rolling, mapeo vulvar con EVA; tacto unidigital: tono y PG de elevador, obturador interno y piramidal; **Tinel** del pudendo; órganos pélvicos; espéculo al final",
+     "—",
+     "—"
+    ],
+    [
+     "Criterios de sensibilización pélvica (Convergences PP)",
+     "10 ítems en esferas urinaria, digestiva, genitosexual, cutáneo-mucosa y muscular, difusión temporal, variación de síntomas y síndromes asociados; ≥ 5 orienta a sensibilización central",
+     "—",
+     "—"
+    ],
+    [
+     "Laboratorio",
+     "Según sospecha: hemograma, marcadores, PCR, cultivos de ITS u orina, sangre oculta en heces",
+     "—",
+     "—"
+    ],
+    [
+     "Ecografía",
+     "Prueba básica de imagen, accesible y útil",
+     "—",
+     "—"
+    ],
+    [
+     "RM, TAC, endoscopia",
+     "Solo con sospecha diagnóstica firme",
+     "—",
+     "—"
+    ],
+    [
+     "Laparoscopia diagnóstica",
+     "Ceñirse a las guías: puede no encontrar nada o hallazgos que no explican el dolor (adherencias, congestión)",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Pistas de sensibilización central:** dolor moderado-grave, desproporcionado, difuso, que persiste en reposo y se extiende · mala respuesta a analgésicos · catastrofismo, mal afrontamiento, insomnio · gran discapacidad · otros síndromes de dolor (fibromialgia, migraña, fatiga crónica)."
+  },
+  {
+   "t": "h3",
+   "x": "2.1 Algoritmo diagnóstico (GAP 2021)"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "DPC → anamnesis + exploración física."
+    },
+    {
+     "x": "¿Síntomas de una enfermedad bien conocida?",
+     "sub": [
+      "Sí → **dolor pélvico asociado a un trastorno específico**.",
+      "No → **síndrome de dolor pélvico**."
+     ]
+    },
+    {
+     "x": "¿Síntomas propios de un órgano? Sí → orientar a ginecológico, urológico, musculoesquelético, digestivo o neurológico."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "3 · Tratamiento"
+  },
+  {
+   "t": "p",
+   "x": "_Fuente: GAP SEGO 2022 (parte II)._ Personalizado, **multimodal e interdisciplinar**, implicando a la paciente en el autocontrol. Tratar la causa si la hay, pero también el dolor y sus consecuencias (las «4 P»: prevención, psicológico, físico, farmacológico)."
+  },
+  {
+   "t": "h3",
+   "x": "3.1 Secuencia práctica"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "Desde el inicio: **analgesia**, aunque no haya causa identificada o haya fallado el tratamiento etiológico."
+    },
+    {
+     "x": "Si hay componente neuropático: **neuromodulador de 1.ª línea** a la vez que se completa el estudio."
+    },
+    {
+     "x": "Dolor cíclico o endometriosis: **hormonal**. Componente miofascial: **fisioterapia** ± infiltración de PG. Angustia relevante: **TCC**."
+    },
+    {
+     "x": "**Revisar a las 6–8 semanas.** Sin respuesta: comprobar adherencia, efectos adversos y diagnóstico; ajustar."
+    },
+    {
+     "x": "Refractario, complejo, gran afectación de la calidad de vida o catastrofismo → **unidad multidisciplinar** y técnicas invasivas especializadas."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.2 Tratamiento farmacológico"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación / matiz",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "**Manejo del DN según guías clínicas**",
+     "Enfoque estandarizado; informar de que los fármacos tienen otras indicaciones",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Paracetamol",
+     "Bien tolerado, eficacia cuestionable (p. ej., dismenorrea); revisar su eficacia a largo plazo",
+     "—",
+     "—"
+    ],
+    [
+     "AINE / inhibidores de COX-2",
+     "Útiles en DPC, sobre todo combinados con paracetamol; bien establecidos en endometriosis. Retirar si no funcionan o no se toleran",
+     "—",
+     "—"
+    ],
+    [
+     "**Amitriptilina** (ADT)",
+     "1.ª línea en DN. Inicio 10–25 mg por la noche; subir 10–25 mg cada 4–7 días; máximo 150 mg. Efectos anticolinérgicos; precaución en mayores y riesgo cardiovascular (ECG)",
+     "—",
+     "—"
+    ],
+    [
+     "**Gabapentina**",
+     "1.ª línea en DN. Inicio 300 mg por la noche; subir 300 mg cada 5–7 días; máximo 600–900 mg 3 veces al día (inicio con 100 mg/día si posmenopáusica, IMC bajo o sensible)",
+     "—",
+     "—"
+    ],
+    [
+     "**Pregabalina**",
+     "1.ª línea en DN. Inicio 25–75 mg; subir cada 5–7 días; eficaz 300–600 mg/día (< 150 mg/día poco probable que funcione)",
+     "—",
+     "—"
+    ],
+    [
+     "Duloxetina (IRSN)",
+     "Inicio 30 mg por la noche; 60 mg/día a la semana; máximo 60 mg 2 veces al día. Mejor perfil de seguridad que los ADT",
+     "—",
+     "—"
+    ],
+    [
+     "Venlafaxina (IRSN)",
+     "Inicio 37,5 mg 1–2 veces al día; subir 75 mg semanales; máximo 225 mg/día. Controlar la TA; muchos abandonos. No como tratamiento inicial fuera de unidades",
+     "—",
+     "—"
+    ],
+    [
+     "Lidocaína 5 % tópica",
+     "DN localizado o si no tolera o prefiere evitar fármacos orales. Parche 12 h o crema cada 12 h",
+     "—",
+     "—"
+    ],
+    [
+     "Capsaicina 8 % parche",
+     "DN localizado; no como tratamiento inicial fuera de unidades especializadas",
+     "—",
+     "—"
+    ],
+    [
+     "Tramadol",
+     "Rescate en crisis o exacerbaciones, a menudo con paracetamol; 50 mg/6 h. No a largo plazo",
+     "—",
+     "—"
+    ],
+    [
+     "**Opioides a largo plazo**",
+     "Restringirlos: solo tras evaluación multidisciplinar y fracaso de otros tratamientos, prescritos en unidades del dolor con seguimiento",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Cannabinoides, lacosamida, lamotrigina, oxcarbazepina, topiramato, valproato, morfina",
+     "No como tratamiento inicial del DN fuera de unidades especializadas",
+     "—",
+     "—"
+    ],
+    [
+     "Ciclobenzaprina",
+     "Dolor miofascial; 5–10 mg por la noche, hasta 3 veces al día si no seda. Sin experiencia específica en dolor pélvico",
+     "—",
+     "—"
+    ],
+    [
+     "Diazepam vaginal (fuera de ficha técnica)",
+     "Síntomas miofasciales de la MSP, sobre todo si no tolera la fisioterapia. No crónico ni con opioides",
+     "—",
+     "—"
+    ],
+    [
+     "**Hormonal**",
+     "Dolor cíclico de origen ginecológico; 1.ª línea en sospecha, diagnóstico o recurrencia de endometriosis y tras su cirugía; empírico si hay exacerbación cíclica o dismenorrea. Supresión menstrual: AHO continuos, DIU-LNG o AMP depot",
+     "—",
+     "—"
+    ],
+    [
+     "Hormonal en endometriosis bien definida",
+     "Terapia hormonal o cirugía según estadio",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Hormonal local o sistémica en la menopausia",
+     "Dolor vulvar del síndrome genitourinario (estrógenos, andrógenos) para evitar vestibulodinia",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Pauta de neuromoduladores (GR fuerte):** empezar con un fármaco de 1.ª línea y subir hasta respuesta o efectos adversos. Si no basta o no se tolera → cambiar o asociar otro de 1.ª línea de distinto mecanismo. Si la asociación no basta → añadir o cambiar a uno que no sea de 1.ª línea. Solapar unos días al cambiar. Duración de meses; retirar de forma progresiva. Dolor grave pese a todo → centro de referencia."
+  },
+  {
+   "t": "h3",
+   "x": "3.3 Fisioterapia, infiltraciones y cirugía"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación / matiz",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "**Terapia miofascial (fisioterapia)**",
+     "1.ª línea en disfunciones del suelo pélvico relacionadas con el DPC: liberación manual de PG, estiramientos, terapia manual transvaginal o transrectal, reeducación. Sin fortalecimiento al principio. Reevaluar a los 3–4 meses",
+     "B",
+     "↑"
+    ],
+    [
+     "**Infiltración de PG**",
+     "Suero, anestésico, corticoide u opioide, sola o combinada; mejora dolor y función en el DPC miofascial y ayuda al diagnóstico. Elevador: bupivacaína 0,25 % + triamcinolona 40 mg, 5 ml. El corticoide no parece añadir beneficio sin inflamación",
+     "B",
+     "↑"
+    ],
+    [
+     "Punción seca",
+     "Síndrome miofascial con PG; sin evidencia en la MSP",
+     "—",
+     "—"
+    ],
+    [
+     "Toxina botulínica A en el suelo pélvico",
+     "Mejora el dolor y la dispareunia, sobre todo profunda (metaanálisis). En vulvodinia como 2.º escalón, con menos evidencia",
+     "—",
+     "—"
+    ],
+    [
+     "Infiltración de cicatrices",
+     "Bupivacaína 0,25 % + triamcinolona 40 mg en uterosacros tras cirugía, episiorrafia o cicatrices abdominales; sin evidencia",
+     "—",
+     "—"
+    ],
+    [
+     "**DPC tras malla**",
+     "Derivar a unidad multidisciplinar. Puede bastar la sección; retirada si dolor grave, sin garantía de curación",
+     "A",
+     "↑↑"
+    ],
+    [
+     "**Adhesiolisis laparoscópica rutinaria**",
+     "No recomendada como tratamiento del DPC",
+     "A",
+     "↓↓"
+    ],
+    [
+     "Neurectomía presacra, LUNA",
+     "Prácticamente en desuso: complicaciones y sin eficacia mantenida",
+     "—",
+     "—"
+    ],
+    [
+     "Descompresión del pudendo",
+     "Evidencia limitada (ver ficha de neuralgia del pudendo)",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.4 Técnicas especializadas (unidades del dolor)"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Bloqueos nerviosos** (uterosacro, obturador, ilioinguinal, iliohipogástrico, genitofemoral, pudendo): diagnósticos y terapéuticos, con anestésico ± corticoide o radiofrecuencia pulsada."
+    },
+    {
+     "x": "**TENS** y estimulación del tibial posterior."
+    },
+    {
+     "x": "**Bloqueo del plexo hipogástrico superior** (dolor visceral pélvico) y del **ganglio impar** (recto distal, ano, uretra, tercio inferior de vagina y vulva)."
+    },
+    {
+     "x": "**Neuroablación** (fenol, alcohol, glicerina): mejor en dolor visceral y somático que en neuropático."
+    },
+    {
+     "x": "**Neuroestimulación medular o sacra:** cuando han fracasado los demás tratamientos."
+    },
+    {
+     "x": "**Infusión intratecal** (morfina a dosis bajas): último escalón, pacientes muy seleccionadas."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.5 Psicológico y complementario"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación / matiz",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "**Tratamiento psicológico (TCC)**",
+     "Todas las pacientes con un componente importante de angustia. Beneficio sobre el dolor de ~50 % a los pocos meses, comparable a fármacos, que no se mantiene en el seguimiento",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Seguimiento no presencial",
+     "Pacientes menos discapacitadas y angustiadas (teléfono, internet)",
+     "—",
+     "—"
+    ],
+    [
+     "Ejercicio, dieta, yoga, tai chi, masaje, osteopatía, acupuntura",
+     "Interés creciente; faltan ensayos de calidad",
+     "—",
+     "—"
+    ],
+    [
+     "Autogestión y grupos de apoyo",
+     "SDPC sin tratamiento específico: aprender a controlar el impacto del dolor",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "4 · Seguimiento y derivación"
+  },
+  {
+   "t": "p",
+   "x": "_Fuente: GAP SEGO 2022 (parte II)._"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Momento",
+    "Qué hacer",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "Primera revisión",
+     "A las **6–8 semanas** de iniciar el tratamiento",
+     "—",
+     "—"
+    ],
+    [
+     "Tratamiento eficaz",
+     "Prevenir recurrencias; si vuelve el dolor, retomar pronto las estrategias de autocontrol aprendidas",
+     "—",
+     "—"
+    ],
+    [
+     "Tratamiento no eficaz",
+     "Revisar adherencia, efectos adversos y cambios del dolor; ajustar dosis; si dejó la terapia, preguntar por qué",
+     "—",
+     "—"
+    ],
+    [
+     "**DPC refractario**",
+     "Aproximación multidisciplinar",
+     "A",
+     "↑↑"
+    ],
+    [
+     "Fisioterapia",
+     "Reevaluar a los 3–4 meses; sesiones de mantenimiento en los brotes",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Cuándo derivar**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "Unidad multidisciplinar del dolor: ninguna terapia funciona, casos complejos, gran afectación de la calidad de vida o catastrofismo."
+    },
+    {
+     "x": "Unidad multidisciplinar: DPC tras colocación de malla."
+    },
+    {
+     "x": "Unidad del dolor: opioides a largo plazo y técnicas invasivas especializadas."
+    },
+    {
+     "x": "Psicología: angustia importante, historia de trauma o abusos."
+    },
+    {
+     "x": "Fisioterapia de suelo pélvico especializada: componente miofascial."
+    }
+   ]
+  }
+ ]
+}
