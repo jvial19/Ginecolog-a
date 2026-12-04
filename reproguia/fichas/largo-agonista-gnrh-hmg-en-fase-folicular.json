@@ -1,0 +1,115 @@
+{
+"id": "largo-agonista-gnrh-hmg-en-fase-folicular",
+"titulo": "Largo Agonista GnRH + hMG en fase folicular",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Largo Agonista GnRH + hMG en fase folicular.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Largo Agonista GnRH + hMG en fase folicular.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "ECO durante la regla (reposo ovárico). Si hay dudas pedir estradiol (< 60 pg/mL)"
+},
+{
+"x": "Iniciar **agonista GnRH con la regla.** Dosis: **0,1 mg/ día (1 ampolla de decapeptyl)**"
+},
+{
+"x": "Al 8º día, hacer ECO para comprobar reposo ovárico y se inicia **hMG**"
+},
+{
+"x": "Controles ecográficos cada 2-3 días"
+},
+{
+"x": "FA >18 mm --> ovulación con Ovitrelle 250. Si la ovulación se desencadena pasadas 24h desde la última dosis de análogo, se recomienda dar otra dosis de análogo el mismo día que se administra la hGC.\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "h2",
+"x": "CANCELAR CICLO"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Riesgo de hiperestimulación: E2 > 3500-4000 pg/mL"
+},
+{
+"x": "Baja respuesta: nº bajo de FA o E2 bajo"
+},
+{
+"x": "Detención del desarrollo folicular"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/largo-agonista-gnrh-hmg-en-fase-folicular-1.svg",
+"alt": "Esquema del protocolo largo en fase folicular con hMG",
+"pie": "a: años; AR: alta respuesta ; E₂: estradiol; FA: folículos antrales; FSH: hormona foliculoestimulante; FSHr: folitropina recombinante; GnRH: hormona liberadora de gonadotropinas; HCG-r: gonadotropina coriónica humana recombinante; IMC: índice de masa corporal; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+{
+"x": "Protocolo FIV/ICSI en pacientes con buena reserva folicular\nCiclos anteriores con desarrollo asincrónico sobre todo si:\n- Hipogonadismo hipogonadotrópico.\n- Mayores de 35 años.\n- Testosterona basal < 0,45",
+"rs": 3
+},
+"Menor asincronismo folicular",
+"Aumento del número de infecciones riesgo de SHO"
+],
+[
+"Mayor pureza (recombinante); máxima seguridad y eficacia",
+{
+"x": "La estimulación con agonistas está contraindicada en pacientes con riesgo de SHO",
+"rs": 2
+}
+],
+[
+"Desarrollo folicular múltiple"
+]
+],
+"pie": "FIV: fecundación _in vitro_; ICSI: inyección intracitoplasmática de espermatozoide; SHO: síndrome de hiperestimulación ovárica"
+}
+],
+"orden": 16
+}

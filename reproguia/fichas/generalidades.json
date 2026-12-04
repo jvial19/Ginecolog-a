@@ -1,0 +1,72 @@
+{
+"id": "generalidades",
+"titulo": "GENERALIDADES",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "GENERALIDADES.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (GENERALIDADES.pdf)."
+}
+],
+"bloques": [
+{
+"t": "table",
+"grid": true,
+"titulo": "SUPLEMENTACIÓN CON LH EN CICLOS DE FIV",
+"head": [
+"_**NO NECESARIA**_",
+"_**NECESARIA**_",
+"_**BENEFICIOSA**_"
+],
+"rows": [
+[
+"Pacientes jóvenes normorrespondedoras en ciclos con antagonistas",
+"Pacientes con supresión hipofisaria profunda (ejemplo: tratamiento anticonceptivo de larga duración)",
+"Pacientes de moderado-buen pronóstico con respuesta inferior a la esperada en algún ciclo previo de FIV con FSH sola (hiporrespondedoras)"
+],
+[
+"",
+"Pacientes con hipogonadismo hipogonadotropo",
+"Pacientes normorrespondedoras que presentan una respuesta inicial inadecuada a la estimulación solo con FSH"
+],
+[
+"",
+"",
+"Pacientes con sospecha de baja respuesta"
+]
+],
+"pie": "_**Tabla 1**.- Suplementación con LH en ciclos de EOC para FIV. Resumen metanálisis_"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [],
+"rows": [
+[
+"_**NORMORRESPONDEDORA**_",
+"RFA entre 5 y 10 en cada ovario\nNiveles de AMH entre 1 y 3 ng/mL"
+],
+[
+"_**HIPERRESPONDEDORA**_",
+"RFA superior a 10-14 en cada ovario\nAMH > 3 ng/mL"
+],
+[
+"_**HIPORRESPONDEDORA**_",
+"Edad > 39 años\nFactores de riesgo de baja reserva (endometriosis, cirugía ovárica previa, tratamiento gonadotóxico previo…)\nAntecedente de ciclo previo con menos de 4 ovocitos\nRFA 5-7 entre los dos ovarios\nAMH< 0,5-1 ng/mL"
+]
+],
+"pie": "_**Tabla 2**.- Clasificación de las pacientes según marcadores de reserva ovárica y su posible respuesta a la estimulación_"
+}
+],
+"orden": 1
+}

@@ -1,0 +1,41 @@
+{
+"id": "esquemas-eshre-2025",
+"titulo": "ESQUEMAS ESHRE 2025",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "ESQUEMAS ESHRE 2025.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (ESQUEMAS ESHRE 2025.pdf)."
+}
+],
+"bloques": [
+{
+"t": "img",
+"src": "img/esquemas-eshre-2025-1.jpg",
+"alt": "Esquema ESHRE: respuestas baja, normal y alta"
+},
+{
+"t": "p",
+"x": "**Descripción general esquemática de las recomendaciones de la guía \"Estimulación ovárica para FIV/ICSI\" para respuestas altas, normales y bajas**. AMH: hormona anti-müllerian; AFC: recuento de folículos antrales; r-hLH: hormona luteinizante; GnRH: hormona liberadora de gonadotropina; IU: unidades internacionales; FSH: hormona estimulante del folículo; r-hFSH: FSH recombinante; p-FSH: FSH purificado; hp-FSH: FSH altamente purificada; hMG: gonadotropina menopausia humana; hCG: gonadotropina coriónica humana; LPS: soporte de fase lútea."
+},
+{
+"t": "img",
+"src": "img/esquemas-eshre-2025-2.jpg",
+"alt": "Esquema ESHRE: preservación oncológica, criopreservación electiva y donación de ovocitos"
+},
+{
+"t": "p",
+"x": "**Resumen esquemático de las recomendaciones de la guía \"Estimulación ovárica para FIV/ICSI\" para la preservación de la fertilidad en mujeres que se enfrentan a terapias gonadotóxicas, crioconservación electiva y donación de ovocitos.** AMH: hormona anti-Müllerian; AFC: recuento de folículos antrales; r-hLH: hormona luteinizante; GnRH: hormona liberadora de gonadotropina; IU: unidades internacionales; FSH: hormona estimulante del folículo; r-hFSH: FSH recombinante; p-FSH: FSH purificado; hp-FSH: FSH altamente purificada; hMG: gonadotropina menopáusica humana; hCG: gonadotropina coriónica humana; BC: cáncer de mama."
+}
+],
+"orden": 2
+}

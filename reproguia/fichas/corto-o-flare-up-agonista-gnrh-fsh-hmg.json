@@ -1,0 +1,108 @@
+{
+"id": "corto-o-flare-up-agonista-gnrh-fsh-hmg",
+"titulo": "Corto o flare up Agonista GnRH + FSH + hMG",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Corto o flare up Agonista GnRH + FSH + hMG.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Corto o flare up Agonista GnRH + FSH + hMG.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "ECO durante la regla (reposo ovárico). Si hay dudas pedir estradiol (< 60 pg/mL)"
+},
+{
+"x": "Iniciar **agonista GnRH entre 1º-3º día de regla.** Dosis: **0,1 mg/ día (1 ampolla de decapeptyl)**"
+},
+{
+"x": "Las gonadotropinas pueden iniciarse simultáneamente o tras 1-2 días de administrar el agonista, a dosis alta: **FSH 225-300 UI/día + hMG 150 UI/día**. A partir de aquí puede reducirse el agonista a la mitad de dosis."
+},
+{
+"x": "Controles ecográficos cada 2-3 días"
+},
+{
+"x": "FA >18 mm --> ovulación con Ovitrelle 250. Si la ovulación se desencadena pasadas 24h desde la última dosis de análogo, se recomienda dar otra dosis de análogo el mismo día que se administra la hGC.\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/corto-o-flare-up-agonista-gnrh-fsh-hmg-1.svg",
+"alt": "Esquema del protocolo corto o flare up",
+"pie": "FSHr: folitropina recombinante; GnRH: hormona liberadora de gonadotropinas; HCG-r: gonadotropina coriónica humana recombinante; LHr: luteotropina; P₄: progesterona."
+},
+{
+"t": "box",
+"blocks": [
+{
+"t": "p",
+"x": "**RECOMENDACIONES**"
+},
+{
+"t": "p",
+"x": "√ Vitrificación de ovocitos si la progesterona periovulatoria es >1,5 ng/mL."
+},
+{
+"t": "p",
+"x": "√ Vitrificación de ovocitos en caso de obtener un número inferior al considerado preciso para la paciente en ese momento."
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+{
+"x": "Pacientes con presumible baja respuesta:\n- Edad mayor de 39 años\n- FSH basal elevada\n- Nº bajo de antrales\n- Ciclos previos con 4 ovocitos o menos",
+"rs": 2
+},
+"Aprovecha el efecto cva de los agonistas",
+"Mayor númeo de inyecciones"
+],
+[
+"Evita la supresión ovárica excesiva del protocolo largo",
+"La estimulación con agonistas de la GnRH se recomienda en pacientes con riesgo de SHO"
+]
+],
+"pie": "FSH: hormona foliculoestimulante; GnRH: hormona liberadora de gonadotropinas; SHO: síndrome de hiperestimulación ovárica"
+}
+],
+"orden": 11
+}

@@ -1,0 +1,102 @@
+{
+"id": "microflare-agonista-gnrh-fsh-hmg",
+"titulo": "Microflare Agonista GnRH + FSH + hMG",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Microflare Agonista GnRH + FSH + hMG.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Microflare Agonista GnRH + FSH + hMG.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Iniciar ACO en ciclo previo tras la regla durante 10-12 días"
+},
+{
+"x": "Iniciar la microdosis de agonista de GnRH el 1º-2º día del ciclo o el 2º-3º día tras finalizar los ACO, previa ECO de reposo ovárico.\nVariantes:",
+"sub": [
+"Inicio después de suspender los ACO a dosis de 20ug/12h y dar gonadotropinas el 3º día",
+"Iniciar el 3º día del ciclo con dosis de 25-50 ug/día",
+"Iniciar 3 días después del ACO a dosis de 40ug/12h de agonista y añadir las gonadotropinas el 3º día tras iniciar el agonista"
+],
+"sty": "circle"
+},
+{
+"x": "Gonadotropinas a dosis altas: FSH 225-300 UI/día + hMG 150 UI/día"
+},
+{
+"x": "Controles ecográficos cada 2-3 días a partir del 4º día de EO, aconsejable medir E2 y P"
+},
+{
+"x": "FA >18 mm --> ovulación con Ovitrelle 250. Si la ovulación se desencadena pasadas 24h desde la última dosis de análogo, se recomienda dar otra dosis de análogo el mismo día que se administra la hGC.\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/microflare-agonista-gnrh-fsh-hmg-1.svg",
+"alt": "Esquema del protocolo microflare",
+"pie": "ACO: anticonceptivo oral; FSHr: folitropina recombinante; GnRH: hormona liberadora de gonadotropinas; HCG-r: gonadotropina coriónica humana recombinante; LHr: luteotropina; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+{
+"x": "Pacientes con presumible baja respuesta:\n- Edad mayor de 39 años\n- FSH basal elevada\n- Nº bajo de antrales\nCiclos previos con 4 ovocitos o menos",
+"rs": 3
+},
+"Menores tasas de cancelación en bajas respondedoras",
+{
+"x": "Tasa de gestación no aumenta en bajas respondedoras con respecto a otros protocolos",
+"rs": 3
+}
+],
+[
+"Mayores niveles de estradiol en bajas respondedoras"
+],
+[
+"Mayor recuento folicular/ ovocitario en bajas respondedoras"
+]
+],
+"pie": "FSH: hormona foliculoestimulante"
+}
+],
+"orden": 17
+}

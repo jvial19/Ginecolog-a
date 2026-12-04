@@ -1,0 +1,106 @@
+{
+"id": "largo-agonista-gonadotropina-baja-dosis-de-hcg",
+"titulo": "Largo Agonista + gonadotropina + baja dosis de hCG",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Largo Agonista + gonadotropina + baja dosis de hCG.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Largo Agonista + gonadotropina + baja dosis de hCG.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Iniciar **agonista GnRH desde el día 21-22 del ciclo anterior** (mitad de la fase lútea), o antes si el ciclo es corto.\nSi los ciclos no son regulares y se programa con ACO, iniciar el agonista con la pastilla 14-16\nDosis: **0,1 mg/ día (1 ampolla de decapeptyl)**"
+},
+{
+"x": "ECO durante la regla (reposo ovárico). Si hay dudas pedir estradiol (< 60 pg/mL)"
+},
+{
+"x": "**A partir de la regla se disminuye la dosis de agonista a la mitad** (media ampolla de decapeptyl) y se inicia la EO con **FSH + hMG**.\nA los 3 días de iniciar la EO, pedir estradiol sérico"
+},
+{
+"x": "Controles ecográficos a partir de 4º-6º día de EO y luego cada 2-3 días"
+},
+{
+"x": "Si ++FA > 15 mm++: **suspender gonadotropinas y dar 200UI de hCG vía subcutánea**"
+},
+{
+"x": "FA >18 mm --> ovulación con Ovitrelle 250\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/largo-agonista-gonadotropina-baja-dosis-de-hcg-1.svg",
+"alt": "Esquema del protocolo largo con baja dosis de hCG",
+"pie": "FSHr: folitropina recombinante; GnRH: hormona liberadora de gonadotropinas; hCG: gonadotropina coriónica humana; HCG-r: gonadotropina coriónica humana recombinante; hMG: menotropina; LHr: luteotropina; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+{
+"x": "Pacientes con ciclos previos con alta respuesta",
+"rs": 2
+},
+"Menor duración de la estimulación",
+{
+"x": "No evita el SHO\n\nLa estimulación con agonistas está contraindicada en pacientes con riesgo de SHO\n\nRiesgo de embarazo múltiple",
+"rs": 4
+}
+],
+[
+"Evita la luteinización prematura"
+],
+[
+{
+"x": "Pacientes con elevado número de folículos antrales",
+"rs": 2
+},
+"Menor cantidad de gonadotropinas exógenas"
+],
+[
+"Menor coste de la estimulación"
+]
+],
+"pie": "SHO: síndrome de hiperestimulación ovárica"
+}
+],
+"orden": 12
+}

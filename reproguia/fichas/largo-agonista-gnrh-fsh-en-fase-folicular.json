@@ -1,0 +1,116 @@
+{
+"id": "largo-agonista-gnrh-fsh-en-fase-folicular",
+"titulo": "Largo Agonista GnRH + FSH en fase folicular",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Largo Agonista GnRH + FSH en fase folicular.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Largo Agonista GnRH + FSH en fase folicular.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "ECO durante la regla (reposo ovárico). Si hay dudas pedir estradiol (< 60 pg/mL)"
+},
+{
+"x": "Iniciar **agonista GnRH con la regla.** Dosis: **0,1 mg/ día (1 ampolla de decapeptyl)**"
+},
+{
+"x": "Al 8º día, hacer ECO para comprobar reposo ovárico y se inicia **FSH**"
+},
+{
+"x": "Controles ecográficos cada 2-3 días"
+},
+{
+"x": "FA >18 mm --> ovulación con Ovitrelle 250. Si la ovulación se desencadena pasadas 24h desde la última dosis de análogo, se recomienda dar otra dosis de análogo el mismo día que se administra la hGC.\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "h2",
+"x": "RECOMENDACIONES"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Vitrificar ovocitos si P periovulatoria > 1,5"
+},
+{
+"x": "Se pueden emplear ACO en ciclo previo:",
+"sub": [
+"10-12 días tras la regla en caso de pacientes con ciclos irregulares",
+"En el día 16-18 de ciclo en pacientes con ciclos regulares"
+],
+"sty": "circle"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/largo-agonista-gnrh-fsh-en-fase-folicular-1.svg",
+"alt": "Esquema del protocolo largo en fase folicular con FSH",
+"pie": "a: años; FA: foliculos antrales; FSH: hormona foliculoestimulante; AR: alto rendimiento; hCG-r: gonadotropina coriónica humana recombinante; FSHr: folitropina recombinante; P₄: progesterona; GnRH; Hormona liberadora de gonadotrifina."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Protocolo FIV/ICSI en pacientes con buena reserva folicular",
+"Menor asincronismo folicular",
+"Aumento del número de infecciones, riesgo de SHO"
+],
+[
+"Tras fallo de inseminación artificial",
+"Mayor reserva (recombinante); máxima seguridad y eficacia",
+{
+"x": "La estimulación con agonistas no está recomendada en pacientes con riesgo de SHO",
+"rs": 2
+}
+],
+[
+"Protocolo de preservación de la fertilidad",
+"Desarrollo folicular múltiple"
+]
+],
+"pie": "FIV: fecundación in vitro; ICSI: inyección intracitoplasmática de espermatozoide; SHO: síndrome de hiperestimulación ovárica"
+}
+],
+"orden": 15
+}

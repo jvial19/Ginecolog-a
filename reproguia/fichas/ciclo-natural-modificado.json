@@ -1,0 +1,132 @@
+{
+"id": "ciclo-natural-modificado",
+"titulo": "Ciclo natural modificado",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Ciclo natural modificado.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Ciclo natural modificado.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía entre el 2º-8º día de regla (comprobar reposo ovárico). Se puede pedir Estradiol si hay dudas sobre el reposo ovárico"
+},
+{
+"x": "Controles seriados. Cuando los FA > 14 mm o E2 >500 --> iniciar **antagonista 0,25mg/día** hasta el día de la ovulación incluido"
+},
+{
+"x": "Iniciar **FSH o hMG 150 UI/día** hasta el día que se desencadene la ovulación. Se puede añadir ++indometacina 50 mg/8h vía oral++ hasta el día de la ovulación (para disminuir el riesgo de ovulación espontánea)"
+},
+{
+"x": "FA >16-18 mm --> ovulación con Ovitrelle 250 o Decapeptyl 0,2mg\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "p",
+"x": "Se puede poner Cyclogest 400/12h el día 16-20 del ciclo previo durante 7-10 días para provocar una supresión de la hipófisis y que los folículos crezcan de manera sincrónica durante la EO. Tendrán la regla 3-5 días después de terminar con la progesterona."
+},
+{
+"t": "h2",
+"x": "RECOMENDACIONES"
+},
+{
+"t": "p",
+"x": "En función de los valores de LH:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "LH >20 UI/L con FA < 15 mm --> cancelar ciclo"
+},
+{
+"x": "LH 10-30 UI/L con FA > 15 mm y estando ya la paciente con antagonistas --> NO se cancela"
+},
+{
+"x": "LH > 30 UI/L con FA > 15 mm tras el antagonista --> cancelar ciclo"
+}
+]
+},
+{
+"t": "p",
+"x": "Si se van a vitrificar embriones: desencadenar ovulación con agonista."
+},
+{
+"t": "p",
+"x": "Pacientes con baja respuesta y ciclos cortos se puede dar estrógenos o ACO para retrasar la maduración folicular y sincronizar con el endometrio."
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/ciclo-natural-modificado-1.svg",
+"alt": "Esquema del ciclo natural modificado",
+"pie": "FSH: folitropina; hCG-r: gonadotropina coriónica humana recombinante; hMG: menotropina; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+{
+"x": "Mujer joven (< 36 años) con ciclos menstruales regulares (26-35 días) y con un IMC de entre 18 y 28 kg/m2:\n- Paciente no favorable para estimulación multifolicular\n- Baja respuesta en ciclos previos\n- Motivos ético-religiosos contrarios al excedente de embriones y su criopreservación\n- Contraindicación de los tratamientos con gonadotropinas por enfermedad médica de la paciente (autoinmunitaria, oncológica, etc.)",
+"rs": 2
+},
+"Menos punciones",
+"Número bajo de folículos por ciclo"
+],
+[
+"Menos coste",
+"Posibilidad de subida de LH"
+],
+[
+"Baja respuesta y edad avanzada (> 40 años) como opción previa a donación ovocitaria",
+"",
+""
+],
+[
+"Paciente de < 38 años con mala calidad ovocitaria o fallo de implantación previo",
+"",
+""
+]
+],
+"pie": "IMC: índice de masa corporal; LH: hormona luteinizante."
+}
+],
+"orden": 10
+}

@@ -1,0 +1,135 @@
+{
+"id": "antagonista-gnrh-fsh-corifolitropina",
+"titulo": "Antagonista GnRH + FSH de larga duración (corifolitropina)",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Antagonista GnRH + FSH de larga duración corifolitropina.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Antagonista GnRH + FSH de larga duración corifolitropina.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía entre el 2º-3º día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Administrar una ampolla de **corifolitropina alfa de 100ug** (si < 60 kg) **o 150 ug** (si > 60 kg)"
+},
+{
+"x": "Al 6º día de la estimulación: ECO de control + ++analítica E2 y P++. Luego ecografías c/2-3 días\nCuando los FA > 14 mm o E2 >500 --> iniciar **antagonista 0,25mg/día** hasta el día de la ovulación incluido"
+},
+{
+"x": "A los 6-8 días de la corifolitropina iniciar **FSH 150 UI/día**"
+},
+{
+"x": "FA >16-18 mm --> ovulación con Ovitrelle 250 o Decapeptyl 0,2mg\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "p",
+"x": "Se puede poner Cyclogest 400/12h el día 16-20 del ciclo previo durante 7-10 días para provocar una supresión de la hipófisis y que los folículos crezcan de manera sincrónica durante la EO. Tendrán la regla 3-5 días después de terminar con la progesterona."
+},
+{
+"t": "h2",
+"x": "RECOMENDACIONES"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Vitrificar si P periovulatoria > 2 ng/mL"
+},
+{
+"x": "Vitrificar si riesgo de SHO"
+},
+{
+"x": "Vitrificar ovocitos si se obtiene un nº menor al deseado"
+},
+{
+"x": "Pueden usarse ACO en ciclo previo para reducir la asincronía folicular"
+},
+{
+"x": "Desde el día 25 del ciclo previo dar valerato de estradiol 2mg/12h v.o durante 5 días. Tras finalizar el VE, iniciar la EO (aunque haya tenido la regla). Antes de dar el VE hacer eco para confirmar la luteólisis."
+},
+{
+"x": "No realizar transferencia embrionaria si la ovulación se desencadena con agonista GnRH ya que la tasa de gestación es menor. Si es indispensable, puede hacerse SFL modificado con hCG o dar THS."
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/antagonista-gnrh-fsh-corifolitropina-1.svg",
+"alt": "Esquema del protocolo antagonista GnRH + corifolitropina",
+"pie": "Eco: ecografía; FSHr: folitropina recombinante; hCG-r: gonadotropina coriónica humana recombinante; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Paciente normorrespondedora, preferiblemente, menor de 35 años",
+{
+"x": "Menos pinchazos",
+"rs": 2
+},
+{
+"x": "No realizar transferencia si se desencadena la ovulación con agonistas de la GnRH, ya que la tasa de gestación es menor.\nSi resultase imprescindible, puede administrarse hCG tras la punción o dar THS",
+"rs": 3
+}
+],
+[
+"Pacientes que toleran mal la administración de medicación"
+],
+[
+"Pacientes con dificultad para preparar la medicación o esto les genera ansiedad",
+{
+"x": "Menor estrés",
+"rs": 2
+}
+],
+[
+"Requerimiento de cumplimentación en la administración de gonadotropinas",
+"Contraindicado en caso de: 🚫\n- Historia de SHO.\n- Ciclo previo con más de 30 folículos.\n- Recuento basal de antrales > 20.\n- Insuficiencia renal, ya que podría eliminar menos fármaco."
+]
+],
+"pie": "GnRH: hormona liberadora de gonadotropinas; hCG: gonadotropina coriónica humana; SHO: síndrome de hiperestimulación ovárica; THS: terapia hormonal de sustitución."
+}
+],
+"orden": 8
+}

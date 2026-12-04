@@ -1,0 +1,39 @@
+{
+"id": "ramdon-start",
+"titulo": "RAMDON START",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "RAMDON START.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (RAMDON START.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Inicio de la estimulación ovárica no convencional"
+},
+{
+"t": "p",
+"x": "El conocimiento actual de la fisiología ovárica y las nuevas teorías de varias oleadas de reclutamiento múltiple dentro del mismo ciclo, han permitido la posibilidad de iniciar la EOC no sólo en fase folicular, sino también en fase lútea o en cualquier momento del ciclo (Ramdon start); incluso puede realizarse una doble estimulación en el mismo ciclo (Duostim). En la estimulación en cualquier momento (Ramdon start), habitualmente se administran 5 días de antagonista de la GnRH y posteriormente se inician las gonadotropinas. En la estimulación en fase lútea la progesterona endogena es suficiente para bloquear el pico de LH."
+},
+{
+"t": "p",
+"x": "El principal inconveniente de este inicio “no convencional” es la asincronía entre la receptividad endometrial y el desarrollo embrionario, debiendo realizarse una TE diferida. Este nuevo enfoque para la EOC es particularmente útil para acortar plazos en las mujeres que preservan fertilidad, especialmente por motivos oncológicos en las que urge comenzar el tratamiento quimio o radioterápico. Además, mujeres con pobre respuesta ovárica podrían también beneficiarse de estos nuevos protocolos de estimulación, permitiendo realizar varias estimulaciones a lo largo del ciclo para acumular ovocitos y/o embriones (_Sighinolfi 2018_)."
+},
+{
+"t": "p",
+"x": "Los estudios publicados hasta la fecha muestran resultados comparables en cuanto a nº de ovocitos obtenidos, tasa de fecundación y tasa de gestación tras TE posterior. Sin embargo, la _guía de la ESHRE de 2019_, dado que en estas estimulaciones de inicio no convencional es obligatoria la vitrificación y TE diferida, no las recomienda por ahora de forma generalizada, debiendo considerarse principalmente en ciclos de preservación de fertilidad urgente."
+}
+],
+"orden": 3
+}

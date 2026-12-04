@@ -1,0 +1,139 @@
+{
+"id": "antagonista-gnrh-fsh-hmg-cc-letrozol",
+"titulo": "Antagonista GnRH + FSH + hMG + CC/letrozol",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Antagonista GnRH + FSH + hMG + CC/letrozol.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Antagonista GnRH + FSH + hMG + CC/letrozol.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía entre el 2º-3º día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Administrar **letrozol 5 mg/día o CC 100 mg/día durante 5 días**"
+},
+{
+"x": "Iniciar **FSH 150-300 UI/día + hMG 75-150 UI /día** entre el 3º-4º día de inicio del letrozol o CC.\nEn pacientes oncológicas con tumores hormonodependientes: FSHr 150 UI/día + letrozol 2,5 mg/12h"
+},
+{
+"x": "Al 6º día de la estimulación: ECO de control + ++analítica E2 y P++. Luego ecografías c/2-3 días\nLos niveles de E2 deben medirse cada 2-3 días o cada 24h durante el periodo periovulatorio."
+},
+{
+"x": "Cuando los FA > 14 mm o E2 >500 --> iniciar **antagonista 0,25mg/día** hasta el día de la ovulación incluido"
+},
+{
+"x": "FA >16-18 mm --> ovulación con Ovitrelle 250 o Decapeptyl 0,2mg\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "p",
+"x": "Se puede poner Cyclogest 400/12h el día 16-20 del ciclo previo durante 7-10 días para provocar una supresión de la hipófisis y que los folículos crezcan de manera sincrónica durante la EO. Tendrán la regla 3-5 días después de terminar con la progesterona."
+},
+{
+"t": "h2",
+"x": "RECOMENDACIONES"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Vitrificar si P periovulatoria > 2 ng/mL"
+},
+{
+"x": "Vitrificar si riesgo de SHO"
+},
+{
+"x": "Vitrificar ovocitos si se obtiene un nº menor al deseado"
+},
+{
+"x": "Pueden usarse ACO en ciclo previo para reducir la asincronía folicular"
+},
+{
+"x": "Desde el día 25 del ciclo previo dar valerato de estradiol 2mg/12h v.o durante 5 días. Tras finalizar el VE, iniciar la EO (aunque haya tenido la regla). Antes de dar el VE hacer eco para confirmar la luteólisis."
+},
+{
+"x": "No realizar transferencia embrionaria si la ovulación se desencadena con agonista GnRH ya que la tasa de gestación es menor. Si es indispensable, puede hacerse SFL modificado con hCG o dar THS."
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/antagonista-gnrh-fsh-hmg-cc-letrozol-1.svg",
+"alt": "Esquema del protocolo antagonista GnRH + FSH + hMG + CC/letrozol",
+"pie": "a: años; AR: alta respuesta; E₂: estradiol; FA: folículos antrales; FSH: hormona foliculoestimulante; FSHr: folitropina recombinante; hCG-r: gonadotropina coriónica humana recombinante; hMG: menotropina; IMC: índice de masa corporal; LHr: luteotropina; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Paciente baja respondedora",
+"Menor duración de la estimulación (días) y número de pinchazos",
+{
+"x": "Si se administra el antagonista de manera fija el 6º día, existe mayor riesgo de cancelación del ciclo si aún no ha reclutado la paciente (sobre todo, en bajas respondedoras o en SOP)",
+"rs": 2
+}
+],
+[
+"Mala calidad ovocitaria/ embrionaria",
+"Precisa menos dosis de gonadotropinas"
+],
+[
+{
+"x": "Pacientes oncológicas con tumores hormonodependientes",
+"rs": 2
+},
+{
+"x": "Permite desencadenar con agonista en caso de riesgo de SHO",
+"rs": 2
+},
+"Efectos secundarios del clomifeno o del letrozol"
+],
+[
+"Mayor asincronía folicular"
+]
+],
+"pie": "SHO: síndrome de hiperestimulación ovárica; SOP: síndrome del ovario poliquístico."
+}
+],
+"orden": 7
+}

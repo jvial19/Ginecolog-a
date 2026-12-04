@@ -1,0 +1,99 @@
+{
+"id": "largo-agonista-gnrh-fsh-hmg",
+"titulo": "Largo Agonista GnRH + FSH + hMG",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Largo Agonista GnRH + FSH + hMG.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Largo Agonista GnRH + FSH + hMG.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Iniciar **agonista GnRH desde el día 21-22 del ciclo anterior** (mitad de la fase lútea), o antes si el ciclo es corto.\nSi los ciclos no son regulares y se programa con ACO, iniciar el agonista con la pastilla 14-16\nDosis: **0,1 mg/ día (1 ampolla de decapeptyl)**"
+},
+{
+"x": "ECO durante la regla (reposo ovárico). Si hay dudas pedir estradiol (< 60 pg/mL)"
+},
+{
+"x": "**A partir de la regla se disminuye la dosis de agonista a la mitad** (media ampolla de decapeptyl) y se inicia la EO con **FSH + hMG**.\nA los 3 días de iniciar la EO, pedir estradiol sérico"
+},
+{
+"x": "Controles ecográficos a partir de 4º-6º día de EO y luego cada 2-3 días"
+},
+{
+"x": "FA >18 mm --> ovulación con Ovitrelle 250\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/largo-agonista-gnrh-fsh-hmg-1.svg",
+"alt": "Esquema del protocolo largo agonista GnRH + FSH + hMG",
+"pie": "a: años; E₂, estradiol; FA: folículos antrales; FSH: hormona foliculoestimulante; FSHr: folitropina recombinante; GnRH: hormona liberadora de gonadotropinas; HCG-r: gonadotropina coriónica humana recombinante; hMG: menotropina; IMC: índice de masa corporal; LHr: luteotropina; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Hipogonadismo hipogonodotropo",
+{
+"x": "Menor asincronía folicular",
+"rs": 4
+},
+"Mayor requerimiento de gonadotropinas y estimulaciones más largas"
+],
+[
+"Mayores de 35 años",
+"Mayor incidencia de SHO (1%) que en protocolos con antagonistas de la GnRH"
+],
+[
+"Baja respuesta",
+"No permite desencadenar con agonista en caso de riesgo SHO"
+],
+[
+"Testosterona basal < 0.45",
+""
+]
+],
+"pie": "GnRH: hormona liberadora de gonadotropinas; SHO: síndrome de hiperestimulación ovárica"
+}
+],
+"orden": 14
+}

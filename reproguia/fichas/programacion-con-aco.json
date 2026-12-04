@@ -1,0 +1,99 @@
+{
+"id": "programacion-con-aco",
+"titulo": "Programación con ACO",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Programación con ACO.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Programación con ACO.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "ACO durante el mes previo a la estimulación ovárica\nLos estrógenos inhiben la secreción de FSH y los gestágenos controlan la secreción de LH"
+},
+{
+"t": "ol",
+"items": [
+{
+"x": "El ciclo previo a la estimulación: iniciar ACO entre el 2º-5º día del ciclo (150 ug de desogestrel + 30 ug de etinilestradiol).\nMantener 14-28 días. Controlando que el último comprimido se reciba entre el domingo y el martes previo al inicio de la estimulación."
+},
+{
+"x": "Eco previa a la estimulación para ver ausencia de quistes foliculares"
+},
+{
+"x": "Iniciar gonadotropinas el 5º día postanticonceptivo, independientemente del sangrado menstrual"
+}
+]
+},
+{
+"t": "h2",
+"x": "VARIANTES"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Es posible iniciar el ACO solamente durante a fase lútea del ciclo previo a la estimulación, durante 7-14 días. Esto provoca una supresión ovárica menor"
+},
+{
+"x": "Descenso en la tasa de gestación en ciclos con antagonistas con pretratamiento con ACO"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/programacion-con-aco-1.svg",
+"alt": "Esquema de la programación con ACO"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Programación de ciclo con protocolo con antagonista",
+"Distribución del trabajo",
+"Mayor requerimiento de gonadotropinas"
+],
+[
+"Doble frenado en protocolo con agonistas en pacientes con riesgo de hiperrespuesta",
+"Evita punciones los fines de semana",
+"Crecimiento folicular más lento (estimulaciones más largas)"
+],
+[
+"Ciclos previos con asincronía folicular",
+"Menor asincronía folicular",
+{
+"x": "Posible descenso de la tasa de gestación clínica",
+"rs": 2
+}
+],
+[
+"Paciente normorrespondedora",
+""
+]
+]
+}
+],
+"orden": 18
+}

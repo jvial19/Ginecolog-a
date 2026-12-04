@@ -1,0 +1,133 @@
+{
+"id": "antagonista-gnrh-fsh-cc",
+"titulo": "Antagonista GnRH + FSH + CC",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Antagonista GnRH + FSH + CC.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Antagonista GnRH + FSH + CC.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Ecografía entre el 2º-3º día de regla (comprobar reposo ovárico)"
+},
+{
+"x": "Administrar **CC 100 mg/día durante 5 días.**"
+},
+{
+"x": "Tras estos 5 días, ECO de control + ++analítica E2 y P++."
+},
+{
+"x": "Después iniciar **FSH 75-150 UI/día (o hMG)**"
+},
+{
+"x": "Luego ecografías c/2-3 días"
+},
+{
+"x": "Cuando los FA > 14 mm o E2 >500 --> iniciar **antagonista 0,25mg/día** hasta el día de la ovulación incluido"
+},
+{
+"x": "FA >18 mm --> ovulación con Ovitrelle 250 o Decapeptyl 0,2mg\nEs recomendable analítica antes de desencadenar la ovulación:",
+"sub": [
+"E2 (valorar riesgo hiperestimulación)",
+"P (implantación mejor si P < 1)"
+]
+},
+{
+"x": "A las 36 horas --> PUNCIÓN FOLICULAR"
+},
+{
+"x": "SFL: progesterona 400mg/12h iniciar el día de la punción. Si no se hace TE, no poner progesterona"
+},
+{
+"x": "Transferencia embrionaria al 5º día (blastocisto) --> opcional"
+}
+]
+},
+{
+"t": "p",
+"x": "Se puede poner Cyclogest 400/12h el día 16-20 del ciclo previo durante 7-10 días para provocar una supresión de la hipófisis y que los folículos crezcan de manera sincrónica durante la EO. Tendrán la regla 3-5 días después de terminar con la progesterona."
+},
+{
+"t": "h2",
+"x": "RECOMENDACIONES"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Vitrificar si P periovulatoria > 2 ng/mL"
+},
+{
+"x": "Vitrificar si riesgo de SHO"
+},
+{
+"x": "Uso de ACO en ciclo previo: 10-12 días tras la menstruación en pacientes con ciclos menstruales irregulares o en el día 16-18 del ciclo en pacientes con ciclos regulares"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/antagonista-gnrh-fsh-cc-1.svg",
+"alt": "Esquema del protocolo antagonista GnRH + FSH + CC",
+"pie": "FSHr: folitropina recombinante; hCG-r: gonadotropina coriónica humana recombinante; P₄: progesterona."
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"FIV o ICSI en pacientes con alto riesgo de SHO",
+"Menor duración de la estimulación (días) y número de pinchazos",
+{
+"x": "Si se administra el antagonista de manera fija el 6º día, existe mayor riesgo de cancelación del ciclo si aún no ha reclutado la paciente (sobre todo, en bajas respondedoras o en SOP)",
+"rs": 2
+}
+],
+[
+"Antecedentes de alta respuesta",
+"Precisa menos dosis de gonadotropinas"
+],
+[
+{
+"x": "Pacientes normorrespondedoras",
+"rs": 2
+},
+{
+"x": "Permite desencadenar con agonista en caso de riesgo de SHO",
+"rs": 2
+},
+"Efectos secundarios del clomifeno"
+],
+[
+"Mayor asincronía folicular"
+]
+],
+"pie": "FIV: fecundación _in vitro_; ICSI: inyección intracitoplasmática de espermatozoides; SHO: síndrome de hiperestimulación ovárica; SOP: síndrome del ovario poliquístico."
+}
+],
+"orden": 5
+}

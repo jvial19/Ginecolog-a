@@ -1,0 +1,75 @@
+{
+"id": "programacion-con-estrogenos",
+"titulo": "Programación con estrógenos",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Programación con estrógenos.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Programación con estrógenos.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Inicio de estrógenos 7 días antes de la fecha técnica de la próxima regla y se retira el día previo al inicio de la estimulación. Valerato de estradiol 2 mg/12h"
+},
+{
+"x": "Eco con la regla"
+},
+{
+"x": "Inicio de la estimulación el día siguiente del cese de los estrógenos (primer viernes-domingo después del inicio de la regla).\nEl periodo de lavado del pretto con estrógenos es menor que con ACO y es posible iniciar la estimulación ovárica tras 24h del último comprimido de VE"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/programacion-con-estrogenos-1.svg",
+"alt": "Esquema de la programación (figura del PDF)"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Programación de ciclo con protocolo con antagonista",
+"Distribución del trabajo",
+"Mayor requerimiento de gonadotropinas"
+],
+[
+"Ciclos previos con asincronía folicular",
+"Evita punciones los fines de semana",
+{
+"x": "Crecimiento folicular más lento (estimulaciones más largas)",
+"rs": 2
+}
+],
+[
+"Paciente normorrespondedora",
+"Menor asincronía folicular"
+]
+]
+}
+],
+"orden": 19
+}

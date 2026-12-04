@@ -1,0 +1,75 @@
+{
+"id": "programacion-con-progestagenos",
+"titulo": "Programación con progestágenos",
+"subtitulo": "",
+"fuente": "",
+"area": "FIV",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Programación con progestágenos.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Programación con progestágenos.pdf)."
+}
+],
+"bloques": [
+{
+"t": "ol",
+"items": [
+{
+"x": "Eco el día 15-16 del ciclo para confirmar la ovulación (cuerpo lúteo). En caso de dudas, pedir P sérica"
+},
+{
+"x": "Inicio ese mismo día de progestágeno: 10mg de noretisterona/ 24h durante 10-15 días. Último comprimido entre el viernes y el domingo previo al inicio de la estimulación"
+},
+{
+"x": "Inicio de gonadotropinas entre el 3º-5º día postregla"
+}
+]
+},
+{
+"t": "h2",
+"x": "Esquema"
+},
+{
+"t": "img",
+"src": "img/programacion-con-progestagenos-1.svg",
+"alt": "Esquema de la programación con progestágenos"
+},
+{
+"t": "table",
+"grid": true,
+"titulo": "",
+"head": [
+"INDICACIONES",
+"VENTAJAS",
+"INCONVENIENTES"
+],
+"rows": [
+[
+"Programación de ciclo con protocolo con antagonista",
+"Distribución del trabajo",
+"Mayor requerimiento de gonadotropinas"
+],
+[
+"Ciclos previos con asincronía folicular",
+"Evita punciones los fines de semana",
+{
+"x": "Crecimiento folicular más lento (estimulaciones más largas)",
+"rs": 2
+}
+],
+[
+"Paciente normorrespondedora",
+"Menor asincronía folicular"
+]
+]
+}
+],
+"orden": 20
+}
