@@ -363,7 +363,7 @@ fetch('index.html',{cache:'no-cache'}).then(r=>r.text()).then(t=>CODE=t).catch((
 async function checkUpdates(){
   if(Date.now()-lastCheck<30000)return;lastCheck=Date.now();
   try{const reg=navigator.serviceWorker&&await navigator.serviceWorker.getRegistration();if(reg)reg.update()}catch(e){}
-  try{const t=await (await fetch('index.html',{cache:'no-cache'})).text();if(CODE&&t!==CODE&&!cur){location.reload();return}}catch(e){}
+  try{const t=await (await fetch('index.html',{cache:'no-cache'})).text();if(CODE&&t!==CODE){location.reload();return}}catch(e){}
   try{if(await loadAll()){const id=cur&&cur.id,y=scrollY;if(id){const f=FICHAS.find(x=>x.id===id);if(f){showFicha(f);scrollTo({top:y,behavior:'instant'})}}else if(fromArea)showArea(fromArea,false);else if(q.value.trim())showSearch();else showHome()}}catch(e){}
 }
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')checkUpdates()});
