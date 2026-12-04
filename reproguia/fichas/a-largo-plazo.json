@@ -1,0 +1,63 @@
+{
+"id": "a-largo-plazo",
+"titulo": "A largo plazo",
+"subtitulo": "",
+"fuente": "",
+"area": "Complicaciones TRA",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "A largo plazo.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (A largo plazo.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "La asociación de una posible inducción cancerígena por parte de los tratamientos de reproducción asistida obedece a que los fármacos empleados son, por un lado, inductores de la ovulación, y por otro, estimuladores de la proliferación celular a diferentes niveles (folículo ovárico, endometrio, tejido mamario…). La teoría de la ovulación incesante de Fatallah en 1971, postulaba que el proceso de ovulación constante era el agente etiológico principal en el cáncer de ovario, a través del efecto acumulativo de las lesiones producidas en la corteza ovárica en cada ovulación y la inducción de su reparación posterior en cada ciclo, hasta desembocar en la aparición de un crecimiento celular no controlado. La aplicación de técnicas de estimulación ovárica cuya finalidad es potenciar este proceso de ovulación, podría explicar el origen de esta asociación. Por otro lado, los fármacos inductores de la ovulación son también inductores de la proliferación celular tanto de forma directa como indirecta, a través de la producción de hormonas esteroideas, implicadas en la activación y modulación de oncogenes y la apoptosis. S"
+},
+{
+"t": "p",
+"x": "in embargo, a pesar de los numerosos trabajos publicados, las diferencias metodológicas observadas, los distintos períodos de seguimiento y los heterogéneos criterios de inclusión de las pacientes, hacen que resulte **complicado establecer una relación directa entre la aparición de procesos oncológicos y la estimulación ovárica**. Además, la mayoría de revisiones incluyen comparaciones de las pacientes sometidas a tratamientos de estimulación ovárica con grupos control de pacientes sanas, lo que genera un sesgo inevitable, ya que resulta imposible individualizar el riesgo intrínseco de las pacientes con problemas reproductivos. El hecho de que determinados procesos oncológicos latentes puedan predisponer a la infertilidad y viceversa, llevaría a un incremento del diagnóstico en pacientes estériles o infértiles frente a las pacientes sanas.\nEs importante destacar además, que las pacientes sometidas a técnicas de reproducción asistida, se someten a controles ginecológicos exhaustivos lo que puede suponer un incremento en los diagnósticos y de forma más precoz que en la población general.\nLa asociación con el cáncer de ovario se vio inicialmente en el meta-análisis de Whittemore et al, que revelaba un incremento del riesgo de 27 veces en las pacientes sometidas a tratamientos de fertilidad que no lograban gestación, frente a la población general. Sin embargo, la baja incidencia del cáncer de ovario en las pacientes jóvenes hace realmente difícil establecer los riesgos reales, y los estudios posteriores no han logrado confirmar esta relación. El tiempo de duración de la esterilidad así como la consecución o no de una gestación tras los tratamientos, son factores que pueden contribuir a un aumento del riesgo independientemente de si la paciente recibió tratamiento o no y del tipo de tratamiento recibido."
+},
+{
+"t": "p",
+"x": "La asociación de los tratamientos con el cáncer de mama se ha relacionado fundamentalmente con el citrato de clomifeno, pero numerosos estudios tienen resultados contradictorios, lo que, asociado a la escasa incidencia en general de la neoplasia mamaria en la población en tratamiento, complican la obtención de resultados concluyentes."
+},
+{
+"t": "p",
+"x": "En el caso del cáncer de endometrio, su etiopatogenia se ve relacionada con la anovulación y la nuliparidad, dos factores co-existentes en muchas pacientes infértiles y que se someten a tratamientos de reproducción asistida, por lo que separar la causa de la infertilidad de la causa originaria de un cáncer endometrial resulta técnicamente imposible en la práctica clínica. La última revisión Cochrane de 2017 encontró que la exposición al citrato de clomifeno en dosis superiores a 2000 mg y por más de 7 ciclos, se asociaba a un incremento del riesgo de cáncer endometrial, sin dejar de lado su asociación con la anovulación asociada al síndrome de ovario poliquístico. Sin embargo, la relación de las gonadotropinas con esta patología no ha podido ser establecida."
+},
+{
+"t": "p",
+"x": "Otros estudios han intentado determinar la relación de los tratamientos de reproducción con la aparición de otro tipo de cánceres como el melanoma, cánceres hematológicos, el cáncer de cuello uterino, de tiroides o de colon, pero sus conclusiones no han logrado esclarecer si su aparición obedece a la aplicación de tratamientos inductores de la ovulación o simplemente a la propia subfertilidad de la paciente."
+},
+{
+"t": "p",
+"x": "De forma general, los tumores diagnosticados tienen un estadio más precoz y un mejor pronóstico que en la población general y la obtención de una gestación tras los tratamientos se ha postulado como un factor protector para estas pacientes subfértiles."
+},
+{
+"t": "p",
+"x": "CONCLUSIÓN:"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "A largo plazo, **no se ha podido determinar una relación directa de causalidad entre los tratamientos inductores de la ovulación y la aparición de patología oncológica de mama, ovario o cérvix** (Grado C)."
+},
+{
+"x": "La exposición al **citrato de clomifeno a dosis altas y durante largos periodos de tiempo se ha asociado a un incremento del riesgo de cáncer endometrial** (Grado A)."
+}
+],
+"sty": "'- '"
+}
+],
+"orden": 6
+}

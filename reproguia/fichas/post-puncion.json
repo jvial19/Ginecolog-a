@@ -1,0 +1,41 @@
+{
+"id": "post-puncion",
+"titulo": "Post punción",
+"subtitulo": "",
+"fuente": "",
+"area": "Complicaciones TRA",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Post punción.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Post punción.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Cuando se acerca el final de la estimulación ovárica, en los días previos a la ovulación, la paciente puede presentar algunas molestias hipogástricas, así como sensación de distensión abdominal, de forma autolimitada, a consecuencia del crecimiento folicular y la distensión de la corteza ovárica. Además, ecográficamente podemos identificar una leve cantidad de líquido libre en Douglas, secundario a la liberación de sustancias pro-inflamatorias y vasodilatadoras desde las células de la granulosa de los folículos en crecimiento."
+},
+{
+"t": "ol",
+"items": [
+{
+"x": "**++DOLOR++**\nMolestias hipogástricas los primeros días postpunción por la punción de los ovarios.\nTratamiento: reposo relativo + analgesia\nAnte la presencia de un **dolor persistente e intenso**, es conveniente **descartar otras complicaciones** como la punción accidental de órganos próximos (vasos sanguíneos pélvicos, asas intestinales, vejiga…) o quistes ováricos (endometriosis, quistes simples, teratomas…) que pueden derivar en la aparición de hemorragias, infecciones o torsiones ováricas.\nLa realización de un **control ecográfico post-punción** permitirá una identificación precoz de las posibles complicaciones, pudiendo actuar de forma rápida para su tratamiento."
+},
+{
+"x": "**HEMORRAGIA**\nEs de carácter leve y autolimitado. Es esencial la inspección vaginal tras la finalización de la punción, con la finalidad de detectar posibles puntos sangrantes y proceder su hemostasia mediante la aplicación directa de presión con una torunda.\nTras la realización de una punción ovárica es normal evidenciar la aparición o incremento del líquido libre en Douglas, procedente de un sangrado autolimitado desde los folículos puncionados, así como en el interior de los mismos folículos, que pueden volver a rellenarse de contenido hiperecogénico, correspondiente a un sangrado intrafolicular\nEn el caso de hemorragias post-punción de mayor calibre, suelen estar originadas por la lesión de vasos intra-ováricos y, de forma menos frecuente, de otros vasos periováricos del pedículo vascular ovárico o de los vasos pélvicos, provocando hematomas parametriales y retroperitoneales"
+},
+{
+"x": "**++RIESGOS ANESTÉSICOS++**\nDe forma habitual, para evitar las molestias asociadas a la punción ovárica, se emplea la sedación intravenosa con propofol, una técnica de acción rápida y limitada, que además evita la movilización involuntaria de la paciente. Las complicaciones asociadas a su administración son raras y suele tratarse de hipoventilación, aspiración del contenido gástrico, cefalea, náuseas, hipotensión… que tienen un tratamiento y resolución habitualmente sin mayores complicaciones"
+}
+]
+}
+],
+"orden": 2
+}

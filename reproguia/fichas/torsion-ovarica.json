@@ -1,0 +1,35 @@
+{
+"id": "torsion-ovarica",
+"titulo": "Torsión ovárica",
+"subtitulo": "",
+"fuente": "",
+"area": "Complicaciones TRA",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Torsión ovárica.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Torsión ovárica.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "El ovario estimulado presenta un aumento suprafisiológico de su tamaño haciéndolo más vulnerable a la torsión sobre su eje\nEste fenómeno se produce en un 0,8-1,3% de los casos, con predominancia sobre el lado derecho, e implica un defecto en la vascularización del ovario, con la consiguiente hipoxia tisular.\nLas pacientes afectadas de un síndrome de hiperestimulación, con el consiguiente aumento del tamaño ovárico, tienen un riesgo 30 veces superior de sufrir una torsión ovárica."
+},
+{
+"t": "p",
+"x": "De forma mayoritaria, se trata de **torsiones parciales**, en las que el flujo vascular está disminuido pero no completamente ausente, y que suelen resolverse de forma espontánea."
+},
+{
+"t": "p",
+"x": "Si la **torsión** es **completa**, se produce una hipoxia tisular ovárica, apareciendo síntomas de abdomen agudo, con irritación peritoneal, nauseas y vómitos. Estos síntomas ++se suelen instaurar de forma brusca trascurridos unos días de la punción ovárica, en una paciente sin síntomas previos relevantes++, lo que ayuda a distinguir el cuadro de una hemorragia post-punción o un síndrome de hiperestimulación ovárica precoz, en los que las pacientes presentan molestias más precoces y que se van agravando con el curso de los días. La exploración ecográfica suele ser muy dolorosa cuando se dirige la sonda hacia el ovario afecto y nos permite identificar un ovario aumentado de tamaño, con la presencia de edema intra-ovárico (por la ausencia de retorno venoso) y la disminución o ausencia total de flujo sanguíneo en el Doppler, en la mitad de los casos."
+}
+],
+"orden": 3
+}

@@ -1,0 +1,43 @@
+{
+"id": "infeccion-pelvica",
+"titulo": "Infección pélvica",
+"subtitulo": "",
+"fuente": "",
+"area": "Complicaciones TRA",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Infección pélvica.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Infección pélvica.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "La infección pélvica, ya sea localizada en forma de abscesos tubáricos u ováricos, o diseminada en forma de pelviperitonitis, suele ser de origen ++polimicrobiano++, a partir de la llegada de patógenos por vía vaginal en las inseminaciones y transferencias embrionarias pero también por la reactivación de infecciones pélvicas crónicas o por lesiones accidentales de asas intestinales o endometriomas durante la punción folicular para la fecundación in vitro.\nLos patógenos implicados con más frecuencia son **Escherichia coli** y las especies de **Bacteroides** y son factores predisponentes el antecedente de enfermedad inflamatoria pélvica y la presencia de hidrosalpinx o endometriomas.\nEl empleo de ++antisépticos para el lavado vaginal previo a la punción ovárica ha sido objeto de controversia ya que algunos autores apuntaron a una reducción en la tasa de gestación++ tras el lavado vaginal con soluciones de povidona yodada, por lo que en la actualidad se suele realizar un **lavado vaginal abundante con suero fisiológico** como medida previa a la punción.\nLa **asepsia quirúrgica y la profilaxis antibiótica** antes de la punción, especialmente indicada en los casos en los que existen factores predisponentes, contribuyen al hecho de que la aparición de estas infecciones pélvicas en el curso de un tratamiento de fertilidad sea un hecho excepcional."
+},
+{
+"t": "p",
+"x": "La clínica de la infección suele desarrollarse pasado un tiempo de la intervención (entre 1 y 10 semanas post-procedimiento) y suele cursar con ++dolor pélvico, fiebre y signos analíticos de inflamación.++ La presencia de leucorrea no es siempre constante y en un 30% de los casos se puede asociar la presencia de un absceso tubo-ovárico."
+},
+{
+"t": "p",
+"x": "El diagnóstico, además de clínico y analítico, se debe completar con una ecografía transvaginal, que puede poner de manifiesto un engrosamiento de las trompas, la presencia de hidro- o piosalpinx (con una imagen en rueda dentada al obtener un corte transversal de la trompa, en el que se pueden observar punteados refringentes sugerentes de gas producido por bacterias anaerobias) y/o la presencia de líquido libre en el espacio de Douglas."
+},
+{
+"t": "p",
+"x": "El tratamiento debe iniciarse de forma inmediata con antibióticos de amplio espectro por vía intravenosa (ceftriaxona y doxiciclina) y, en el caso de fracaso de los mismos, se debe realizar un drenaje del absceso, ya sea por vía transvaginal guiado por ecografía o mediante una cirugía (laparoscópica o laparotómica)."
+},
+{
+"t": "p",
+"x": "Los cuadros de EIP desarrollados en pacientes en tratamiento de fertilidad suelen ser más graves que los desarrollados por pacientes que no realizan tratamientos y, además, dado que comprometen la integridad del aparato genital interno, suponen un factor empobrecedor del pronóstico reproductivo de la mujer pudiendo conducir a la muerte por sepsis, como se ha descrito en la literatura."
+}
+],
+"orden": 4
+}

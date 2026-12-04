@@ -1,0 +1,47 @@
+{
+"id": "trombosis",
+"titulo": "Trombosis",
+"subtitulo": "",
+"fuente": "",
+"area": "Complicaciones TRA",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Trombosis.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Trombosis.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Una de las complicaciones más temidas de la hiperestimulación ovárica controlada es la trombosis venosa profunda (TVP), por un **aumento de la coagulabilidad de la sangre secundaria al hiperestronismo**."
+},
+{
+"t": "p",
+"x": "De forma habitual se suele producir en el contexto de un SHO que condiciona una pérdida de volumen circulante al tercer espacio, con hemoconcentración e incremento del hematocrito, lo que asociado a la inmovilización por las molestias hipogástricas y el hiperestrogenismo propio de la estimulación, generan un escenario propicio para la trombosis.\nDe hecho, el síndrome de hiperestimulación ovárica incrementa el riesgo de trombosis venosa profunda en un 33%."
+},
+{
+"t": "p",
+"x": "En la mayoría de ocasiones se trata de trombosis de origen venoso en miembros inferiores o en vasos pélvicos, pero en algunos casos graves puede complicarse con un tromboembolismo pulmonar."
+},
+{
+"t": "p",
+"x": "Como medidas profilácticas se recomienda a las pacientes con factores de riesgo, **evitar el reposo absoluto y aplicar métodos de compresión en los miembros inferiores** (medias o vendas elásticas). Además, debemos corregir la hemoconcentración a través del aporte de líquido, así como administrar anticoagulación en forma de heparina de bajo peso molecular (HBPM) a dosis profilácticas."
+},
+{
+"t": "p",
+"x": "El diagnóstico de trombosis venosa es fundamentalmente clínico, por la presencia de dolor y tumefacción en los miembros inferiores. La práctica de un Eco-Doppler venoso permitirá confirmar la localización exacta del bloqueo del flujo venoso."
+},
+{
+"t": "p",
+"x": "El tratamiento inicial de la paciente tiene como objetivo resolver el trombo, impedir su progresión y evitar que se complique con una trombosis pulmonar, lo que requiere anticoagulación con HBPM a dosis terapéuticas, asociada a analgesia, medias de compresión y reposo relativo."
+}
+],
+"orden": 5
+}

@@ -1,0 +1,53 @@
+{
+"id": "complicaciones",
+"titulo": "Complicaciones",
+"subtitulo": "",
+"fuente": "",
+"area": "Complicaciones TRA",
+"actualizada": "2026-12-04",
+"version": 1,
+"pdf": "Complicaciones.pdf",
+"sinonimos": [],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-04",
+"resumen": "Versión inicial (Complicaciones.pdf)."
+}
+],
+"bloques": [
+{
+"t": "p",
+"x": "Los tratamientos aplicados en las técnicas de reproducción asistida son cada vez más seguros, lo que ha hecho que las complicaciones graves se reduzcan a un 0,2% de los ciclos"
+},
+{
+"t": "ol",
+"items": [
+{
+"x": "[[SHO|sho-que-es]]"
+},
+{
+"x": "[[Complicaciones post punción|post-puncion]]"
+},
+{
+"x": "[[Torsión ovárica|torsion-ovarica]]"
+},
+{
+"x": "[[Infección pélvica|infeccion-pelvica]]"
+},
+{
+"x": "[[Trombosis|trombosis]]"
+},
+{
+"x": "Embarazo ectópico"
+},
+{
+"x": "Gestación múltiple"
+}
+]
+}
+],
+"orden": 1
+}
