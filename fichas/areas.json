@@ -1,4 +1,5 @@
 [
  {"id":"general","nombre":"Ginecología general","icono":"gen"},
- {"id":"suelo-pelvico","nombre":"Suelo pélvico y dolor pélvico","icono":"suelo"}
+ {"id":"suelo-pelvico","nombre":"Suelo pélvico y dolor pélvico","icono":"suelo"},
+ {"id":"menopausia","nombre":"Menopausia","icono":"meno"}
 ]
