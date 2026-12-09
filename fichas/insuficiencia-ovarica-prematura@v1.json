@@ -1,0 +1,924 @@
+{
+ "id": "insuficiencia-ovarica-prematura",
+ "titulo": "Insuficiencia ovárica prematura",
+ "subtitulo": "Diagnóstico y manejo con y sin deseo reproductivo",
+ "fuente": "MenoGuía AEEM 2014",
+ "area": "Menopausia",
+ "actualizada": "2026-12-09",
+ "doc": "https://claude.ai/artifact/6T82C8SYQWfP638CWKJ1Cn",
+ "sinonimos": [
+  "IOP",
+  "insuficiencia ovárica primaria",
+  "insuficiencia ovárica precoz",
+  "menopausia precoz",
+  "menopausia prematura",
+  "fallo ovárico precoz",
+  "fallo ovárico prematuro",
+  "POI",
+  "POF",
+  "amenorrea hipergonadotropa",
+  "hipogonadismo hipergonadotrópico",
+  "amenorrea secundaria",
+  "FSH elevada",
+  "síndrome de Turner",
+  "X frágil",
+  "FMR1",
+  "ooforitis autoinmune",
+  "ovodonación",
+  "THS",
+  "terapia hormonal sustitutiva",
+  "preservación de la fertilidad",
+  "vitrificación de ovocitos",
+  "AMH",
+  "reserva ovárica",
+  "quimioterapia",
+  "gonadotoxicidad"
+ ],
+ "version": 1,
+ "fuentes": [
+  {
+   "id": "aeem2014iop",
+   "cita": "Juliá MD, Díaz B, Fontes J, et al. Menopausia precoz. MenoGuía AEEM. 1.ª ed. Barcelona: Aureagràfic; 2014.",
+   "tipo": "Guía base",
+   "base": true
+  }
+ ],
+ "aportes": [],
+ "historial": [
+  {
+   "v": 1,
+   "fecha": "2026-12-09",
+   "resumen": "Versión inicial a partir de la MenoGuía AEEM Menopausia precoz (2014), con sus tres algoritmos como diagramas.",
+   "archivo": "insuficiencia-ovarica-prematura@v1.json"
+  }
+ ],
+ "bloques": [
+  {
+   "t": "h2",
+   "x": "0 · Ficha de la fuente"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Campo",
+    "Contenido"
+   ],
+   "rows": [
+    [
+     "Documento",
+     "MenoGuía AEEM _Menopausia precoz_ (Juliá MD, Díaz B, Fontes J, et al.). 1.ª edición, mayo 2014. Revisión de la literatura hasta mayo de 2014"
+    ],
+    [
+     "Población",
+     "Mujeres menores de 40 años con ausencia de menstruación"
+    ],
+    [
+     "Término",
+     "La guía prefiere **insuficiencia ovárica primaria (IOP)** a menopausia precoz o fallo ovárico prematuro: no implica cese definitivo y remarca el origen ovárico"
+    ],
+    [
+     "Grados",
+     "Sistema GRADE. Solo gradúa 5 recomendaciones (1B y 2B). Aquí: 1B → NE **M** + FR **↑↑**; 2B → NE **M** + FR **↑** (o **↓** si va en contra). Sin grado → «—»"
+    ],
+    [
+     "Algoritmos",
+     "Alg. 1 amenorreas · Alg. 2 diagnóstico de la IOP · Alg. 3 manejo terapéutico. Los umbrales son orientación clínica, no reglas"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Leyenda usada en esta ficha**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**NE / FR:** traducción de GRADE (1 = recomendación fuerte, 2 = débil; B = calidad moderada)."
+    },
+    {
+     "x": "**IOP** insuficiencia ovárica primaria (o prematura) · **THS** terapia hormonal sustitutiva · **AHC** anticoncepción hormonal combinada · **TRA** técnicas de reproducción asistida · **RFA** recuento de folículos antrales · **ECV** enfermedad cardiovascular · **OP** osteoporosis."
+    },
+    {
+     "x": "**Diagramas:** recuadro ciruela = punto de decisión clave; borde verde = conducta final; borde discontinuo = pregunta."
+    },
+    {
+     "x": "**(*)** discrepancia dentro de la propia guía."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "1 · Claves en 30 segundos"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "**Diagnóstico = tríada:** < 40 años + oligo/amenorrea secundaria de 3–6 meses + **FSH > 40 UI/l en 2 determinaciones separadas ≥ 1 mes** (± estradiol < 50 pg/ml). No hace falta amenorrea."
+    },
+    {
+     "x": "**Antes de nada:** descartar embarazo y medir TSH y prolactina (algoritmo de amenorrea)."
+    },
+    {
+     "x": "**No es definitiva:** la función reaparece en ~20 % y hay **embarazo espontáneo en el 5–10 %**."
+    },
+    {
+     "x": "**Estudio etiológico dirigido:** cariotipo y premutación FMR1 si sospecha genética; Ac antiadrenales y antitiroideos si sospecha autoinmune con cariotipo normal. La mayoría son idiopáticas (63 %)."
+    },
+    {
+     "x": "**Valorar desde el diagnóstico:** densitometría, calidad de vida, esfera psicológica y sexual y reserva folicular."
+    },
+    {
+     "x": "**Sin deseo genésico: THS desde el diagnóstico hasta ~50 años** (1B). Cualquier THS o AHC vale (2B). No andrógenos si la función adrenal es normal (2B)."
+    },
+    {
+     "x": "**Con deseo genésico:** la opción eficaz es **ovodonación o embriodonación**. Ningún tratamiento con óvulos propios ha demostrado eficacia (2B)."
+    },
+    {
+     "x": "**No busca embarazo pero puede quedarse:** anticoncepción, preferentemente **AHC** (2B)."
+    },
+    {
+     "x": "**Antes de QT, RT o cirugía gonadotóxica:** informar y ofrecer preservación; lo más eficiente es **vitrificar ovocitos o embriones**."
+    },
+    {
+     "x": "**Turner:** valoración cardiovascular antes de la ovodonación."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "2 · Diagnóstico"
+  },
+  {
+   "t": "h3",
+   "x": "2.1 Criterios diagnósticos"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Criterio",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Edad",
+     "Menor de 40 años"
+    ],
+    [
+     "Ciclo",
+     "Oligo/amenorrea secundaria de **3–6 meses** de evolución (*)"
+    ],
+    [
+     "FSH",
+     "**> 40 UI/l** en **dos determinaciones separadas al menos un mes**"
+    ],
+    [
+     "Estradiol",
+     "< 50 pg/ml (el sumario lo pone como «±», apoya pero no es imprescindible)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "(*) La tabla 7 de la guía dice «al menos cuatro meses»; el texto y el sumario dicen 3–6 meses."
+  },
+  {
+   "t": "p",
+   "x": "**No hace falta amenorrea:** la función ovárica intermitente es frecuente, con reglas espontáneas incluso años después. El 50–75 % de las IOP espontáneas conserva algo de producción hormonal, así que la ausencia de sofocos no descarta el diagnóstico. El 85 % tiene clínica de hipoestrogenismo (sofocos, insomnio, ánimo, concentración, libido, sequedad vaginal)."
+  },
+  {
+   "t": "h3",
+   "x": "2.2 Algoritmo 1 · Amenorrea: de dónde partir"
+  },
+  {
+   "t": "algo",
+   "titulo": "Algoritmo 1 · Amenorreas",
+   "raiz": {
+    "x": "**Amenorrea**",
+    "items": [
+     "Anamnesis y exploración",
+     "Test de embarazo y TSH",
+     "FSH, estradiol y prolactina"
+    ],
+    "hijos": [
+     {
+      "via": "Test de embarazo +",
+      "x": "Embarazo",
+      "tipo": "fin"
+     },
+     {
+      "via": "TSH ↑",
+      "x": "Estudio de hipotiroidismo",
+      "tipo": "fin"
+     },
+     {
+      "via": "PRL elevada",
+      "x": "Estudio de hiperprolactinemia",
+      "tag": "Amenorrea central",
+      "tipo": "fin"
+     },
+     {
+      "via": "FSH normal o baja",
+      "x": "Grosor endometrial y/o test de gestágenos",
+      "tipo": "preg",
+      "hijos": [
+       {
+        "via": "Endometrio < 5 mm* y/o gestágenos (−)",
+        "x": "Test de estrógenos + progesterona (según clínica)",
+        "tipo": "preg",
+        "hijos": [
+         {
+          "via": "Positivo",
+          "x": "Estudio hipotálamo-hipofisario",
+          "tag": "Amenorrea central",
+          "tipo": "fin"
+         },
+         {
+          "via": "Negativo",
+          "x": "Estudio del tracto genital",
+          "tag": "Amenorrea genital",
+          "tipo": "fin"
+         }
+        ]
+       },
+       {
+        "via": "Endometrio > 5 mm y/o gestágenos (+)",
+        "x": "Estudio de ovario poliquístico",
+        "tag": "Amenorrea gonadal",
+        "tipo": "fin"
+       }
+      ]
+     },
+     {
+      "via": "FSH elevada",
+      "x": "**Estudio de fallo ovárico** → algoritmo 2",
+      "tag": "Amenorrea gonadal",
+      "tipo": "clave"
+     }
+    ]
+   },
+   "nota": "* Salvo anomalías del tracto genital inferior (vagina o vulva): son amenorreas genitales en las que el endometrio puede medir > 5 mm."
+  },
+  {
+   "t": "h3",
+   "x": "2.3 Algoritmo 2 · Diagnóstico de la IOP"
+  },
+  {
+   "t": "algo",
+   "titulo": "Algoritmo 2 · Diagnóstico de la IOP",
+   "raiz": {
+    "x": "**Irregularidad menstrual o amenorrea en < 40 años**",
+    "hijos": [
+     {
+      "via": "Anamnesis personal y familiar · exploración general y ginecológica · ecografía (RFA y endometrio) · test de embarazo",
+      "x": "Sospecha de IOP",
+      "tipo": "preg",
+      "hijos": [
+       {
+        "via": "2 determinaciones de FSH > 40 mUI/ml",
+        "x": "**IOP confirmada**",
+        "tipo": "clave",
+        "hijos": [
+         {
+          "via": "Etiología",
+          "x": "Según la sospecha",
+          "tipo": "preg",
+          "hijos": [
+           {
+            "x": "Causa genética",
+            "items": [
+             "Cariotipo",
+             "Premutación del gen _FMR1_"
+            ]
+           },
+           {
+            "x": "Causa autoinmune",
+            "items": [
+             "Ac antiadrenales",
+             "Ac antitiroideos"
+            ]
+           },
+           {
+            "x": "Iatrogénica",
+            "items": [
+             "Protocolo de preservación de la fertilidad"
+            ],
+            "tipo": "fin"
+           }
+          ]
+         },
+         {
+          "via": "Impregnación estrogénica",
+          "x": "Estradiol < 50 pg/ml",
+          "hijos": [
+           {
+            "x": "**THS**",
+            "tipo": "fin"
+           }
+          ]
+         },
+         {
+          "via": "Valoración sintomática, reproductiva y de riesgos a largo plazo",
+          "x": "A todas",
+          "items": [
+           "Escala de calidad de vida",
+           "Valoración psicológica y sexual",
+           "Densitometría ósea",
+           "Test de reserva folicular"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "t": "h3",
+   "x": "2.4 Evaluación inicial"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Historia:** antecedentes familiares de IOP o enfermedades autoinmunes, edad de la menarquia y edad de menopausia de la madre."
+    },
+    {
+     "x": "**Exploración** general y ginecológica."
+    },
+    {
+     "x": "**Laboratorio:** FSH y LH elevadas, estradiol bajo, TSH, T3 y T4 libre normales, prolactina normal. Puede coexistir cierto hiperandrogenismo suprarrenal."
+    },
+    {
+     "x": "**Ecografía transvaginal:** ausencia o pocos folículos antrales en ambos ovarios; endometrio fino o lineal."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "2.5 Pruebas según sospecha"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Prueba",
+    "Cuándo pedirla"
+   ],
+   "rows": [
+    [
+     "Cariotipo y premutación FMR1",
+     "Antecedentes familiares de X frágil, retraso mental inexplicable o demencia, o IOP familiar (≈ 14 % tienen premutación FMR1). Premutación = 55–200 repeticiones CGG"
+    ],
+    [
+     "Ac antiadrenales y antitiroideos",
+     "Sospecha de causa autoinmune con cariotipo normal (la tabla 7 incluye la 21-hidroxilasa)"
+    ],
+    [
+     "Estudio inmunológico amplio",
+     "No de rutina; solo si hay sospecha clínica de enfermedad autoinmune asociada. Inespecíficos: ANA, anti músculo liso, anti células parietales, antimitocondriales. Órgano-específicos: antiadrenales, antitiroglobulina, antimicrosomales, antiovario, anticardiolipina, anticoagulante lúpico, anti-β2"
+    ],
+    [
+     "Ac antiovario",
+     "Especificidad demasiado baja para diagnosticar IOP (también positivos sin IOP y en la posmenopausia)"
+    ],
+    [
+     "Cultivos o serologías",
+     "Si el contexto sugiere causa infecciosa (parotiditis, herpes zóster, VIH, tuberculosis…)"
+    ],
+    [
+     "Densitometría ósea",
+     "En la valoración de riesgos a largo plazo de toda IOP confirmada"
+    ],
+    [
+     "AMH y RFA",
+     "Reserva ovárica y pronóstico reproductivo. AMH preferible a FSH, estradiol o inhibinas"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "2.6 Reserva ovárica de un vistazo"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Más exactos:** RFA ecográfico y AMH."
+    },
+    {
+     "x": "**Más baratos:** RFA y FSH + estradiol basales (días 1–3 del ciclo)."
+    },
+    {
+     "x": "**Abandonar los test dinámicos** (clomifeno, FSH exógena, análogos de GnRH): no aportan más y son caros."
+    },
+    {
+     "x": "Hoy solo sirven para el **pronóstico reproductivo** en mujeres que van a un tratamiento de fertilidad."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "2.7 Estados clínicos"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Estado",
+    "FSH · fecundidad · reglas"
+   ],
+   "rows": [
+    [
+     "Oculto",
+     "FSH normal · fecundidad reducida · reglas regulares. Esterilidad por baja reserva sin otros síntomas"
+    ],
+    [
+     "Bioquímico",
+     "FSH elevada · fecundidad reducida · reglas regulares"
+    ],
+    [
+     "Evidente",
+     "FSH elevada · fecundidad reducida · reglas irregulares o ausentes"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "2.8 Causas y frecuencia"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Causa",
+    "Frecuencia y ejemplos"
+   ],
+   "rows": [
+    [
+     "Desconocida",
+     "63 %"
+    ],
+    [
+     "Cromosoma X",
+     "13 %. Turner y mosaicos (agotamiento folicular acelerado), trisomía X, deleciones Xp/Xq, translocaciones. Premutación FMR1: hasta 25 % de IOP en portadoras"
+    ],
+    [
+     "Iatrogénica",
+     "12 %. Cirugía (anexectomía, endometriosis), radioterapia (2 Gy ya son letales para los ovocitos), quimioterapia (sobre todo alquilantes)"
+    ],
+    [
+     "Mutaciones génicas",
+     "6 %. FSHR, LHR, FOXL2, NR5A1, BMP15, GNAS, CYP17A1, aromatasa, galactosemia"
+    ],
+    [
+     "Autoinmune",
+     "4 % (*). Afecta a menudo a tiroides y suprarrenal; también DM1, Addison, LES, artritis reumatoide, miastenia, vitíligo, Sjögren…"
+    ],
+    [
+     "Sistémicas y sindrómicas",
+     "2 %"
+    ],
+    [
+     "Ambientales e infecciosas",
+     "Tabaco, metales pesados, disolventes, pesticidas, plásticos; parotiditis, VIH, tuberculosis. Evidencia escasa"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "(*) El texto de etiopatogenia dice que 1–2 de cada 10 IOP se relacionan con autoinmunidad; la lista de frecuencias y el sumario dan un 4 %."
+  },
+  {
+   "t": "h3",
+   "x": "2.9 Riesgo gonadotóxico"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Riesgo",
+    "Tratamientos"
+   ],
+   "rows": [
+    [
+     "Alto",
+     "Irradiación total o pélvica; QT intensiva para trasplante de médula; QT alquilante del Hodgkin; sarcoma de partes blandas metastásico; cáncer de mama. Fármacos: ciclofosfamida, ifosfamida, busulfano, melfalán, procarbazina, dacarbazina, carmustina, lomustina, tiotepa, clorambucilo, mostaza nitrogenada"
+    ],
+    [
+     "Medio",
+     "LMA, hepatoblastoma, osteosarcoma, Ewing, sarcoma de partes blandas no metastásico, linfoma no Hodgkin, tumor cerebral con RT > 24 Gy. Fármacos: cisplatino, carboplatino, doxorrubicina, etopósido"
+    ],
+    [
+     "Bajo",
+     "LLA, Wilms, sarcoma de partes blandas estadio I, germinales sin RT, retinoblastoma, tumor cerebral con cirugía o RT < 24 Gy. Fármacos: vincristina, metotrexato, 5-FU, dactinomicina, bleomicina, mercaptopurina, vinblastina, prednisona, interferón α"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "El daño es mayor con alquilantes, con dosis más altas y cuanto mayor es la paciente."
+  },
+  {
+   "t": "h2",
+   "x": "3 · Tratamiento"
+  },
+  {
+   "t": "h3",
+   "x": "3.1 Algoritmo 3 · Manejo terapéutico"
+  },
+  {
+   "t": "algo",
+   "titulo": "Algoritmo 3 · Manejo terapéutico de la IOP",
+   "raiz": {
+    "x": "**Todas las pacientes con IOP**",
+    "items": [
+     "Hábitos saludables",
+     "Ácido fólico, calcio y vitamina D",
+     "Apoyo psicoemocional"
+    ],
+    "hijos": [
+     {
+      "via": "Según el deseo genésico",
+      "x": "¿Deseo de embarazo?",
+      "tipo": "preg",
+      "hijos": [
+       {
+        "via": "Sí",
+        "x": "Estudio de reserva folicular",
+        "hijos": [
+         {
+          "x": "**THS** (impregnación previa)",
+          "hijos": [
+           {
+            "x": "**TRA**",
+            "tipo": "fin",
+            "items": [
+             "Protocolos de bajas respondedoras",
+             "**Donación de ovocitos o embriones**",
+             "Adopción"
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "via": "No",
+        "x": "¿Riesgo de embarazo espontáneo?",
+        "tipo": "preg",
+        "hijos": [
+         {
+          "via": "No",
+          "x": "**THS**",
+          "tipo": "fin",
+          "items": [
+           "Hasta ~50 años"
+          ]
+         },
+         {
+          "via": "Sí",
+          "x": "**AHC**",
+          "tipo": "fin"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "via": "Consideraciones especiales según la causa",
+      "x": "Además…",
+      "tipo": "preg",
+      "hijos": [
+       {
+        "x": "IOP iatrogénica",
+        "items": [
+         "Protocolo de preservación de la fertilidad"
+        ]
+       },
+       {
+        "x": "IOP autoinmune",
+        "items": [
+         "Estudio de otras enfermedades autoinmunes y de los riesgos del embarazo",
+         "Corticoides"
+        ]
+       },
+       {
+        "x": "IOP genética (Turner)",
+        "items": [
+         "Riesgo de ECV",
+         "THS previa"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "nota": "THS: terapia hormonal sustitutiva · TRA: técnicas de reproducción asistida · AHC: anticoncepción hormonal combinada."
+  },
+  {
+   "t": "h3",
+   "x": "3.2 Sin deseo reproductivo: THS"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "THS",
+     "De elección para aliviar el hipoestrogenismo y prevenir sus consecuencias, sobre todo la OP. Empezar en cuanto se diagnostica",
+     "M",
+     "↑↑"
+    ],
+    [
+     "Hasta ~50 años",
+     "Mantener hasta la edad media de la menopausia natural (también lo pide el consenso mundial de 2013)",
+     "M",
+     "↑"
+    ],
+    [
+     "Formulación",
+     "Cualquier THS o AHC es válida. No hay dosis ni preparado de elección: el más cómodo, para mejorar el cumplimiento",
+     "M",
+     "↑"
+    ],
+    [
+     "Andrógenos",
+     "**No** usar reemplazo androgénico en la IOP espontánea con función adrenal normal",
+     "M",
+     "↓"
+    ],
+    [
+     "Control anual",
+     "Monitorizar el tratamiento y detectar patología asociada o nueva",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "La THS previene o retrasa la ECV, la OP y las fracturas, y la depresión y la demencia."
+  },
+  {
+   "t": "h3",
+   "x": "3.3 Antes de la THS: contraindicaciones"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Situación",
+    "Actitud"
+   ],
+   "rows": [
+    [
+     "Contraindicada",
+     "ECV, cáncer de mama o trombosis venosa profunda, actuales o previas"
+    ],
+    [
+     "Esperar a la remisión",
+     "Esclerosis múltiple, melanoma, porfiria, lupus, endometriosis, hipertensión, hepatopatía"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.4 Si no puede usar THS"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Problema",
+    "Opciones"
+   ],
+   "rows": [
+    [
+     "Sofocos",
+     "Isoflavonas o _Cimicifuga racemosa_ (si no hay cáncer de mama u hormonodependiente); gabapentina, ISRS o clonidina. Reducir dosis poco a poco tras 1–2 años"
+    ],
+    [
+     "Atrofia vaginal",
+     "Actividad sexual regular, dejar el tabaco, hidratantes vaginales + lubricantes en el coito, ejercicios de suelo pélvico, tratar ansiedad o depresión. Estrógenos locales a muy baja dosis si cáncer de mama de bajo riesgo, tamoxifeno o fracaso de hidratantes (consensuado con oncología). **Nunca** estrógenos sistémicos ni locales con inhibidores de la aromatasa"
+    ],
+    [
+     "Osteoporosis",
+     "**SERM** (raloxifeno o bazedoxifeno) de elección, salvo riesgo trombótico, antes que bisfosfonatos; cambiar a un antifractura más potente cuando haga falta. Alendronato a largo plazo: vacaciones terapéuticas o terapia secuencial"
+    ],
+    [
+     "Anticoncepción con cáncer de mama",
+     "Barrera o DIU de cobre. Solo gestágenos si el beneficio supera el riesgo de recidiva. No anticoncepción hormonal combinada"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.5 Medidas generales para todas"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "Ejercicio físico regular con ejercicios de resistencia; dejar tabaco y tóxicos."
+    },
+    {
+     "x": "Dieta con omega-3, lácteos y calcio; tomar el sol a diario."
+    },
+    {
+     "x": "**Calcio** hasta 1.200 mg/día (dieta + suplemento) y **vitamina D** 800 UI/día; ácido fólico (algoritmo 3)."
+    },
+    {
+     "x": "**Apoyo psicológico:** explicar la naturaleza del cuadro en más de una visita, dar tiempo, resolver dudas y facilitar fuentes de información; psicoterapeuta si hace falta, sobre todo en las más jóvenes."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.6 Con deseo reproductivo"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "Ovodonación o embriodonación",
+     "La mejor opción y la única realmente eficaz",
+     "—",
+     "—"
+    ],
+    [
+     "Inducción de la ovulación con óvulos propios",
+     "No hay agentes con eficacia probada en la IOP",
+     "M",
+     "↓"
+    ],
+    [
+     "Estrogenización previa",
+     "Bajar la FSH antes de estimular. ECA: etinilestradiol 0,05 mg/8 h 2 semanas antes de FSHr → ovulación 32 % vs 0 % al bajar FSH < 15 mUI/ml. Buenos resultados solo en estudios aislados",
+     "—",
+     "—"
+    ],
+    [
+     "THS previa en Turner",
+     "Imprescindible para el crecimiento uterino antes de transferir embriones",
+     "—",
+     "—"
+    ],
+    [
+     "DHEA",
+     "Éxito variable en bajas respondedoras (ECA pequeño: 25 mg/8 h 16 semanas, ↑ RFA y volumen ovárico)",
+     "—",
+     "—"
+    ],
+    [
+     "Agonistas GnRH, antagonistas, clomifeno",
+     "Los agonistas no mejoran la ovulación; antagonistas y clomifeno pueden ser perjudiciales",
+     "—",
+     "—"
+    ],
+    [
+     "Corticoides",
+     "Solo en la IOP autoinmune, por sus efectos secundarios",
+     "—",
+     "—"
+    ],
+    [
+     "Otras vías",
+     "Esperar embarazo espontáneo, adopción, acogida o vivir sin hijos",
+     "—",
+     "—"
+    ],
+    [
+     "Turner",
+     "Valoración cardiovascular antes de la ovodonación por el riesgo de ECV en el embarazo",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.7 Preservación de la fertilidad"
+  },
+  {
+   "t": "p",
+   "x": "Toda mujer en edad fértil que vaya a recibir cirugía, RT o QT gonadotóxica debe ser **informada del riesgo y de las técnicas antes de empezar**."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Técnica (de más a menos evidencia)",
+    "Comentario"
+   ],
+   "rows": [
+    [
+     "1 · Vitrificación de ovocitos",
+     "Supervivencia 97 %, gestación 65,2 %. Requiere estimulación + FIV; en tumor hormonodependiente, estimular con inhibidores de la aromatasa. Sin los problemas éticos de los embriones"
+    ],
+    [
+     "2 · Vitrificación de embriones",
+     "La de mayor experiencia; tasas como con embriones frescos. No en menores de edad"
+    ],
+    [
+     "3 · Corteza ovárica",
+     "Laparoscopia y trasplante orto o heterotópico. La más recomendable en niñas. Aún experimental"
+    ],
+    [
+     "4 · Maduración in vitro",
+     "Punción de folículos antrales pequeños sin estimular"
+    ],
+    [
+     "5 · Agonistas GnRH durante la QT",
+     "Metaanálisis a favor; podría usarse en cáncer de mama, siempre detrás de las anteriores. Evidencia limitada"
+    ],
+    [
+     "6 · Transposición ovárica",
+     "Laparoscópica, si la RT alcanza los ovarios. Eficacia del 16 al 90 %"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Para las técnicas 3 a 6 no hay evidencia suficiente para dar grado de recomendación. **BRCA1/2:** la anexectomía profiláctica puede posponerse hasta cumplir el deseo genésico (el riesgo sube desde los 35 años o 10 años antes de la edad del cáncer de ovario familiar)."
+  },
+  {
+   "t": "h3",
+   "x": "3.8 Anticoncepción"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "AHC",
+     "Si no desea embarazo: la función reaparece en ~20 % y hay embarazo en 5–10 %. Preferentemente hormonal combinada",
+     "M",
+     "↑"
+    ],
+    [
+     "Edad",
+     "No es motivo para negar AHC; sí el tabaco o una contraindicación de estrógenos (tumor hormonodependiente, ECV, riesgo trombótico)",
+     "—",
+     "—"
+    ],
+    [
+     "Estrógenos naturales",
+     "Algunas guías los prefieren: menos riesgo trombótico y menos sangrado",
+     "—",
+     "—"
+    ],
+    [
+     "Cuándo suspender",
+     "Decisión individual: ninguna prueba confirma cuándo cesa la función ovárica",
+     "—",
+     "—"
+    ],
+    [
+     "Controles",
+     "No hacen falta controles periódicos específicos por usar AHC",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "4 · Seguimiento y derivación"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Comunicar en varias visitas:** información detallada, apoyo emocional y psicoterapeuta si hace falta, sobre todo en jóvenes o con deseo genésico no cumplido."
+    },
+    {
+     "x": "**Control anual** si toma THS: cumplimiento y patología asociada o nueva."
+    },
+    {
+     "x": "**Riesgos a largo plazo** (mayores cuanto más joven y más brusca, como la quirúrgica): ECV (lípidos, insulina, endotelio), OP (crítica si no alcanzó el pico de masa ósea), ánimo y cognición (más deterioro cognitivo, Parkinson y demencia), función sexual (menos excitación, dispareunia), tiroides y suprarrenal."
+    },
+    {
+     "x": "**Recordar que la función puede volver:** anticoncepción si no desea gestación."
+    },
+    {
+     "x": "**Derivar a reproducción:** si desea gestación (ovodonación, protocolos de bajas respondedoras) o antes de un tratamiento gonadotóxico (preservación)."
+    },
+    {
+     "x": "**Derivar a especialista** si hay comorbilidad compleja (alcance de la guía). En Turner, cardiología antes de la ovodonación."
+    }
+   ]
+  }
+ ]
+}

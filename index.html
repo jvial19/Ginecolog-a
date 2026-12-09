@@ -136,6 +136,22 @@ details.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:cen
 .tile b{font-size:16.5px;line-height:1.2}.tile span{font-size:13.5px;color:var(--mut)}
 .ahead{display:flex;align-items:center;gap:12px;margin:4px 0 14px}.ahead .ic{width:48px;height:48px;border-radius:12px;background:light-dark(#f6e3ee,#3d1630);color:var(--plum);display:grid;place-items:center;flex:none}
 .ahead h2{font-size:26px;line-height:1.1;margin:0}.ahead p{margin:2px 0 0;color:var(--mut);font-size:14px}
+.algo{margin:12px 0 18px;padding:12px;border:1px solid var(--line);border-radius:14px;background:var(--soft);scroll-margin-top:130px}
+.algo figcaption{font-weight:700;font-size:14.5px;color:var(--plum);margin:0 0 8px}
+.an{display:flex;flex-direction:column}
+.nd{background:var(--bg);border:1.5px solid var(--plum);border-radius:10px;padding:8px 10px;font-size:15px;line-height:1.35;text-align:center;scroll-margin-top:130px}
+.nd ul{text-align:left;margin:5px 0 0;padding-left:1.1em;font-size:14px}.nd li{margin:2px 0}
+.nd.clave{background:var(--plum);color:var(--bg)}.nd.clave li::marker{color:var(--bg)}
+.nd.fin{border:2.5px solid var(--fav)}.nd.preg{border-style:dashed;font-weight:700}
+.av{align-self:center;text-align:center;font-size:13.5px;font-weight:700;color:var(--mut);padding:3px 6px 3px;line-height:1.3}
+.av b.ar{color:var(--plum);font-size:16px}
+.ab{display:grid;gap:8px}
+.ab.multi{grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px 10px;margin-top:6px}
+.ab.multi>.an{border-left:3px solid light-dark(#dcb3c9,#6a2a4d);padding-left:8px}
+.ab.multi>.an>.av{align-self:flex-start;text-align:left;padding-left:0}
+.atag{display:block;margin-top:5px;font-size:11.5px;font-weight:700;color:var(--plum);text-transform:uppercase;letter-spacing:.04em}
+.nd.clave .atag{color:var(--bg)}
+.anote{font-size:13.5px;color:var(--mut);margin:8px 0 0}
 .err{background:var(--warnbg);padding:14px;border-radius:12px}
 @media(max-width:600px){.brand h1 small{display:none}.chips{top:calc(64px + env(safe-area-inset-top))}section.s>h3{font-size:22px}.ne,.fr{min-width:30px;height:26px;font-size:13px}dl.kv{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.flash,.rec.flash{animation:none}html{scroll-behavior:auto}}
@@ -225,8 +241,13 @@ function sections(f){
   for(const b of f.bloques){if(b.t==='h2'){s={title:b.x.replace(/^\d+\s*·\s*/,''),num:(b.x.match(/^(\d+)/)||[])[1],blocks:[]};out.push(s)}else if(s)s.blocks.push(b)}
   return out;
 }
+function algoWalk(n,f,k={i:0}){f(n,k.i++);(n.hijos||[]).forEach(h=>algoWalk(h,f,k))}
+function algoHtml(b,id){let k=0;
+  const node=n=>{const nid=`${id}-${k++}`;return`<div class="an">${n.via!==undefined||k>1?`<div class="av"><b class="ar">↓</b>${n.via?' '+fmt(n.via):''}</div>`:''}<div class="nd ${n.tipo||''}" id="${nid}">${fmt(n.x)}${n.items?`<ul>${n.items.map(x=>`<li>${fmt(x)}</li>`).join('')}</ul>`:''}${n.tag?`<span class="atag">${esc(n.tag)}</span>`:''}</div>${n.hijos?`<div class="ab${n.hijos.length>1?' multi':''}">${n.hijos.map(node).join('')}</div>`:''}</div>`};
+  return`<figure class="algo" id="${id}"><figcaption>${fmt(b.titulo)}</figcaption>${node(b.raiz)}${b.nota?`<p class="anote">${fmt(b.nota)}</p>`:''}</figure>`}
 function blockHtml(b,fid,si,bi){
   const id=`${fid}-${si}-${bi}`;
+  if(b.t==='algo')return algoHtml(b,id);
   if(b.t==='h3')return`<h4 id="${id}">${fmt(b.x)}</h4>`;
   if(b.t==='p')return`<p id="${id}">${fmt(b.x)}</p>`;
   if(b.t==='ol'||b.t==='ul')return`<${b.t} id="${id}">${b.items.map((it,i)=>`<li id="${id}-${i}">${fmt(it.x)}${it.sub?'<ul>'+it.sub.map(x=>`<li>${fmt(x)}</li>`).join('')+'</ul>':''}</li>`).join('')}</${b.t}>`;
@@ -277,6 +298,7 @@ function indexFicha(f){
       const where=sub===s.title?s.title:s.title+' › '+sub;
       if(b.t==='p')units.push({f,w:8,txt:norm(b.x),where,show:b.x,id});
       if(b.t==='ol'||b.t==='ul')b.items.forEach((it,i)=>units.push({f,w:10,txt:norm(it.x+' '+(it.sub||[]).join(' ')),where,show:it.x,id:`${id}-${i}`}));
+      if(b.t==='algo'){units.push({f,w:20,txt:norm(b.titulo),where,show:b.titulo,id});algoWalk(b.raiz,(n,i)=>units.push({f,w:10,txt:norm([b.titulo,n.via||'',n.x,...(n.items||[]),n.tag||''].join(' ')),where:where+' › '+plain(b.titulo),show:(n.via?n.via+' → ':'')+n.x,id:`${id}-${i}`}))}
       if(b.t==='table')b.rows.forEach((r,i)=>units.push({f,w:14,head:norm(r[0]),txt:norm(r.join(' ')),where,show:`**${plain(r[0])}** · ${plain(r[1])}`,id:`${id}-${i}`}));
     })});
 }
