@@ -152,6 +152,19 @@ details.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:cen
 .atag{display:block;margin-top:5px;font-size:11.5px;font-weight:700;color:var(--plum);text-transform:uppercase;letter-spacing:.04em}
 .nd.clave .atag{color:var(--bg)}
 .anote{font-size:13.5px;color:var(--mut);margin:8px 0 0}
+.svgalgo{padding:12px 0 10px;background:var(--bg)}
+.svgalgo figcaption{padding:0 12px}
+.svgalgo .sv{overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 8px}
+.svgalgo svg{display:block;width:100%;min-width:640px;height:auto;font-family:inherit;font-size:17px}
+.svgalgo text{white-space:pre}.svgalgo .st{fill:var(--ink)}.svgalgo .sm{font-size:14.5px}.svgalgo text.sm{fill:var(--mut)}
+.svgalgo .sp{fill:var(--plum);font-weight:700}
+.svgalgo .sr{fill:var(--con);font-weight:700}
+.svgalgo .sb{fill:var(--bg);stroke:var(--plum);stroke-width:1.6}
+.svgalgo .sk{fill:light-dark(#f6e3ee,#3d1630);stroke-width:2.2}
+.svgalgo .sf{fill:var(--plum);stroke:none}.svgalgo .sw{fill:var(--bg);font-weight:700}
+.svgalgo .sl{stroke:var(--plum);stroke-width:1.6}.svgalgo .sh{fill:var(--plum)}
+.svgalgo .hint{display:none;font-size:12.5px;color:var(--mut);margin:6px 12px 0}
+@media(max-width:700px){.svgalgo .hint{display:block}}
 .err{background:var(--warnbg);padding:14px;border-radius:12px}
 @media(max-width:600px){.brand h1 small{display:none}.chips{top:calc(64px + env(safe-area-inset-top))}section.s>h3{font-size:22px}.ne,.fr{min-width:30px;height:26px;font-size:13px}dl.kv{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.flash,.rec.flash{animation:none}html{scroll-behavior:auto}}
@@ -248,6 +261,7 @@ function algoHtml(b,id){let k=0;
 function blockHtml(b,fid,si,bi){
   const id=`${fid}-${si}-${bi}`;
   if(b.t==='algo')return algoHtml(b,id);
+  if(b.t==='svg')return`<figure class="algo svgalgo" id="${id}"><figcaption>${fmt(b.titulo)}</figcaption><div class="sv">${b.svg}</div><p class="hint">Desliza para ver todo el algoritmo o gira el móvil.</p></figure>`;
   if(b.t==='h3')return`<h4 id="${id}">${fmt(b.x)}</h4>`;
   if(b.t==='p')return`<p id="${id}">${fmt(b.x)}</p>`;
   if(b.t==='ol'||b.t==='ul')return`<${b.t} id="${id}">${b.items.map((it,i)=>`<li id="${id}-${i}">${fmt(it.x)}${it.sub?'<ul>'+it.sub.map(x=>`<li>${fmt(x)}</li>`).join('')+'</ul>':''}</li>`).join('')}</${b.t}>`;
@@ -299,6 +313,7 @@ function indexFicha(f){
       if(b.t==='p')units.push({f,w:8,txt:norm(b.x),where,show:b.x,id});
       if(b.t==='ol'||b.t==='ul')b.items.forEach((it,i)=>units.push({f,w:10,txt:norm(it.x+' '+(it.sub||[]).join(' ')),where,show:it.x,id:`${id}-${i}`}));
       if(b.t==='algo'){units.push({f,w:20,txt:norm(b.titulo),where,show:b.titulo,id});algoWalk(b.raiz,(n,i)=>units.push({f,w:10,txt:norm([b.titulo,n.via||'',n.x,...(n.items||[]),n.tag||''].join(' ')),where:where+' › '+plain(b.titulo),show:(n.via?n.via+' → ':'')+n.x,id:`${id}-${i}`}))}
+      if(b.t==='svg')units.push({f,w:16,txt:norm(b.titulo+' '+((b.svg.match(/aria-label="([^"]*)"/)||[])[1]||'')),where,show:b.titulo,id});
       if(b.t==='table')b.rows.forEach((r,i)=>units.push({f,w:14,head:norm(r[0]),txt:norm(r.join(' ')),where,show:`**${plain(r[0])}** · ${plain(r[1])}`,id:`${id}-${i}`}));
     })});
 }
