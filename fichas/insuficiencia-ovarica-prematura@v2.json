@@ -1,0 +1,716 @@
+{
+ "id": "insuficiencia-ovarica-prematura",
+ "titulo": "Insuficiencia ovárica prematura",
+ "subtitulo": "Diagnóstico y manejo con y sin deseo reproductivo",
+ "fuente": "MenoGuía AEEM 2014",
+ "area": "Menopausia",
+ "actualizada": "2026-12-10",
+ "doc": "https://claude.ai/artifact/6T82C8SYQWfP638CWKJ1Cn",
+ "sinonimos": [
+  "IOP",
+  "insuficiencia ovárica primaria",
+  "insuficiencia ovárica precoz",
+  "menopausia precoz",
+  "menopausia prematura",
+  "fallo ovárico precoz",
+  "fallo ovárico prematuro",
+  "POI",
+  "POF",
+  "amenorrea hipergonadotropa",
+  "hipogonadismo hipergonadotrópico",
+  "amenorrea secundaria",
+  "FSH elevada",
+  "síndrome de Turner",
+  "X frágil",
+  "FMR1",
+  "ooforitis autoinmune",
+  "ovodonación",
+  "THS",
+  "terapia hormonal sustitutiva",
+  "preservación de la fertilidad",
+  "vitrificación de ovocitos",
+  "AMH",
+  "reserva ovárica",
+  "quimioterapia",
+  "gonadotoxicidad"
+ ],
+ "version": 2,
+ "fuentes": [
+  {
+   "id": "aeem2014iop",
+   "cita": "Juliá MD, Díaz B, Fontes J, et al. Menopausia precoz. MenoGuía AEEM. 1.ª ed. Barcelona: Aureagràfic; 2014.",
+   "tipo": "Guía base",
+   "base": true
+  }
+ ],
+ "aportes": [],
+ "historial": [
+  {
+   "v": 1,
+   "fecha": "2026-12-09",
+   "resumen": "Versión inicial a partir de la MenoGuía AEEM Menopausia precoz (2014), con sus tres algoritmos como diagramas.",
+   "archivo": "insuficiencia-ovarica-prematura@v1.json"
+  },
+  {
+   "v": 2,
+   "fecha": "2026-12-10",
+   "resumen": "Algoritmos 1, 2 y 3 redibujados con la misma disposición que en la MenoGuía (cajas, ramas y textos del PDF), con los colores de la app. El contenido de la ficha no cambia.",
+   "archivo": "insuficiencia-ovarica-prematura@v2.json"
+  }
+ ],
+ "bloques": [
+  {
+   "t": "h2",
+   "x": "0 · Ficha de la fuente"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Campo",
+    "Contenido"
+   ],
+   "rows": [
+    [
+     "Documento",
+     "MenoGuía AEEM _Menopausia precoz_ (Juliá MD, Díaz B, Fontes J, et al.). 1.ª edición, mayo 2014. Revisión de la literatura hasta mayo de 2014"
+    ],
+    [
+     "Población",
+     "Mujeres menores de 40 años con ausencia de menstruación"
+    ],
+    [
+     "Término",
+     "La guía prefiere **insuficiencia ovárica primaria (IOP)** a menopausia precoz o fallo ovárico prematuro: no implica cese definitivo y remarca el origen ovárico"
+    ],
+    [
+     "Grados",
+     "Sistema GRADE. Solo gradúa 5 recomendaciones (1B y 2B). Aquí: 1B → NE **M** + FR **↑↑**; 2B → NE **M** + FR **↑** (o **↓** si va en contra). Sin grado → «—»"
+    ],
+    [
+     "Algoritmos",
+     "Alg. 1 amenorreas · Alg. 2 diagnóstico de la IOP · Alg. 3 manejo terapéutico. Los umbrales son orientación clínica, no reglas"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "**Leyenda usada en esta ficha**"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**NE / FR:** traducción de GRADE (1 = recomendación fuerte, 2 = débil; B = calidad moderada)."
+    },
+    {
+     "x": "**IOP** insuficiencia ovárica primaria (o prematura) · **THS** terapia hormonal sustitutiva · **AHC** anticoncepción hormonal combinada · **TRA** técnicas de reproducción asistida · **RFA** recuento de folículos antrales · **ECV** enfermedad cardiovascular · **OP** osteoporosis."
+    },
+    {
+     "x": "**Diagramas:** recuadro ciruela = punto de decisión clave; borde verde = conducta final; borde discontinuo = pregunta."
+    },
+    {
+     "x": "**(*)** discrepancia dentro de la propia guía."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "1 · Claves en 30 segundos"
+  },
+  {
+   "t": "ol",
+   "items": [
+    {
+     "x": "**Diagnóstico = tríada:** < 40 años + oligo/amenorrea secundaria de 3–6 meses + **FSH > 40 UI/l en 2 determinaciones separadas ≥ 1 mes** (± estradiol < 50 pg/ml). No hace falta amenorrea."
+    },
+    {
+     "x": "**Antes de nada:** descartar embarazo y medir TSH y prolactina (algoritmo de amenorrea)."
+    },
+    {
+     "x": "**No es definitiva:** la función reaparece en ~20 % y hay **embarazo espontáneo en el 5–10 %**."
+    },
+    {
+     "x": "**Estudio etiológico dirigido:** cariotipo y premutación FMR1 si sospecha genética; Ac antiadrenales y antitiroideos si sospecha autoinmune con cariotipo normal. La mayoría son idiopáticas (63 %)."
+    },
+    {
+     "x": "**Valorar desde el diagnóstico:** densitometría, calidad de vida, esfera psicológica y sexual y reserva folicular."
+    },
+    {
+     "x": "**Sin deseo genésico: THS desde el diagnóstico hasta ~50 años** (1B). Cualquier THS o AHC vale (2B). No andrógenos si la función adrenal es normal (2B)."
+    },
+    {
+     "x": "**Con deseo genésico:** la opción eficaz es **ovodonación o embriodonación**. Ningún tratamiento con óvulos propios ha demostrado eficacia (2B)."
+    },
+    {
+     "x": "**No busca embarazo pero puede quedarse:** anticoncepción, preferentemente **AHC** (2B)."
+    },
+    {
+     "x": "**Antes de QT, RT o cirugía gonadotóxica:** informar y ofrecer preservación; lo más eficiente es **vitrificar ovocitos o embriones**."
+    },
+    {
+     "x": "**Turner:** valoración cardiovascular antes de la ovodonación."
+    }
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "2 · Diagnóstico"
+  },
+  {
+   "t": "h3",
+   "x": "2.1 Criterios diagnósticos"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Criterio",
+    "Valor"
+   ],
+   "rows": [
+    [
+     "Edad",
+     "Menor de 40 años"
+    ],
+    [
+     "Ciclo",
+     "Oligo/amenorrea secundaria de **3–6 meses** de evolución (*)"
+    ],
+    [
+     "FSH",
+     "**> 40 UI/l** en **dos determinaciones separadas al menos un mes**"
+    ],
+    [
+     "Estradiol",
+     "< 50 pg/ml (el sumario lo pone como «±», apoya pero no es imprescindible)"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "(*) La tabla 7 de la guía dice «al menos cuatro meses»; el texto y el sumario dicen 3–6 meses."
+  },
+  {
+   "t": "p",
+   "x": "**No hace falta amenorrea:** la función ovárica intermitente es frecuente, con reglas espontáneas incluso años después. El 50–75 % de las IOP espontáneas conserva algo de producción hormonal, así que la ausencia de sofocos no descarta el diagnóstico. El 85 % tiene clínica de hipoestrogenismo (sofocos, insomnio, ánimo, concentración, libido, sequedad vaginal)."
+  },
+  {
+   "t": "h3",
+   "x": "2.2 Algoritmo 1 · Amenorrea: de dónde partir"
+  },
+  {
+   "t": "svg",
+   "titulo": "Algoritmo 1 · Amenorreas",
+   "svg": "<svg viewBox=\"0 38 990 590\" role=\"img\" aria-label=\"Algoritmo 1. Amenorreas: anamnesis, exploración, test de embarazo, TSH, FSH, estradiol y prolactina. Test positivo: embarazo. TSH elevada: estudio de hipotiroidismo. PRL elevada: estudio de hiperprolactinemia (amenorrea central). FSH normal o baja con endometrio menor de 5 mm o test de gestágenos negativo: test de estrógenos y progesterona; positivo, estudio hipotálamo-hipofisario (amenorrea central); negativo, estudio del tracto genital (amenorrea genital). FSH normal o baja con endometrio mayor de 5 mm o gestágenos positivo: estudio de ovario poliquístico (amenorrea gonadal). FSH elevada: estudio de fallo ovárico (amenorrea gonadal).\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"sh\"/></marker></defs><rect x=\"63\" y=\"67\" width=\"130\" height=\"30\" class=\"sb\"/><text x=\"128.0\" y=\"82.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Embarazo</text><line x1=\"350\" y1=\"82\" x2=\"312\" y2=\"82\" class=\"sl\"/><text x=\"297\" y=\"83\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"sr\" font-size=\"26\">+</text><line x1=\"283\" y1=\"82\" x2=\"197\" y2=\"82\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"378\" y=\"55\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">-Anamnesis y exploración</text><text x=\"378\" y=\"78\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">-Test de embarazo. TSH</text><text x=\"378\" y=\"101\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">-FSH/E<tspan baseline-shift=\"sub\" font-size=\"12\">2</tspan>/PRL</text><line x1=\"592\" y1=\"82\" x2=\"650\" y2=\"82\" class=\"sl\"/><text x=\"672\" y=\"84\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"sr\" font-size=\"28\">↑</text><line x1=\"694\" y1=\"82\" x2=\"793\" y2=\"82\" class=\"sl\" marker-end=\"url(#ah)\"/><rect x=\"797\" y=\"52\" width=\"170\" height=\"58\" class=\"sb\"/><text x=\"882.0\" y=\"69.75\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Estudio</text><text x=\"882.0\" y=\"92.25\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">hipotiroidismo</text><line x1=\"493\" y1=\"128\" x2=\"180\" y2=\"162\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"493\" y1=\"128\" x2=\"493\" y2=\"160\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"493\" y1=\"128\" x2=\"815\" y2=\"162\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"135\" y=\"188\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">PRL elevada</text><text x=\"493\" y=\"188\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">FSH Normal/baja</text><text x=\"885\" y=\"188\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">FSH elevada</text><line x1=\"490\" y1=\"202\" x2=\"432\" y2=\"240\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"490\" y1=\"202\" x2=\"712\" y2=\"238\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"467\" y=\"255\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Endometrio &lt;5 mm (*) y/o</text><text x=\"467\" y=\"277\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Test gestágenos (-)</text><text x=\"755\" y=\"255\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Endometrio &gt;5 mm y/o</text><text x=\"755\" y=\"277\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Test gestágenos (+)</text><line x1=\"445\" y1=\"298\" x2=\"445\" y2=\"346\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"445\" y=\"372\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Test Estrógenos/Progesterona (según clínica)</text><line x1=\"445\" y1=\"390\" x2=\"318\" y2=\"418\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"445\" y1=\"390\" x2=\"572\" y2=\"418\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"323\" y=\"438\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">POSITIVO</text><text x=\"578\" y=\"438\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">NEGATIVO</text><line x1=\"133\" y1=\"202\" x2=\"133\" y2=\"452\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"757\" y1=\"300\" x2=\"757\" y2=\"452\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"883\" y1=\"202\" x2=\"883\" y2=\"452\" class=\"sl\" marker-end=\"url(#ah)\"/><rect x=\"23\" y=\"462\" width=\"189\" height=\"73\" class=\"sb\"/><text x=\"117.5\" y=\"476.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">ESTUDIO</text><text x=\"117.5\" y=\"498.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">HIPERPROLACTI-</text><text x=\"117.5\" y=\"521.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">NEMIA</text><rect x=\"222\" y=\"462\" width=\"206\" height=\"73\" class=\"sb\"/><text x=\"325.0\" y=\"476.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">ESTUDIO</text><text x=\"325.0\" y=\"498.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">HIPOTÁLAMO</text><text x=\"325.0\" y=\"521.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">HIPOFISARIO</text><rect x=\"481\" y=\"462\" width=\"202\" height=\"63\" class=\"sb\"/><text x=\"582.0\" y=\"482.25\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">ESTUDIO TRACTO</text><text x=\"582.0\" y=\"504.75\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">GENITAL</text><rect x=\"696\" y=\"462\" width=\"142\" height=\"73\" class=\"sb\"/><text x=\"767.0\" y=\"476.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">ESTUDIO</text><text x=\"767.0\" y=\"498.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">OVARIO</text><text x=\"767.0\" y=\"521.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">POLIQUÍSTICO</text><rect x=\"853\" y=\"462\" width=\"114\" height=\"73\" class=\"sb\"/><text x=\"910.0\" y=\"476.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">ESTUDIO</text><text x=\"910.0\" y=\"498.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">FALLO</text><text x=\"910.0\" y=\"521.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">OVÁRICO</text><rect x=\"23\" y=\"544\" width=\"403\" height=\"28\" class=\"sf\"/><text x=\"224.5\" y=\"558.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"sw\">AMENORREA CENTRAL</text><rect x=\"481\" y=\"544\" width=\"202\" height=\"28\" class=\"sf\"/><text x=\"582.0\" y=\"558.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"sw\">AMENORREA GENITAL</text><rect x=\"696\" y=\"544\" width=\"271\" height=\"28\" class=\"sf\"/><text x=\"831.5\" y=\"558.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"sw\">AMENORREA GONADAL</text><text x=\"25\" y=\"595\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"sm\">* Excepto anomalías del tracto genital inferior (vagina/vulva): en estos casos será una amenorrea genital en la que</text><text x=\"25\" y=\"617\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"sm\">  el endometrio puede estar &gt;5 mm.</text></svg>"
+  },
+  {
+   "t": "h3",
+   "x": "2.3 Algoritmo 2 · Diagnóstico de la IOP"
+  },
+  {
+   "t": "svg",
+   "titulo": "Algoritmo 2 · Diagnóstico de la insuficiencia ovárica primaria",
+   "svg": "<svg viewBox=\"0 28 960 675\" role=\"img\" aria-label=\"Algoritmo 2. Diagnóstico de la insuficiencia ovárica primaria: irregularidad menstrual o amenorrea en menor de 40 años; anamnesis personal y familiar, examen físico y ginecológico, ecografía (recuento de folículos antrales y espesor endometrial), test de embarazo; sospecha de IOP; 2 determinaciones de FSH mayor de 40: confirmación diagnóstica. Sospecha causa genética: cariotipo y premutación FMR1. Sospecha causa autoinmune: anticuerpos antiadrenales y antitiroideos. Iatrogénico: protocolo de preservación de la fertilidad. Impregnación estrogénica: estradiol inferior a 50 pg/ml, THS. Valoración sintomática, reproductiva y de riesgos: escala de calidad de vida, valoración psicológica y sexual, densitometría ósea, test de reserva folicular.\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"sh\"/></marker></defs><rect x=\"349\" y=\"38\" width=\"335\" height=\"58\" class=\"sb\"/><text x=\"367\" y=\"55.75\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">Irregularidad menstrual/amenorrea</text><text x=\"367\" y=\"78.25\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">&lt;40 años</text><line x1=\"516\" y1=\"98\" x2=\"516\" y2=\"221\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"546\" y=\"115\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">Anamnesis personal y familiar detallada.</text><text x=\"546\" y=\"138\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">Examen físico y ginecológico.</text><text x=\"546\" y=\"161\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">Ecografía: <tspan class=\"sm\">recuento folículos antrales y</tspan></text><text x=\"546\" y=\"184\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\"><tspan class=\"sm\">espesor endometrial</tspan></text><text x=\"546\" y=\"207\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">TIG: <tspan class=\"sm\">descartar embarazo</tspan></text><rect x=\"420\" y=\"226\" width=\"192\" height=\"28\" class=\"sb\"/><text x=\"516.0\" y=\"240.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Sospecha de IOP</text><line x1=\"516\" y1=\"258\" x2=\"516\" y2=\"300\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"546\" y=\"278\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">2 determinaciones de FSH &gt;40 mU/ml</text><text x=\"515\" y=\"316\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Confirmación diagnóstica</text><rect x=\"483\" y=\"336\" width=\"67\" height=\"27\" class=\"sb sk\"/><text x=\"516.5\" y=\"349.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">IOP</text><line x1=\"478\" y1=\"352\" x2=\"297\" y2=\"392\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"516\" y1=\"366\" x2=\"516\" y2=\"400\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"556\" y1=\"352\" x2=\"718\" y2=\"392\" class=\"sl\" marker-end=\"url(#ah)\"/><rect x=\"85\" y=\"404\" width=\"264\" height=\"29\" class=\"sb\"/><text x=\"217.0\" y=\"418.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Sospecha causa genética</text><text x=\"108\" y=\"452\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Cariotipo</text><text x=\"108\" y=\"476\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Premutación gen <tspan font-style=\"italic\">FMR1</tspan></text><rect x=\"85\" y=\"507\" width=\"264\" height=\"28\" class=\"sb\"/><text x=\"217.0\" y=\"521.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Sospecha causa autoinmune</text><text x=\"108\" y=\"554\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Ac antiadrenales</text><text x=\"108\" y=\"578\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Ac antitiroideos</text><rect x=\"85\" y=\"613\" width=\"264\" height=\"28\" class=\"sb\"/><text x=\"217.0\" y=\"627.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Iatrogénico</text><text x=\"112\" y=\"662\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Protocolo preservación</text><text x=\"131\" y=\"685\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">de la fertilidad</text><rect x=\"381\" y=\"404\" width=\"269\" height=\"29\" class=\"sb\"/><text x=\"515.5\" y=\"418.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Impregnación estrogénica</text><line x1=\"516\" y1=\"443\" x2=\"516\" y2=\"610\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"507\" y=\"545\" text-anchor=\"end\" dominant-baseline=\"central\" class=\"st\">estradiol inferior</text><text x=\"507\" y=\"568\" text-anchor=\"end\" dominant-baseline=\"central\" class=\"st\">a 50 pg/ml</text><rect x=\"483\" y=\"614\" width=\"67\" height=\"27\" class=\"sb sk\"/><text x=\"516.5\" y=\"627.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">THS</text><rect x=\"671\" y=\"404\" width=\"266\" height=\"74\" class=\"sb\"/><text x=\"689\" y=\"418.5\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">Valoración sintomática ,</text><text x=\"689\" y=\"441.0\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">reproductiva y de los</text><text x=\"689\" y=\"463.5\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">riesgos a largo plazo</text><text x=\"692\" y=\"497\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Escala de calidad de vida</text><text x=\"692\" y=\"520\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Valoración psicológica y</text><text x=\"692\" y=\"543\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">    sexual</text><text x=\"692\" y=\"565\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Densitometría ósea</text><text x=\"692\" y=\"588\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Test de reserva folicular</text></svg>"
+  },
+  {
+   "t": "h3",
+   "x": "2.4 Evaluación inicial"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Historia:** antecedentes familiares de IOP o enfermedades autoinmunes, edad de la menarquia y edad de menopausia de la madre."
+    },
+    {
+     "x": "**Exploración** general y ginecológica."
+    },
+    {
+     "x": "**Laboratorio:** FSH y LH elevadas, estradiol bajo, TSH, T3 y T4 libre normales, prolactina normal. Puede coexistir cierto hiperandrogenismo suprarrenal."
+    },
+    {
+     "x": "**Ecografía transvaginal:** ausencia o pocos folículos antrales en ambos ovarios; endometrio fino o lineal."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "2.5 Pruebas según sospecha"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Prueba",
+    "Cuándo pedirla"
+   ],
+   "rows": [
+    [
+     "Cariotipo y premutación FMR1",
+     "Antecedentes familiares de X frágil, retraso mental inexplicable o demencia, o IOP familiar (≈ 14 % tienen premutación FMR1). Premutación = 55–200 repeticiones CGG"
+    ],
+    [
+     "Ac antiadrenales y antitiroideos",
+     "Sospecha de causa autoinmune con cariotipo normal (la tabla 7 incluye la 21-hidroxilasa)"
+    ],
+    [
+     "Estudio inmunológico amplio",
+     "No de rutina; solo si hay sospecha clínica de enfermedad autoinmune asociada. Inespecíficos: ANA, anti músculo liso, anti células parietales, antimitocondriales. Órgano-específicos: antiadrenales, antitiroglobulina, antimicrosomales, antiovario, anticardiolipina, anticoagulante lúpico, anti-β2"
+    ],
+    [
+     "Ac antiovario",
+     "Especificidad demasiado baja para diagnosticar IOP (también positivos sin IOP y en la posmenopausia)"
+    ],
+    [
+     "Cultivos o serologías",
+     "Si el contexto sugiere causa infecciosa (parotiditis, herpes zóster, VIH, tuberculosis…)"
+    ],
+    [
+     "Densitometría ósea",
+     "En la valoración de riesgos a largo plazo de toda IOP confirmada"
+    ],
+    [
+     "AMH y RFA",
+     "Reserva ovárica y pronóstico reproductivo. AMH preferible a FSH, estradiol o inhibinas"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "2.6 Reserva ovárica de un vistazo"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Más exactos:** RFA ecográfico y AMH."
+    },
+    {
+     "x": "**Más baratos:** RFA y FSH + estradiol basales (días 1–3 del ciclo)."
+    },
+    {
+     "x": "**Abandonar los test dinámicos** (clomifeno, FSH exógena, análogos de GnRH): no aportan más y son caros."
+    },
+    {
+     "x": "Hoy solo sirven para el **pronóstico reproductivo** en mujeres que van a un tratamiento de fertilidad."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "2.7 Estados clínicos"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Estado",
+    "FSH · fecundidad · reglas"
+   ],
+   "rows": [
+    [
+     "Oculto",
+     "FSH normal · fecundidad reducida · reglas regulares. Esterilidad por baja reserva sin otros síntomas"
+    ],
+    [
+     "Bioquímico",
+     "FSH elevada · fecundidad reducida · reglas regulares"
+    ],
+    [
+     "Evidente",
+     "FSH elevada · fecundidad reducida · reglas irregulares o ausentes"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "2.8 Causas y frecuencia"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Causa",
+    "Frecuencia y ejemplos"
+   ],
+   "rows": [
+    [
+     "Desconocida",
+     "63 %"
+    ],
+    [
+     "Cromosoma X",
+     "13 %. Turner y mosaicos (agotamiento folicular acelerado), trisomía X, deleciones Xp/Xq, translocaciones. Premutación FMR1: hasta 25 % de IOP en portadoras"
+    ],
+    [
+     "Iatrogénica",
+     "12 %. Cirugía (anexectomía, endometriosis), radioterapia (2 Gy ya son letales para los ovocitos), quimioterapia (sobre todo alquilantes)"
+    ],
+    [
+     "Mutaciones génicas",
+     "6 %. FSHR, LHR, FOXL2, NR5A1, BMP15, GNAS, CYP17A1, aromatasa, galactosemia"
+    ],
+    [
+     "Autoinmune",
+     "4 % (*). Afecta a menudo a tiroides y suprarrenal; también DM1, Addison, LES, artritis reumatoide, miastenia, vitíligo, Sjögren…"
+    ],
+    [
+     "Sistémicas y sindrómicas",
+     "2 %"
+    ],
+    [
+     "Ambientales e infecciosas",
+     "Tabaco, metales pesados, disolventes, pesticidas, plásticos; parotiditis, VIH, tuberculosis. Evidencia escasa"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "(*) El texto de etiopatogenia dice que 1–2 de cada 10 IOP se relacionan con autoinmunidad; la lista de frecuencias y el sumario dan un 4 %."
+  },
+  {
+   "t": "h3",
+   "x": "2.9 Riesgo gonadotóxico"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Riesgo",
+    "Tratamientos"
+   ],
+   "rows": [
+    [
+     "Alto",
+     "Irradiación total o pélvica; QT intensiva para trasplante de médula; QT alquilante del Hodgkin; sarcoma de partes blandas metastásico; cáncer de mama. Fármacos: ciclofosfamida, ifosfamida, busulfano, melfalán, procarbazina, dacarbazina, carmustina, lomustina, tiotepa, clorambucilo, mostaza nitrogenada"
+    ],
+    [
+     "Medio",
+     "LMA, hepatoblastoma, osteosarcoma, Ewing, sarcoma de partes blandas no metastásico, linfoma no Hodgkin, tumor cerebral con RT > 24 Gy. Fármacos: cisplatino, carboplatino, doxorrubicina, etopósido"
+    ],
+    [
+     "Bajo",
+     "LLA, Wilms, sarcoma de partes blandas estadio I, germinales sin RT, retinoblastoma, tumor cerebral con cirugía o RT < 24 Gy. Fármacos: vincristina, metotrexato, 5-FU, dactinomicina, bleomicina, mercaptopurina, vinblastina, prednisona, interferón α"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "El daño es mayor con alquilantes, con dosis más altas y cuanto mayor es la paciente."
+  },
+  {
+   "t": "h2",
+   "x": "3 · Tratamiento"
+  },
+  {
+   "t": "h3",
+   "x": "3.1 Algoritmo 3 · Manejo terapéutico"
+  },
+  {
+   "t": "svg",
+   "titulo": "Algoritmo 3 · Manejo terapéutico de la insuficiencia ovárica primaria",
+   "svg": "<svg viewBox=\"0 40 1000 785\" role=\"img\" aria-label=\"Algoritmo 3. Manejo terapéutico de la IOP: hábitos saludables, ácido fólico, calcio y vitamina D, apoyo psicoemocional. Deseo de embarazo sí: estudio de reserva folicular, THS, TRA (protocolos de bajas respondedoras, donación de ovocitos o embriones, adopción). Deseo de embarazo no: riesgo de embarazo espontáneo; no, THS; sí, AHC. Consideraciones especiales: IOP iatrogénica, protocolo de preservación de la fertilidad; IOP autoinmune, estudio de otras patologías autoinmunes y riesgos del embarazo, corticoides; IOP genética (síndrome de Turner), riesgo de ECV y THS previa.\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"ah\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" class=\"sh\"/></marker></defs><text x=\"365\" y=\"62\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\" font-size=\"15.5\">•  Hábitos saludables</text><text x=\"365\" y=\"82\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\" font-size=\"15.5\">•  Ac fólico, calcio y vitamina D</text><text x=\"365\" y=\"103\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\" font-size=\"15.5\">•  Apoyo psico-emocional</text><text x=\"116\" y=\"164\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"sp\">Consideraciones especiales</text><path d=\"M585,217 Q440,165 307,227\" class=\"sl\" fill=\"none\" marker-end=\"url(#ah)\"/><rect x=\"116\" y=\"239\" width=\"203\" height=\"29\" class=\"sb\"/><text x=\"217.5\" y=\"253.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">IOP Iatrogénico</text><text x=\"135\" y=\"288\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Protocolo preservación de la</text><text x=\"153\" y=\"311\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">fertilidad</text><rect x=\"116\" y=\"386\" width=\"203\" height=\"28\" class=\"sb\"/><text x=\"217.5\" y=\"400.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">IOP Autoinmune</text><text x=\"135\" y=\"436\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Estudio de otras patología</text><text x=\"135\" y=\"458\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">    autoinmunes y riesgos del</text><text x=\"135\" y=\"481\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">    embarazo</text><text x=\"135\" y=\"510\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Corticoides</text><rect x=\"116\" y=\"590\" width=\"203\" height=\"50\" class=\"sb\"/><text x=\"217.5\" y=\"603\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">IOP Genético</text><text x=\"217.5\" y=\"627\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\"><tspan class=\"sm\">(sindr Turner)</tspan></text><text x=\"135\" y=\"659\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Riesgo de ECV</text><text x=\"135\" y=\"688\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  THS previo</text><rect x=\"596\" y=\"243\" width=\"201\" height=\"28\" class=\"sb sk\"/><text x=\"696.5\" y=\"257.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Deseo de embarazo</text><line x1=\"695\" y1=\"276\" x2=\"607\" y2=\"322\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"695\" y1=\"276\" x2=\"788\" y2=\"322\" class=\"sl\" marker-end=\"url(#ah)\"/><rect x=\"576\" y=\"343\" width=\"54\" height=\"28\" class=\"sb\"/><text x=\"603.0\" y=\"357.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">SI</text><rect x=\"766\" y=\"343\" width=\"55\" height=\"28\" class=\"sb\"/><text x=\"793.5\" y=\"357.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">NO</text><text x=\"555\" y=\"350\" text-anchor=\"end\" dominant-baseline=\"central\" class=\"st\">Estudio</text><text x=\"555\" y=\"373\" text-anchor=\"end\" dominant-baseline=\"central\" class=\"st\">reserva</text><text x=\"555\" y=\"396\" text-anchor=\"end\" dominant-baseline=\"central\" class=\"st\">folicular</text><line x1=\"603\" y1=\"388\" x2=\"603\" y2=\"482\" class=\"sl\" marker-end=\"url(#ah)\"/><text x=\"790\" y=\"394\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">Riesgo de embarazo</text><text x=\"790\" y=\"417\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">espontáneo</text><line x1=\"790\" y1=\"432\" x2=\"757\" y2=\"482\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"800\" y1=\"432\" x2=\"830\" y2=\"482\" class=\"sl\" marker-end=\"url(#ah)\"/><rect x=\"568\" y=\"500\" width=\"69\" height=\"27\" class=\"sb sk\"/><text x=\"602.5\" y=\"513.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">THS</text><rect x=\"732\" y=\"500\" width=\"55\" height=\"27\" class=\"sb\"/><text x=\"759.5\" y=\"513.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">NO</text><rect x=\"803\" y=\"500\" width=\"55\" height=\"27\" class=\"sb\"/><text x=\"830.5\" y=\"513.5\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">SI</text><line x1=\"722\" y1=\"513\" x2=\"648\" y2=\"513\" class=\"sl\" marker-end=\"url(#ah)\"/><line x1=\"603\" y1=\"542\" x2=\"603\" y2=\"598\" class=\"sl\" marker-end=\"url(#ah)\"/><rect x=\"576\" y=\"611\" width=\"56\" height=\"28\" class=\"sb sk\"/><text x=\"604.0\" y=\"625.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">TRA</text><line x1=\"829\" y1=\"542\" x2=\"829\" y2=\"600\" class=\"sl\" marker-end=\"url(#ah)\"/><rect x=\"803\" y=\"614\" width=\"55\" height=\"28\" class=\"sb sk\"/><text x=\"830.5\" y=\"628.0\" text-anchor=\"middle\" dominant-baseline=\"central\" class=\"st\">AHC</text><text x=\"576\" y=\"674\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Protocolos bajas</text><text x=\"576\" y=\"697\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">    respondedoras</text><text x=\"576\" y=\"720\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Donación ovocitos</text><text x=\"576\" y=\"743\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">    o embriones</text><text x=\"576\" y=\"766\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"st\">•  Adopción</text><text x=\"25\" y=\"808\" text-anchor=\"start\" dominant-baseline=\"central\" class=\"sm\">THS: Terapia Hormonal Sustitutiva. TRA: Técnicas de Reproducción Asistida. AHC: Anticoncepción Hormonal Combinada</text></svg>"
+  },
+  {
+   "t": "h3",
+   "x": "3.2 Sin deseo reproductivo: THS"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "THS",
+     "De elección para aliviar el hipoestrogenismo y prevenir sus consecuencias, sobre todo la OP. Empezar en cuanto se diagnostica",
+     "M",
+     "↑↑"
+    ],
+    [
+     "Hasta ~50 años",
+     "Mantener hasta la edad media de la menopausia natural (también lo pide el consenso mundial de 2013)",
+     "M",
+     "↑"
+    ],
+    [
+     "Formulación",
+     "Cualquier THS o AHC es válida. No hay dosis ni preparado de elección: el más cómodo, para mejorar el cumplimiento",
+     "M",
+     "↑"
+    ],
+    [
+     "Andrógenos",
+     "**No** usar reemplazo androgénico en la IOP espontánea con función adrenal normal",
+     "M",
+     "↓"
+    ],
+    [
+     "Control anual",
+     "Monitorizar el tratamiento y detectar patología asociada o nueva",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "La THS previene o retrasa la ECV, la OP y las fracturas, y la depresión y la demencia."
+  },
+  {
+   "t": "h3",
+   "x": "3.3 Antes de la THS: contraindicaciones"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Situación",
+    "Actitud"
+   ],
+   "rows": [
+    [
+     "Contraindicada",
+     "ECV, cáncer de mama o trombosis venosa profunda, actuales o previas"
+    ],
+    [
+     "Esperar a la remisión",
+     "Esclerosis múltiple, melanoma, porfiria, lupus, endometriosis, hipertensión, hepatopatía"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.4 Si no puede usar THS"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Problema",
+    "Opciones"
+   ],
+   "rows": [
+    [
+     "Sofocos",
+     "Isoflavonas o _Cimicifuga racemosa_ (si no hay cáncer de mama u hormonodependiente); gabapentina, ISRS o clonidina. Reducir dosis poco a poco tras 1–2 años"
+    ],
+    [
+     "Atrofia vaginal",
+     "Actividad sexual regular, dejar el tabaco, hidratantes vaginales + lubricantes en el coito, ejercicios de suelo pélvico, tratar ansiedad o depresión. Estrógenos locales a muy baja dosis si cáncer de mama de bajo riesgo, tamoxifeno o fracaso de hidratantes (consensuado con oncología). **Nunca** estrógenos sistémicos ni locales con inhibidores de la aromatasa"
+    ],
+    [
+     "Osteoporosis",
+     "**SERM** (raloxifeno o bazedoxifeno) de elección, salvo riesgo trombótico, antes que bisfosfonatos; cambiar a un antifractura más potente cuando haga falta. Alendronato a largo plazo: vacaciones terapéuticas o terapia secuencial"
+    ],
+    [
+     "Anticoncepción con cáncer de mama",
+     "Barrera o DIU de cobre. Solo gestágenos si el beneficio supera el riesgo de recidiva. No anticoncepción hormonal combinada"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.5 Medidas generales para todas"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "Ejercicio físico regular con ejercicios de resistencia; dejar tabaco y tóxicos."
+    },
+    {
+     "x": "Dieta con omega-3, lácteos y calcio; tomar el sol a diario."
+    },
+    {
+     "x": "**Calcio** hasta 1.200 mg/día (dieta + suplemento) y **vitamina D** 800 UI/día; ácido fólico (algoritmo 3)."
+    },
+    {
+     "x": "**Apoyo psicológico:** explicar la naturaleza del cuadro en más de una visita, dar tiempo, resolver dudas y facilitar fuentes de información; psicoterapeuta si hace falta, sobre todo en las más jóvenes."
+    }
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.6 Con deseo reproductivo"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "Ovodonación o embriodonación",
+     "La mejor opción y la única realmente eficaz",
+     "—",
+     "—"
+    ],
+    [
+     "Inducción de la ovulación con óvulos propios",
+     "No hay agentes con eficacia probada en la IOP",
+     "M",
+     "↓"
+    ],
+    [
+     "Estrogenización previa",
+     "Bajar la FSH antes de estimular. ECA: etinilestradiol 0,05 mg/8 h 2 semanas antes de FSHr → ovulación 32 % vs 0 % al bajar FSH < 15 mUI/ml. Buenos resultados solo en estudios aislados",
+     "—",
+     "—"
+    ],
+    [
+     "THS previa en Turner",
+     "Imprescindible para el crecimiento uterino antes de transferir embriones",
+     "—",
+     "—"
+    ],
+    [
+     "DHEA",
+     "Éxito variable en bajas respondedoras (ECA pequeño: 25 mg/8 h 16 semanas, ↑ RFA y volumen ovárico)",
+     "—",
+     "—"
+    ],
+    [
+     "Agonistas GnRH, antagonistas, clomifeno",
+     "Los agonistas no mejoran la ovulación; antagonistas y clomifeno pueden ser perjudiciales",
+     "—",
+     "—"
+    ],
+    [
+     "Corticoides",
+     "Solo en la IOP autoinmune, por sus efectos secundarios",
+     "—",
+     "—"
+    ],
+    [
+     "Otras vías",
+     "Esperar embarazo espontáneo, adopción, acogida o vivir sin hijos",
+     "—",
+     "—"
+    ],
+    [
+     "Turner",
+     "Valoración cardiovascular antes de la ovodonación por el riesgo de ECV en el embarazo",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "h3",
+   "x": "3.7 Preservación de la fertilidad"
+  },
+  {
+   "t": "p",
+   "x": "Toda mujer en edad fértil que vaya a recibir cirugía, RT o QT gonadotóxica debe ser **informada del riesgo y de las técnicas antes de empezar**."
+  },
+  {
+   "t": "table",
+   "head": [
+    "Técnica (de más a menos evidencia)",
+    "Comentario"
+   ],
+   "rows": [
+    [
+     "1 · Vitrificación de ovocitos",
+     "Supervivencia 97 %, gestación 65,2 %. Requiere estimulación + FIV; en tumor hormonodependiente, estimular con inhibidores de la aromatasa. Sin los problemas éticos de los embriones"
+    ],
+    [
+     "2 · Vitrificación de embriones",
+     "La de mayor experiencia; tasas como con embriones frescos. No en menores de edad"
+    ],
+    [
+     "3 · Corteza ovárica",
+     "Laparoscopia y trasplante orto o heterotópico. La más recomendable en niñas. Aún experimental"
+    ],
+    [
+     "4 · Maduración in vitro",
+     "Punción de folículos antrales pequeños sin estimular"
+    ],
+    [
+     "5 · Agonistas GnRH durante la QT",
+     "Metaanálisis a favor; podría usarse en cáncer de mama, siempre detrás de las anteriores. Evidencia limitada"
+    ],
+    [
+     "6 · Transposición ovárica",
+     "Laparoscópica, si la RT alcanza los ovarios. Eficacia del 16 al 90 %"
+    ]
+   ]
+  },
+  {
+   "t": "p",
+   "x": "Para las técnicas 3 a 6 no hay evidencia suficiente para dar grado de recomendación. **BRCA1/2:** la anexectomía profiláctica puede posponerse hasta cumplir el deseo genésico (el riesgo sube desde los 35 años o 10 años antes de la edad del cáncer de ovario familiar)."
+  },
+  {
+   "t": "h3",
+   "x": "3.8 Anticoncepción"
+  },
+  {
+   "t": "table",
+   "head": [
+    "Opción",
+    "Indicación",
+    "NE",
+    "FR"
+   ],
+   "rows": [
+    [
+     "AHC",
+     "Si no desea embarazo: la función reaparece en ~20 % y hay embarazo en 5–10 %. Preferentemente hormonal combinada",
+     "M",
+     "↑"
+    ],
+    [
+     "Edad",
+     "No es motivo para negar AHC; sí el tabaco o una contraindicación de estrógenos (tumor hormonodependiente, ECV, riesgo trombótico)",
+     "—",
+     "—"
+    ],
+    [
+     "Estrógenos naturales",
+     "Algunas guías los prefieren: menos riesgo trombótico y menos sangrado",
+     "—",
+     "—"
+    ],
+    [
+     "Cuándo suspender",
+     "Decisión individual: ninguna prueba confirma cuándo cesa la función ovárica",
+     "—",
+     "—"
+    ],
+    [
+     "Controles",
+     "No hacen falta controles periódicos específicos por usar AHC",
+     "—",
+     "—"
+    ]
+   ]
+  },
+  {
+   "t": "h2",
+   "x": "4 · Seguimiento y derivación"
+  },
+  {
+   "t": "ul",
+   "items": [
+    {
+     "x": "**Comunicar en varias visitas:** información detallada, apoyo emocional y psicoterapeuta si hace falta, sobre todo en jóvenes o con deseo genésico no cumplido."
+    },
+    {
+     "x": "**Control anual** si toma THS: cumplimiento y patología asociada o nueva."
+    },
+    {
+     "x": "**Riesgos a largo plazo** (mayores cuanto más joven y más brusca, como la quirúrgica): ECV (lípidos, insulina, endotelio), OP (crítica si no alcanzó el pico de masa ósea), ánimo y cognición (más deterioro cognitivo, Parkinson y demencia), función sexual (menos excitación, dispareunia), tiroides y suprarrenal."
+    },
+    {
+     "x": "**Recordar que la función puede volver:** anticoncepción si no desea gestación."
+    },
+    {
+     "x": "**Derivar a reproducción:** si desea gestación (ovodonación, protocolos de bajas respondedoras) o antes de un tratamiento gonadotóxico (preservación)."
+    },
+    {
+     "x": "**Derivar a especialista** si hay comorbilidad compleja (alcance de la guía). En Turner, cardiología antes de la ovodonación."
+    }
+   ]
+  }
+ ]
+}
