@@ -165,6 +165,14 @@ details.hist summary{cursor:pointer;min-height:44px;display:flex;align-items:cen
 .svgalgo .sl{stroke:var(--plum);stroke-width:1.6}.svgalgo .sh{fill:var(--plum)}
 .svgalgo .hint{display:none;font-size:12.5px;color:var(--mut);margin:6px 12px 0}
 @media(max-width:700px){.svgalgo .hint{display:block}}
+.ap.ext{background:light-dark(#eaf2fc,#132338);border-left-color:light-dark(#1f5fa8,#8cb8f0)}
+.ap.ext.discrepa{border-left-color:var(--con)}.ap.ext.actualiza{border-left-color:light-dark(#1f5fa8,#8cb8f0)}
+.stag{display:inline-block;background:light-dark(#1f5fa8,#8cb8f0);color:var(--bg);font-weight:700;font-size:11.5px;border-radius:6px;padding:1px 7px;margin-right:6px;letter-spacing:.02em}
+.fz{display:inline-block;white-space:nowrap;margin-left:6px;font-size:11.5px;font-weight:700;border-radius:999px;padding:0 8px;border:1.5px solid currentColor}
+.fz.fuerte{color:var(--fav)}.fz.condicional{color:var(--warn)}.fz.gpp,.fz.declaracion{color:var(--mut)}
+.chs{font-size:15px;margin:6px 0}.chs .cd{color:var(--con)}
+details.chl summary{cursor:pointer;color:var(--plum);font-weight:700;min-height:40px;display:flex;align-items:center;font-size:14.5px}
+.ct{display:inline-block;min-width:88px;font-size:12px;font-weight:700;color:var(--mut)}.ct.discrepa{color:var(--con)}.ct.actualiza{color:var(--plum)}
 .err{background:var(--warnbg);padding:14px;border-radius:12px}
 @media(max-width:600px){.brand h1 small{display:none}.chips{top:calc(64px + env(safe-area-inset-top))}section.s>h3{font-size:22px}.ne,.fr{min-width:30px;height:26px;font-size:13px}dl.kv{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.flash,.rec.flash{animation:none}html{scroll-behavior:auto}}
@@ -202,22 +210,24 @@ const isNew=iso=>daysAgo(iso)<=NUEVO_DIAS;
 const fdate=iso=>iso?iso.split('-').reverse().join('/'):'';
 const TIPO={complementa:'Complementa a la guía',actualiza:'Actualiza a la guía',discrepa:'Discrepa con la guía base',nueva:'Nueva recomendación'};
 const srcOf=(f,id)=>(f.fuentes||[]).find(x=>x.id===id)||{cita:id};
+const FZ={fuerte:'Fuerte',condicional:'Condicional',gpp:'Buena práctica',declaracion:'Declaración'};
 function apHtml(f,a,solo){const src=srcOf(f,a.fuente);
-  return`<div class="ap ${esc(a.tipo||'complementa')}${solo?' solo':''}" id="${f.id}-ap-${esc(a.id)}"><span class="tg">${esc(TIPO[a.tipo]||TIPO.complementa)}${isNew(a.fecha)?'<span class="nuevo">Nuevo</span>':''}</span>${solo&&a.fila?`<b>${fmt(a.fila)}</b> · `:''}${fmt(a.texto)}${a.ne||a.fr?`<span class="g2">${grade(a.ne||'',a.fr||'').html}</span>`:''}<span class="cit">${esc(src.cita)}${src.enlace?` · <a href="${esc(src.enlace)}">enlace</a>`:''} · añadido el ${esc(fdate(a.fecha))}</span></div>`}
+  return`<div class="ap ${esc(a.tipo||'complementa')}${solo?' solo':''}${src.etiqueta?' ext':''}" id="${f.id}-ap-${esc(a.id)}"><span class="tg">${src.etiqueta?`<span class="stag">${esc(src.etiqueta)}</span>`:''}${esc(TIPO[a.tipo]||TIPO.complementa)}${a.fuerza?`<span class="fz ${esc(a.fuerza)}" title="Fuerza de la recomendación en la fuente">${esc(FZ[a.fuerza]||a.fuerza)}</span>`:''}${isNew(a.fecha)?'<span class="nuevo">Nuevo</span>':''}</span>${solo&&a.fila?`<b>${fmt(a.fila)}</b> · `:''}${fmt(a.texto)}${a.ne||a.fr?`<span class="g2">${grade(a.ne||'',a.fr||'').html}</span>`:''}<span class="cit">${esc(src.etiqueta?'Fuente: '+src.etiqueta:src.cita)}${src.enlace?` · <a href="${esc(src.enlace)}">enlace</a>`:''} · añadido el ${esc(fdate(a.fecha))}</span></div>`}
 function placeAportes(f){
   const orphans=[];
   for(const a of f.aportes||[]){
     const sec=norm(a.seccion||''),fila=norm(a.fila||'');let h3='',h4='',scopeLast=null,hit=null;
-    for(const el of main.querySelectorAll('section.s>h3,section.s>h4,section.s>*,.rec')){
+    for(const el of main.querySelectorAll('section.s>h3,section.s>h4,section.s>*,.rec,dl.kv>dt')){
       if(el.matches('section.s>h3')){h3=norm(el.textContent);h4=''}
       else if(el.matches('section.s>h4'))h4=norm(el.textContent);
       const inScope=!sec||(h3&&h3.includes(sec))||(h4&&h4.includes(sec));
       if(!inScope)continue;
       if(el.matches('section.s>*'))scopeLast=el;
       if(fila&&el.matches('.rec')&&norm(el.querySelector('.o').textContent).includes(fila)){hit=el;break}
+      if(fila&&el.matches('dl.kv>dt')&&norm(el.textContent).includes(fila)){hit=el.nextElementSibling;break}
     }
     if(hit&&a.tipo!=='nueva')hit.insertAdjacentHTML('beforeend',apHtml(f,a));
-    else if(scopeLast&&sec)scopeLast.insertAdjacentHTML('afterend',apHtml(f,a,true));
+    else if(scopeLast&&sec){let r=scopeLast;while(r.nextElementSibling&&r.nextElementSibling.matches('.ap.solo'))r=r.nextElementSibling;r.insertAdjacentHTML('afterend',apHtml(f,a,true))}
     else orphans.push(a);
   }
   const o=main.querySelector('#'+f.id+'-orph');if(o&&orphans.length)o.innerHTML=`<h5>Aportes sin ubicar en una sección</h5>`+orphans.map(a=>apHtml(f,a,true)).join('');
@@ -226,7 +236,9 @@ function changesHtml(f,old){
   const h=(f.historial||[]).slice().sort((a,b)=>b.v-a.v);const last=h[0];
   const recent=(f.aportes||[]).filter(a=>isNew(a.fecha)).sort((a,b)=>b.fecha.localeCompare(a.fecha));
   let out=`<div class="vers"><span>Versión ${esc(f.version||1)}${last?' · '+esc(fdate(last.fecha)):''}</span>${(f.fuentes||[]).length>1?`<span>${f.fuentes.length} fuentes</span>`:''}${h.length>1&&!old?`<button data-go="${f.id}-hist">Historial (${h.length} versiones)</button>`:''}</div>`;
-  if(recent.length&&!old)out+=`<div class="chg"><h5>Qué ha cambiado (últimos ${NUEVO_DIAS} días)</h5><ul>${recent.map(a=>`<li><button class="lnk" data-go="${f.id}-ap-${esc(a.id)}">${esc(a.seccion||'General')}${a.fila?' › '+esc(a.fila):''}</button>: ${esc(TIPO[a.tipo]||TIPO.complementa).toLowerCase()} · ${esc(srcOf(f,a.fuente).cita)} (${esc(fdate(a.fecha))})</li>`).join('')}</ul><div id="${f.id}-orph"></div></div>`;
+  const ORD={discrepa:0,actualiza:1,nueva:2,complementa:3};recent.sort((a,b)=>(ORD[a.tipo]??3)-(ORD[b.tipo]??3));
+  const bySrc={};recent.forEach(a=>{const k=srcOf(f,a.fuente).etiqueta||srcOf(f,a.fuente).cita;(bySrc[k]=bySrc[k]||[]).push(a)});
+  if(recent.length&&!old)out+=`<div class="chg"><h5>Qué ha cambiado (últimos ${NUEVO_DIAS} días)</h5>${Object.entries(bySrc).map(([k,l])=>{const n=t=>l.filter(a=>a.tipo===t).length;return`<p class="chs"><span class="stag">${esc(k)}</span> ${l.length} aportes: <b class="cd">${n('discrepa')} discrepan</b> con la guía base, ${n('actualiza')} la actualizan, ${n('nueva')} son nuevas y ${n('complementa')} la complementan.</p>`}).join('')}<details class="chl"><summary>Ver la lista y saltar a cada fila</summary><ul>${recent.map(a=>`<li><span class="ct ${esc(a.tipo)}">${esc((TIPO[a.tipo]||TIPO.complementa).split(' ')[0])}</span> <button class="lnk" data-go="${f.id}-ap-${esc(a.id)}">${esc(a.seccion||'General')}${a.fila?' › '+esc(a.fila):''}</button></li>`).join('')}</ul></details><div id="${f.id}-orph"></div></div>`;
   else out+=`<div id="${f.id}-orph"></div>`;
   return out;
 }
@@ -286,6 +298,7 @@ function showFicha(f,target,old){
   ${old?`<div class="pend"><b>Versión antigua (${esc(old.v)}, ${esc(fdate(old.fecha))}).</b> Solo para consulta. <button class="chip" data-f="${f.id}">Volver a la versión actual</button></div>`:''}
   ${changesHtml(f,old)}
   ${f.bloques.some(b=>b.t==='table'&&b.head.map(norm).includes('ne'))?LEG_NE:`<div class="legend"><span><span class="ln">1.ª línea</span> lugar en el algoritmo</span><span>Esta guía no gradúa la evidencia (NE/FR)</span></div>`}
+  ${(f.fuentes||[]).filter(x=>x.etiqueta).map(x=>`<div class="legend"><span><span class="stag">${esc(x.etiqueta)}</span>recuadro azul = aporte de esta fuente dentro de su fila; borde rojo = discrepa con la guía base</span><span><span class="fz fuerte">Fuerte</span><span class="fz condicional">Condicional</span><span class="fz gpp">Buena práctica</span> fuerza en esa guía</span></div>`).join('')}
   ${f.pendiente?`<div class="pend"><b>Pendiente de decidir.</b> ${esc(f.pendiente)}</div>`:''}
   ${rest.map(s=>{const si=secs.indexOf(s);return`<section class="s" id="${f.id}-s${si}"><h3>${esc(s.title)}</h3>${s.blocks.map((b,bi)=>b.t==='ol'&&/claves/i.test(s.title)?blockHtml(b,f.id,si,bi).replace('<ol','<ol class="keys"'):blockHtml(b,f.id,si,bi)).join('')}</section>`}).join('')}
   ${src?`<details class="src" id="${f.id}-src"><summary>Ficha de la fuente y leyenda</summary>${src.blocks.map((b,bi)=>blockHtml(b,f.id,secs.indexOf(src),bi)).join('')}</details>`:''}
