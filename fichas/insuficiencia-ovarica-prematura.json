@@ -2,9 +2,9 @@
  "id": "insuficiencia-ovarica-prematura",
  "titulo": "Insuficiencia ovárica prematura",
  "subtitulo": "Diagnóstico y manejo con y sin deseo reproductivo",
- "fuente": "MenoGuía AEEM 2014",
+ "fuente": "MenoGuía AEEM 2014 + ESHRE 2024",
  "area": "Menopausia",
- "actualizada": "2026-12-10",
+ "actualizada": "2026-12-11",
  "doc": "https://claude.ai/artifact/6T82C8SYQWfP638CWKJ1Cn",
  "sinonimos": [
   "IOP",
@@ -32,18 +32,401 @@
   "AMH",
   "reserva ovárica",
   "quimioterapia",
-  "gonadotoxicidad"
+  "gonadotoxicidad",
+  "FSH > 25",
+  "ESHRE",
+  "anti-21-hidroxilasa",
+  "testosterona",
+  "DXA",
+  "menopausia temprana"
  ],
- "version": 2,
+ "version": 3,
  "fuentes": [
   {
    "id": "aeem2014iop",
    "cita": "Juliá MD, Díaz B, Fontes J, et al. Menopausia precoz. MenoGuía AEEM. 1.ª ed. Barcelona: Aureagràfic; 2014.",
    "tipo": "Guía base",
    "base": true
+  },
+  {
+   "id": "eshre2024",
+   "etiqueta": "ESHRE 2024",
+   "tipo": "Actualización",
+   "cita": "ESHRE, ASRM, CRE WHiRL, IMS Guideline Group on POI. Evidence-based guideline: premature ovarian insufficiency. ESHRE; 2024.",
+   "enlace": "https://www.eshre.eu/guidelines"
   }
  ],
- "aportes": [],
+ "aportes": [
+  {
+   "id": "e01",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Claves en 30 segundos",
+   "fila": "Novedades ESHRE 2024",
+   "tipo": "actualiza",
+   "texto": "**FSH > 25 UI/l** con ≥ 4 meses de trastorno menstrual (no > 40 ni dos determinaciones obligatorias). **Cariotipo, FMR1 y Ac anti-21-hidroxilasa a toda IOP no iatrogénica.** **TSH y DXA al diagnóstico.** **THS a todas hasta la edad habitual de menopausia, con o sin síntomas**, a dosis más altas (≥ 2 mg de estradiol oral o 100 µg transdérmico). Bisfosfonatos solo con especialista. Testosterona transdérmica posible para el deseo sexual hipoactivo."
+  },
+  {
+   "id": "e02",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Criterios diagnósticos",
+   "fila": "Ciclo",
+   "tipo": "actualiza",
+   "texto": "Amenorrea espontánea o ciclos irregulares durante **al menos 4 meses**. Resuelve la discrepancia 3–6 frente a 4 meses de la MenoGuía.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e03",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Criterios diagnósticos",
+   "fila": "FSH",
+   "tipo": "discrepa",
+   "texto": "Umbral **FSH > 25 UI/l** (la MenoGuía dice > 40). Basta una determinación: **repetir a las 4–6 semanas solo si hay duda**. No hace falta hacerla en un día concreto del ciclo.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e04",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Criterios diagnósticos",
+   "fila": "Estradiol",
+   "tipo": "complementa",
+   "texto": "No diagnosticar la IOP por el estradiol. Un estradiol bajo con FSH alta solo confirma el hipoestrogenismo.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e05",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Criterios diagnósticos",
+   "fila": "Antes de confirmar",
+   "tipo": "nueva",
+   "texto": "Descartar embarazo. Los anticonceptivos hormonales (orales, inyectables o de larga duración) pueden ocultar la amenorrea y bajar la FSH: a veces hay que suspenderlos para confirmar. **Anexectomía bilateral antes de los 40 = IOP**, sin más pruebas.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e06",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Criterios diagnósticos",
+   "fila": "Cuándo sospechar",
+   "tipo": "nueva",
+   "texto": "Preguntar por síntomas de déficit estrogénico ante ciclos irregulares o amenorrea, y descartar IOP en toda mujer < 40 años con amenorrea, ciclos irregulares o esos síntomas.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e07",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Pruebas según sospecha",
+   "fila": "Cariotipo y premutación FMR1",
+   "tipo": "discrepa",
+   "texto": "Cariotipo y premutación FMR1 a **todas** las IOP no iatrogénicas, no solo si hay sospecha. La FMR1 necesita una prueba específica: los paneles y la NGS no la detectan. NGS opcional tras consejo genético (condicional). La edad no limita el estudio genético; explicar sus implicaciones antes de pedirlo.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e08",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Pruebas según sospecha",
+   "fila": "Ac antiadrenales y antitiroideos",
+   "tipo": "discrepa",
+   "texto": "**Ac anti-21-hidroxilasa** a toda IOP de causa desconocida. Si son positivos, a endocrinología (cortisol y ACTH basales); si son negativos, no repetir salvo clínica de insuficiencia suprarrenal. **No pedir anti-TPO de rutina.** **TSH al diagnóstico y cada 5 años** o si hay síntomas.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e09",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Pruebas según sospecha",
+   "fila": "Ac antiovario",
+   "tipo": "complementa",
+   "texto": "No usarlos para diagnosticar IOP autoinmune.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e10",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Pruebas según sospecha",
+   "fila": "Densitometría ósea",
+   "tipo": "actualiza",
+   "texto": "**DXA a todas al diagnóstico.** Si es normal y toma una THS adecuada, repetir antes de 5 años aporta poco; con osteopenia u osteoporosis, cada 1–3 años. Si baja la densidad, revisar la THS y otros factores.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e11",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Pruebas según sospecha",
+   "fila": "AMH y RFA",
+   "tipo": "actualiza",
+   "texto": "La **AMH no es la prueba diagnóstica principal**. Puede ayudar si la FSH no es concluyente, interpretada en su contexto, y no debe usarse de rutina para predecir la IOP.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e12",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Pruebas según sospecha",
+   "fila": "Riesgo cardiometabólico",
+   "tipo": "nueva",
+   "texto": "**Perfil lipídico y cribado de diabetes al diagnóstico.** Tensión, peso y tabaco al menos una vez al año. Valorar el cribado de sarcopenia al diagnóstico.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e13",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Causas y frecuencia",
+   "fila": "Iatrogénica",
+   "tipo": "complementa",
+   "texto": "La anexectomía bilateral es la causa más frecuente en países occidentales; también la cirugía de endometriomas. Comentar el riesgo de IOP al consentir cualquier intervención médica o quirúrgica que pueda causarla.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e14",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Causas y frecuencia",
+   "fila": "Prevalencia",
+   "tipo": "nueva",
+   "texto": "IOP no iatrogénica en **~3,5 %** de las mujeres en series recientes (≈ 1 % en las antiguas); varía según la población.",
+   "fuerza": "declaracion"
+  },
+  {
+   "id": "e15",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Sin deseo reproductivo: THS",
+   "fila": "THS",
+   "tipo": "actualiza",
+   "texto": "THS a **todas hasta la edad habitual de menopausia** como prevención primaria, **haya o no síntomas**. Sin THS la IOP acorta la esperanza de vida, sobre todo por ECV, y aumenta el riesgo de deterioro cognitivo y demencia. Evitar retrasos en el inicio y la falta de adherencia.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e16",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Sin deseo reproductivo: THS",
+   "fila": "Hasta ~50 años",
+   "tipo": "complementa",
+   "texto": "Al llegar a la edad habitual de menopausia, decidir si seguir con una valoración individual de riesgos y beneficios.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e17",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Sin deseo reproductivo: THS",
+   "fila": "Formulación",
+   "tipo": "actualiza",
+   "texto": "Dosis de «IOP», más altas que en la menopausia: **≥ 2 mg de estradiol oral o 100 µg transdérmico al día** para la masa ósea. Si se usa un AHC, **pauta continua o extendida** (fuerte). Gestágeno siempre con útero intacto, a más dosis si el estrógeno es alto. No hormonas «bioidénticas» magistrales. **La THS no es anticonceptiva.**",
+   "fuerza": "condicional"
+  },
+  {
+   "id": "e18",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Sin deseo reproductivo: THS",
+   "fila": "Andrógenos",
+   "tipo": "discrepa",
+   "texto": "**Testosterona transdérmica** a dosis fisiológicas para el deseo sexual hipoactivo, descartadas otras causas: debe considerarse en la IOP iatrogénica (fuerte) y puede considerarse en la no iatrogénica (condicional). Seguridad a largo plazo desconocida. No ofrecerla para el músculo.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e19",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Sin deseo reproductivo: THS",
+   "fila": "Control anual",
+   "tipo": "complementa",
+   "texto": "Revisión clínica periódica de adherencia y factores de riesgo; todo sangrado no programado se estudia. Si hay función intermitente y desea gestación natural: THS secuencial, que no reduce sus opciones.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e20",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Sin deseo reproductivo: THS",
+   "fila": "Dosis de THS en IOP (tabla VII)",
+   "tipo": "nueva",
+   "texto": "Estradiol: parche 75–100 µg/24 h, gel 1,5–2 mg u oral 2–4 mg. Gestágeno en pauta secuencial (12–14 días por ciclo) o continua: didrogesterona 20 o 10 mg, medroxiprogesterona 10 o 5 mg, noretisterona 2,5–10 o 2,5–5 mg; la progesterona micronizada necesita dosis mayores que la estándar. Se puede empezar más bajo para valorar tolerancia.",
+   "fuerza": "condicional"
+  },
+  {
+   "id": "e21",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Sin deseo reproductivo: THS",
+   "fila": "Inducción de la pubertad",
+   "tipo": "nueva",
+   "texto": "Estradiol a dosis baja desde los 11 años, subiendo en 2–3 años; mejor transdérmico (condicional). **No usar AHC.** Añadir gestágeno cíclico tras ~2 años de estrógeno o si hay sangrado.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e22",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Antes de la THS: contraindicaciones",
+   "fila": "Contraindicada",
+   "tipo": "complementa",
+   "texto": "Con antecedente de cáncer de mama, en general no THS. **BRCA1/2 sin cáncer de mama: la THS es una opción tras la anexectomía reductora.** Evitarla en tumores hormonodependientes de ovario o útero (sarcoma, endometrioide, células claras, granulosa, cordones sexuales). Sí THS tras carcinoma escamoso de cérvix; individualizar en el adenocarcinoma de cérvix; puede considerarse en el endometrio precoz de bajo riesgo y en el ovario epitelial (condicional).",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e23",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Antes de la THS: contraindicaciones",
+   "fila": "Esperar a la remisión",
+   "tipo": "discrepa",
+   "texto": "**Endometriosis:** no esperar; THS combinada estrógeno + gestágeno, incluso tras histerectomía (buena práctica). **La migraña no contraindica la THS**; si empeora, cambiar dosis o vía, y con aura usar la vía transdérmica.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e24",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Si no puede usar THS",
+   "fila": "Sofocos",
+   "tipo": "complementa",
+   "texto": "Pueden usarse los tratamientos no hormonales eficaces en la posmenopausia. Las terapias complementarias no sustituyen a la THS (fuerte); la fitoterapia china, la acupuntura y otros suplementos tienen evidencia insuficiente.",
+   "fuerza": "condicional"
+  },
+  {
+   "id": "e25",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Si no puede usar THS",
+   "fila": "Atrofia vaginal",
+   "tipo": "actualiza",
+   "texto": "**Ofrecer estrógeno vaginal**, también añadido a la THS si no basta (condicional). Lubricantes e hidratantes, combinables. Láser o energía térmica no como tratamiento estándar.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e26",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Si no puede usar THS",
+   "fila": "Osteoporosis",
+   "tipo": "discrepa",
+   "texto": "Bisfosfonatos u otros fármacos óseos **solo con consejo de un especialista en osteoporosis**, con especial cautela si desea gestación. Sus recomendaciones no incluyen los SERM (no hay ensayos en IOP).",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e27",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Medidas generales para todas",
+   "fila": "Calcio, vitamina D y ejercicio",
+   "tipo": "nueva",
+   "texto": "Suplementar calcio y vitamina D solo si el aporte o la vitamina D son insuficientes, o si hay baja masa ósea. Ejercicio con carga para el hueso y de resistencia si hay pérdida de masa o fuerza muscular.",
+   "fuerza": "condicional"
+  },
+  {
+   "id": "e28",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Medidas generales para todas",
+   "fila": "Apoyo y comunicación",
+   "tipo": "nueva",
+   "texto": "Comunicar el diagnóstico con empatía y tiempo para preguntas (puede seguirse el protocolo SPIKES), decidir de forma compartida, asegurar continuidad y derivar a grupos de apoyo y salud mental. Ofrecer a todas una valoración de su salud psicológica, calidad de vida y función sexual.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "e29",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Con deseo reproductivo",
+   "fila": "Ovodonación o embriodonación",
+   "tipo": "complementa",
+   "texto": "La ovodonación es la opción establecida. Con ovocitos de una hermana: riesgo genético compartido y más cancelaciones del ciclo. El embarazo por ovodonación es de alto riesgo y debe llevarse en una unidad obstétrica adecuada, informando al equipo del origen.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e30",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Con deseo reproductivo",
+   "fila": "Inducción de la ovulación",
+   "tipo": "complementa",
+   "texto": "Ninguna intervención ha demostrado aumentar la actividad ovárica ni la gestación natural. La gestación espontánea es posible (~5 % en la IOP no iatrogénica) pero poco probable.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e31",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Con deseo reproductivo",
+   "fila": "Turner",
+   "tipo": "actualiza",
+   "texto": "Cribado cardiaco completo y consejo por medicina materno-fetal y cardiología expertas en Turner antes de planear la gestación. El embarazo es de alto riesgo y puede llegar a desaconsejarse la ovodonación.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e32",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Con deseo reproductivo",
+   "fila": "Antes de la gestación",
+   "tipo": "nueva",
+   "texto": "Estudiar la causa de la IOP antes de la ovodonación. Valorar la función cardiometabólica y tiroidea antes del embarazo. Cardiología si hubo antraciclinas o radioterapia cardiaca; tras radioterapia uterina, embarazo de alto riesgo. Tranquilizar: la gestación espontánea tras IOP idiopática o la mayoría de quimioterapias no tiene más riesgo obstétrico.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e33",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Preservación de la fertilidad",
+   "fila": "Cuándo ofrecerla",
+   "tipo": "nueva",
+   "texto": "En las causas iatrogénicas puede considerarse antes del tratamiento, y debe hablarse con toda mujer en riesgo de IOP (y con sus familiares si lo desean). En la mayoría de IOP ya diagnosticadas no hay opción porque la reserva está agotada.",
+   "fuerza": "condicional"
+  },
+  {
+   "id": "e34",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Anticoncepción",
+   "fila": "AHC",
+   "tipo": "discrepa",
+   "texto": "Si no desea gestación, **anticoncepción**, pero sin preferencia por el AHC. El etinilestradiol aporta más estrógeno del necesario, con peor perfil lipídico y trombótico; para sustituir hormonas se prefiere la THS con estradiol, y la THS no protege del embarazo. Si se usa AHC, pauta continua o extendida.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e35",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Seguimiento y derivación",
+   "fila": "Controles (ESHRE)",
+   "tipo": "nueva",
+   "texto": "TSH cada 5 años; DXA según el resultado inicial; tensión, peso y tabaco anuales. Ac anti-21-hidroxilasa negativos: no repetir. Informar del mayor riesgo de ECV, osteoporosis, sarcopenia, deterioro cognitivo y de su impacto en la sexualidad.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e36",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Seguimiento y derivación",
+   "fila": "Familiares",
+   "tipo": "nueva",
+   "texto": "Hermanas e hijas de mujeres con IOP no iatrogénica tienen más riesgo (~15 %): informarlas de los síntomas, ofrecer apoyo y valorar su reserva ovárica; no hay forma de predecir ni prevenir la IOP. Consejo genético y estudio si hay FMR1 u otra causa genética.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "e37",
+   "fuente": "eshre2024",
+   "fecha": "2026-12-11",
+   "seccion": "Seguimiento y derivación",
+   "fila": "Anexectomía antes de los 45",
+   "tipo": "nueva",
+   "texto": "Antes de una anexectomía bilateral, sobre todo con riesgo medio de cáncer de ovario, comentar el riesgo de IOP, de deterioro cognitivo, demencia y parkinsonismo, y los riesgos y beneficios de la THS.",
+   "fuerza": "fuerte"
+  }
+ ],
  "historial": [
   {
    "v": 1,
@@ -56,6 +439,12 @@
    "fecha": "2026-12-10",
    "resumen": "Algoritmos 1, 2 y 3 redibujados con la misma disposición que en la MenoGuía (cajas, ramas y textos del PDF), con los colores de la app. El contenido de la ficha no cambia.",
    "archivo": "insuficiencia-ovarica-prematura@v2.json"
+  },
+  {
+   "v": 3,
+   "fecha": "2026-12-11",
+   "resumen": "Añadida la guía ESHRE 2024 como actualización: 37 aportes en sus filas (7 discrepan con la MenoGuía). La guía base no se modifica.",
+   "archivo": "insuficiencia-ovarica-prematura@v3.json"
   }
  ],
  "bloques": [
