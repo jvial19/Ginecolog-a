@@ -2,9 +2,9 @@
  "id": "endometriosis",
  "titulo": "Endometriosis",
  "subtitulo": "Diagnóstico y manejo integral",
- "fuente": "GAP SEGO 2026",
+ "fuente": "GAP SEGO 2026 + ACOG 2026",
  "area": "Ginecología general",
- "actualizada": "2026-12-04",
+ "actualizada": "2026-12-11",
  "doc": "https://claude.ai/artifact/C6aWdQp9ek7TYfUkFn9SK7",
  "sinonimos": [
   "endometrioma",
@@ -18,25 +18,198 @@
   "disquecia",
   "ENZIAN",
   "rASRM",
-  "EFI"
+  "EFI",
+  "ACOG",
+  "signo de deslizamiento",
+  "ECO transabdominal",
+  "biopsia",
+  "#Enzian",
+  "diagnóstico clínico"
  ],
  "pendiente": "Discrepancias (*): falta decidir si se muestra el grado del texto o el de la tabla I. De momento se muestra el del texto y se anota el de la tabla.",
- "version": 1,
+ "version": 2,
  "fuentes": [
   {
    "id": "sego2026",
    "cita": "SEGO. Guía de Asistencia Práctica: Endometriosis, diagnóstico y manejo integral. Sección de Endoscopia, 2026.",
    "tipo": "Guía base",
    "base": true
+  },
+  {
+   "id": "acog2026",
+   "etiqueta": "ACOG 2026",
+   "tipo": "Actualización",
+   "cita": "ACOG. Clinical Practice Guideline No. 11: Diagnosis of Endometriosis. Obstet Gynecol 2026;147(3):432–48.",
+   "enlace": "https://www.acog.org/clinical"
   }
  ],
- "aportes": [],
+ "aportes": [
+  {
+   "id": "a01",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Claves en 30 segundos",
+   "fila": "Novedades ACOG 2026",
+   "tipo": "complementa",
+   "texto": "Coincide con la SEGO en lo esencial: **el diagnóstico clínico basta para iniciar tratamiento médico empírico** (fuerte), **ECO TV como imagen inicial** (fuerte) y **ningún biomarcador** (fuerte). Añade: **ECO transabdominal** si la TV no es aceptable; **RM solo si hace falta caracterizar la profunda** (condicional). **Discrepa en la laparoscopia diagnóstica**: no la desaconseja, la deja a decisión compartida y, si se hace, con biopsia y tratamiento de las lesiones en el mismo acto."
+  },
+  {
+   "id": "a02",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Diagnóstico clínico suficiente",
+   "tipo": "complementa",
+   "texto": "El diagnóstico clínico (síntomas, exploración o ambos) **basta para iniciar tratamiento médico empírico** (calidad baja). Ofrecer el tratamiento **en paralelo a la imagen**, sin esperar el resultado.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "a03",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Alto índice de sospecha",
+   "tipo": "complementa",
+   "texto": "Sospechar ante **uno o más** síntomas cíclicos o no: DPC (≥ 6 meses), dismenorrea, dispareunia, disuria (o hematuria), disquecia o sangrado poscoital, o infertilidad con alguno de ellos. Preguntar localización (pélvica y extrapélvica), intensidad (EVA o escala numérica), frecuencia, duración e impacto en la calidad de vida. **Cuantos más síntomas, más probable** (OR 5,0 con uno; 84,7 con siete o más). Extrapélvicos: digestivos, dolor de hombro o subcostal, neumotórax, ciática, masa en cicatriz, fatiga.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "a04",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Factores de riesgo",
+   "tipo": "complementa",
+   "texto": "Menarquia < 10 años, ciclos < 26 días, nuliparidad, **IMC bajo**, anomalías müllerianas y exposición intraútero a dietilestilbestrol. Familiar de 1.er grado: riesgo **×3 a ×9** (la SEGO da ×5–7)."
+  },
+  {
+   "id": "a05",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Exploración física",
+   "tipo": "complementa",
+   "texto": "Sistemática por compartimentos: inspección del fondo de saco vaginal posterior; palpación de la pared abdominal y cicatrices (alodinia, hiperalgesia); patrón neurológico del dolor; bimanual central, anterior (vejiga), lateral (anejos), posterolateral (uterosacros) y posterior (Douglas, recto); **rectovaginal si el compartimento posterior es anormal**. Para la profunda: sensibilidad 71 %, especificidad 69 %. **Una exploración normal no descarta.** Fórnix posterior engrosado o nódulos en uterosacros: derivar a un cirujano experto."
+  },
+  {
+   "id": "a06",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Diagnóstico diferencial",
+   "tipo": "nueva",
+   "texto": "**Dolor no menstrual:** colon irritable, dolor neuropático, adherencias, atrapamiento nervioso de pared, EPI, masa anexial. **Dismenorrea:** primaria, adenomiosis, miomas, anomalías obstructivas en adolescentes. **Dispareunia:** disfunción sexual, suelo pélvico, abuso, ansiedad o depresión. **Digestivos:** hemorroides, estreñimiento, colon irritable, EII, fisura. **Disuria:** cistitis intersticial, vejiga dolorosa. **Infertilidad:** esterilidad de causa desconocida."
+  },
+  {
+   "id": "a07",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "ECO transvaginal experta",
+   "tipo": "complementa",
+   "texto": "Imagen inicial (calidad moderada), **aunque la exploración sea normal**. Si la TV no es aceptable o apropiada (adolescentes sin relaciones, víctimas de violencia sexual): **ofrecer ECO transabdominal** (buena práctica). Incluir: útero, ovarios, trompas, compartimento anterior y posterior, **signo de deslizamiento** (su pérdida sugiere profunda en Douglas) y marcadores indirectos (retroversión fija, ovarios fijos o mal situados, dolor localizado). Sensibilidad / especificidad: endometrioma 0,93 / 0,96; profunda 0,79 / 0,94; superficial 0,65 / 0,95. **Una imagen negativa no excluye**: tratar si hay síntomas.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "a08",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Resonancia magnética",
+   "tipo": "discrepa",
+   "texto": "Misma indicación que la SEGO (caracterizar la profunda para planificar el tratamiento), pero **recomendación condicional** (calidad moderada) frente a fuerte en la SEGO. Más sensible que la ECO para la profunda (0,94 frente a 0,79), sobre todo en uterosacros y vagina, pero menos específica (0,77). Tampoco detecta bien la superficial.",
+   "fuerza": "condicional"
+  },
+  {
+   "id": "a09",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "CA-125",
+   "tipo": "complementa",
+   "texto": "En contra de usar biomarcadores para diagnosticar (calidad baja). CA-125 > 35 U/ml: sensibilidad 0,40, especificidad 0,91. **Un CA-125 normal no descarta** endometriosis.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "a10",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "microARN",
+   "tipo": "complementa",
+   "texto": "Lo extiende a **cualquier biomarcador** de sangre, orina, endometrio u otros: de más de 1.000 candidatos estudiados, ninguno iguala a la laparoscopia ni aporta sobre la clínica y la ecografía.",
+   "fuerza": "fuerte"
+  },
+  {
+   "id": "a11",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Laparoscopia diagnóstica",
+   "tipo": "discrepa",
+   "texto": "La SEGO no la recomienda con fin diagnóstico. La ACOG la deja a **decisión compartida** frente al tratamiento empírico, y **puede considerarse aunque la exploración y la imagen sean negativas**: diagnóstico clínico dudoso, paciente que quiere un diagnóstico definitivo antes de tratar, o fracaso del tratamiento empírico. No es necesaria para iniciar tratamiento. Si se hace: cirujano formado, inspección sistemática de pelvis y abdomen y documentar aspecto, localización y estadio. En adolescentes las lesiones suelen ser rojas, blancas o claras.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "a12",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Biopsia en la laparoscopia",
+   "tipo": "nueva",
+   "texto": "Considerar **biopsia** de las lesiones sospechosas para confirmación histológica. **Una histología negativa no excluye** (lesiones no vistas, supresión hormonal previa, muestra escasa). Biopsia obligada si hay sospecha de malignidad.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "a13",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "ENZIAN",
+   "tipo": "complementa",
+   "texto": "El **#Enzian**, versión actualizada, sirve para la evaluación preoperatoria de la endometriosis peritoneal, ovárica y profunda y de la adenomiosis. La rASRM no se correlaciona con el dolor ni con la fertilidad y no recoge la profunda."
+  },
+  {
+   "id": "a14",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Diagnóstico",
+   "fila": "Adolescentes",
+   "tipo": "complementa",
+   "texto": "Síntomas más frecuentes: dismenorrea (83 %), dolor pélvico (43 %), digestivos (19 %), sangrado anómalo (18 %) y dispareunia (14 %). Pistas: náuseas con el dolor, **dismenorrea que no cede con AINE o ACO** y absentismo escolar con la regla. Exploración bimanual por decisión compartida; si no se hace, al menos exploración abdominal. Imagen: transabdominal si la TV no procede."
+  },
+  {
+   "id": "a15",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Tratamiento quirúrgico",
+   "fila": "Lesiones superficiales visibles",
+   "tipo": "complementa",
+   "texto": "Tratar las lesiones sospechosas **en la laparoscopia inicial cuando sea posible**, para evitar otra cirugía. Pedir antes el consentimiento para el tratamiento. La imagen preoperatoria ayuda a planificar y a evitar hallazgos que superen la experiencia del cirujano.",
+   "fuerza": "gpp"
+  },
+  {
+   "id": "a16",
+   "fuente": "acog2026",
+   "fecha": "2026-12-11",
+   "seccion": "Seguimiento y derivación",
+   "fila": "Riesgo de cáncer de ovario",
+   "tipo": "complementa",
+   "texto": "La ACOG da riesgos relativos: metaanálisis RR 1,93 (células claras 3,44; endometrioide 2,33), con sesgo de publicación; una cohorte, HR 4,20 y **9,66 con endometrioma o profunda**. Biopsia e histología si hay sospecha de malignidad antes o durante la cirugía. No trata el seguimiento."
+  }
+ ],
  "historial": [
   {
    "v": 1,
    "fecha": "2026-12-04",
    "resumen": "Versión inicial a partir de la GAP SEGO 2026.",
    "archivo": "endometriosis@v1.json"
+  },
+  {
+   "v": 2,
+   "fecha": "2026-12-11",
+   "resumen": "Añadida la guía de diagnóstico ACOG 2026 (CPG n.º 11) como actualización: 16 aportes en sus filas (2 discrepan con la GAP SEGO: RM y laparoscopia diagnóstica). La guía base no se modifica.",
+   "archivo": "endometriosis@v2.json"
   }
  ],
  "bloques": [
