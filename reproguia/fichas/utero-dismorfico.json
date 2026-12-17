@@ -1,0 +1,509 @@
+{
+"id": "utero-dismorfico",
+"titulo": "Útero dismórfico",
+"subtitulo": "",
+"fuente": "",
+"area": "Malformaciones uterinas",
+"actualizada": "2026-12-16",
+"version": 1,
+"pdf": "Útero dismórfico.pdf",
+"sinonimos": [
+"útero en T",
+"útero infantil",
+"U1",
+"metroplastia de ampliación",
+"HOME-DU",
+"regla del 10",
+"CUME"
+],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-16",
+"resumen": "Versión inicial (Útero dismórfico.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Definición y subtipos"
+},
+{
+"t": "p",
+"x": "Grupo **U1** de la clasificación ESGE/ESHRE: todos aquellos úteros con un **contorno uterino exterior normal**, pero con una **forma anormal de la cavidad uterina**, excluido el útero septo."
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Subtipo",
+"Características"
+],
+"rows": [
+[
+"**U1a · útero en T**",
+"Cavidad estrecha por engrosamiento de las paredes laterales; proporción 2/3 cuerpo y 1/3 cérvix."
+],
+[
+"**U1b · útero infantil**",
+"Cavidad estrecha sin engrosamiento de las paredes laterales; proporción inversa 1/3 cuerpo y 2/3 cérvix. Suele asociar menor tamaño uterino total."
+],
+[
+"**U1c · otros**",
+"Deformidades menores de la cavidad, incluidas las indentaciones fúndicas < 50 % del grosor de la pared."
+]
+]
+},
+{
+"t": "img",
+"src": "img/utero-dismorfico-1.jpg",
+"alt": "Figuras 25-2 y 25-3. Útero normal, hipoplásico e infantil; grupo U1.",
+"pie": "Figuras 25-2 y 25-3. Útero normal, hipoplásico e infantil; grupo U1."
+},
+{
+"t": "p",
+"x": "Útero **hipoplásico**: tamaño pequeño pero proporción cuerpo/cuello normal (2:1)."
+},
+{
+"t": "h3",
+"x": "Subclasificación T, Y e I"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Útero en Y:** además del estrechamiento, indentación en la zona fúndica."
+},
+{
+"x": "**Útero en I:** estrechamiento de toda la cavidad, incluido el fondo, con distancia interostium < 2 cm."
+}
+]
+},
+{
+"t": "img",
+"src": "img/utero-dismorfico-4.jpg",
+"alt": "Figura 25-13. Subclasificación en T, Y e I.",
+"pie": "Figura 25-13. Subclasificación en T, Y e I."
+},
+{
+"t": "h2",
+"x": "Etiología"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Dietilestilbestrol (DES):** cerca del 70 % de las expuestas in utero desarrollaban anomalías uterinas; la más frecuente, el útero en T. Los actuales úteros dismórficos no están relacionados con el DES."
+},
+{
+"x": "**Malformación congénita mülleriana** durante el desarrollo fetal (muchos autores)."
+},
+{
+"x": "**Adenomiosis:** el engrosamiento de la pared estrecha la cavidad."
+},
+{
+"x": "**Tuberculosis:** casos graves con afectación miometrial; trompas también afectadas y tuberculina positiva."
+},
+{
+"x": "**Trauma intrauterino previo:** adherencias en las paredes laterales."
+}
+]
+},
+{
+"t": "h2",
+"x": "Clínica"
+},
+{
+"t": "p",
+"x": "Probablemente la malformación que se asocia a **peores resultados obstétricos**: recién nacidos a término < 4 % y altas tasas de infertilidad y aborto."
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Resultado (útero en T)",
+"Cifra"
+],
+"rows": [
+[
+"Aborto espontáneo",
+"hasta 80 %"
+],
+[
+"Embarazo ectópico",
+"hasta 15,5 %"
+],
+[
+"Fallo repetido de implantación",
+"hasta 35 %"
+],
+[
+"Parto prematuro",
+"> 60 %"
+],
+[
+"Recién nacido vivo antes de la corrección",
+"< 2 %"
+]
+]
+},
+{
+"t": "p",
+"x": "Causas propuestas: escaso volumen de la cavidad, hipercontractilidad uterina, endometrios deficientes y alteración de la ventana de implantación."
+},
+{
+"t": "h2",
+"x": "Diagnóstico"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**HSG:** cavidad con estrechamiento de las paredes laterales en forma de T; útero infantil más pequeño y con proporción cuerpo/cuello invertida."
+},
+{
+"x": "**Eco 2D:** no da plano coronal, pero mide la longitud total. Tamaño menor de lo normal: fundus-OCE < 6,25 cm; hipoplásico (2:1) o infantil (1:1 o 1:2)."
+},
+{
+"x": "**Eco 3D:** base del diagnóstico actual, con criterios medidos en el plano coronal."
+},
+{
+"x": "**Histeroscopia:** cavidad tubular; en el útero en T es muy difícil, a veces imposible, ver ambos ostia. En Y se aprecia la indentación fúndica; en I, ambos ostia muy próximos."
+}
+]
+},
+{
+"t": "h3",
+"x": "Criterios CUME (2020) · los más aceptados"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Criterio (plano coronal)",
+"Punto de corte"
+],
+"rows": [
+[
+"Ángulo de indentación lateral",
+"≤ 130°"
+],
+[
+"Ángulo en T (zona del ostium)",
+"≤ 40°"
+],
+[
+"Indentación lateral interna",
+"≥ 7 mm"
+]
+],
+"pie": "Normal: 0-1 criterios · Borderline: 2 · Útero en T: 3."
+},
+{
+"t": "img",
+"src": "img/utero-dismorfico-3.jpg",
+"alt": "Figura 25-12. Criterios CUME.",
+"pie": "Figura 25-12. Criterios CUME."
+},
+{
+"t": "h3",
+"x": "Criterios de Exacoustos (2015)"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "W1: distancia interostium · W2: anchura en la zona ístmica · M: interostium a serosa · A: ángulo lateral ístmico (Ar, Al) · L: interostium a la indentación fúndica."
+},
+{
+"x": "Media de A: 126,5 ± 11,4° en dismórficos frente a 144,2 ± 10,2° en septos. W1:W2: 5,4 ± 1,2 frente a 2,33 ± 1,7 en normales."
+}
+]
+},
+{
+"t": "img",
+"src": "img/utero-dismorfico-2.jpg",
+"alt": "Figura 25-11. Criterios de Exacoustos.",
+"pie": "Figura 25-11. Criterios de Exacoustos."
+},
+{
+"t": "h3",
+"x": "Regla del 10 (SEGO, 2021)"
+},
+{
+"t": "p",
+"x": "Tras obtener el plano coronal: **R0** distancia interostium; **R10** anchura de la cavidad paralela a R0 a 10 mm; **R20** a 20 mm. Diagnóstico de útero dismórfico si **R10 ≤ 10 mm**."
+},
+{
+"t": "img",
+"src": "img/utero-dismorfico-5.jpg",
+"alt": "Figura 25-14. Regla del 10: útero normal y dismórfico.",
+"pie": "Figura 25-14. Regla del 10: útero normal y dismórfico."
+},
+{
+"t": "h2",
+"x": "Indicaciones quirúrgicas"
+},
+{
+"t": "box",
+"c": "si",
+"blocks": [
+{
+"t": "p",
+"x": "✅ **Operar**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Útero dismórfico con **malos resultados obstétricos**: aborto de repetición y fallos repetidos de implantación."
+},
+{
+"x": "En población **abortadora de repetición** con útero dismórfico se podría indicar la metroplastia de ampliación, ya que podría reducir un nuevo aborto (Introducción)."
+},
+{
+"x": "En **infertilidad** con útero dismórfico se podría indicar, ya que podría mejorar los resultados por TRA y espontáneos, con complicaciones similares a otras histeroscopias (Introducción)."
+}
+]
+}
+]
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "🟡 **En debate**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Cirugía profiláctica** en útero en T que aún no busca gestación: controversia."
+},
+{
+"x": "No hay estudios aleatorizados. Metaanálisis de Coelho Neto: actitud expectante. Metaanálisis de Garzón: la corrección se asocia a altas tasas de recién nacido vivo y bajas de aborto."
+}
+]
+}
+]
+},
+{
+"t": "box",
+"c": "no",
+"blocks": [
+{
+"t": "p",
+"x": "❌ **Útero infantil (U1b)**"
+},
+{
+"t": "p",
+"x": "Más controversia: se establece como **primera opción un tratamiento médico** (terapia de seudoembarazo de Migliavacca), aunque algunos autores proponen metroplastia de ampliación."
+}
+]
+},
+{
+"t": "h2",
+"x": "Planificación"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Planificación precisa con **eco 3D previa**: grado de estrechamiento y si existe indentación fúndica (útero en Y)."
+},
+{
+"x": "Apenas crecimiento endometrial: **fase proliferativa** o preparación con anticonceptivos orales."
+}
+]
+},
+{
+"t": "h2",
+"x": "Técnica paso a paso"
+},
+{
+"t": "p",
+"x": "Objetivo: conseguir una cavidad más amplia, **simétrica y de morfología triangular**.",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/utero-dismorfico-t.svg",
+"alt": "Esquema de la metroplastia de ampliación (basado en la descripción del tema).",
+"pie": "Esquema de la metroplastia de ampliación (basado en la descripción del tema)."
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "**Dos incisiones en las paredes laterales**, equidistantes de la pared anterior y posterior, que seccionan los anillos musculares de la capa interna."
+},
+{
+"x": "**Recorrido:** desde el orificio cervical interno hasta ambos ostium, o viceversa, avanzando sobre la misma línea."
+},
+{
+"x": "**Profundidad:** aproximadamente **6-7 mm a cada lado**."
+},
+{
+"x": "**Final:** visualización de ambos ostia en una visión panorámica de la cavidad, con morfología triangular."
+}
+]
+},
+{
+"t": "img",
+"src": "img/utero-dismorfico-6.jpg",
+"alt": "Figura 25-17. Área en la que hay que incidir.",
+"pie": "Figura 25-17. Área en la que hay que incidir."
+},
+{
+"t": "h3",
+"x": "Variante HOME-DU (Di Spiezio, 2015)"
+},
+{
+"t": "p",
+"x": "Además de las incisiones laterales, **dos incisiones en la cara anterior y posterior**, desde el fundus hasta el istmo. Serie de 30 pacientes: embarazo clínico 57 %, niño en casa 40 %."
+},
+{
+"t": "h3",
+"x": "Instrumental y dirección del corte"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Instrumento",
+"Dirección",
+"Notas"
+],
+"rows": [
+[
+"Histeroscopio con canal de 5 mm, óptica de 30°, microtijeras o electrodo bipolar",
+"Desde el istmo en dirección craneal hacia el ostium ipsilateral",
+"El más usado en las series"
+],
+[
+"Resector (asa de Collins, mono o bipolar)",
+"Caudal: del ostium hacia el OCI",
+"Precisa dilatación cervical, a veces extremadamente complicada"
+],
+[
+"Minirresector",
+"Caudal: del ostium hacia el OCI",
+"Sin dilatación previa; la metroplastia más rápida"
+],
+[
+"Fibra láser",
+"—",
+"Resultados y tiempos similares al bipolar"
+],
+[
+"Morceladores",
+"—",
+"Casos clínicos aislados"
+]
+]
+},
+{
+"t": "img",
+"src": "img/utero-dismorfico-7.jpg",
+"alt": "Figura 25-21. Antes y después de la cirugía.",
+"pie": "Figura 25-21. Antes y después de la cirugía."
+},
+{
+"t": "h2",
+"x": "Postoperatorio y control"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Terapia hormonal combinada 1-2 meses** para evitar adherencias. Gel antiadherencial: no aceptado por todos."
+},
+{
+"x": "**Histeroscopia de second look** en fase proliferativa, 1-2 ciclos después: confirmar la morfología y resolver sinequias en el mismo acto."
+},
+{
+"x": "**Eco 3D en fase secretora:** aumento de la cavidad en el 1/3 medio y del volumen total."
+},
+{
+"x": "El área incidida se recubre de endometrio a las **~8 semanas**: período recomendado antes de intentar gestación (regla no demostrada)."
+},
+{
+"x": "Complicaciones < 1 % (perforación, falsa vía, laceración cervical, sangrado, infección): las inherentes a cualquier histeroscopia quirúrgica."
+}
+]
+},
+{
+"t": "h2",
+"x": "Resultados de la metroplastia"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Resultado",
+"Antes",
+"Después (infertilidad primaria)",
+"Después (aborto de repetición)"
+],
+"rows": [
+[
+"Embarazo clínico",
+"36,7 %",
+"57,19 %",
+"69,10 %"
+],
+[
+"Aborto espontáneo",
+"86,6 %",
+"20,2 %",
+"21,4 %"
+],
+[
+"Embarazo ectópico",
+"11,4 %",
+"4,85 % (global)",
+"—"
+],
+[
+"Parto prematuro",
+"61,5 %",
+"12,78 % (global)",
+"—"
+],
+[
+"Recién nacido vivo",
+"1,9 %",
+"44,5 %",
+"56,88 %"
+]
+],
+"pie": "Estudios retrospectivos, sin grupo control. Concepción espontánea tras la cirugía: 51,8 %."
+},
+{
+"t": "h2",
+"x": "Puntos clave"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Grupo U1: contorno exterior normal con forma anormal de la cavidad, excluido el septo. Grupos principales: útero en T y útero infantil."
+},
+{
+"x": "No existen criterios definidos; los más aceptados son los del grupo CUME."
+},
+{
+"x": "La metroplastia de ampliación con incisiones en paredes laterales hasta una cavidad triangular es la opción más aceptada en los úteros en T."
+},
+{
+"x": "En los úteros infantiles se establece como primera opción un tratamiento médico."
+}
+]
+}
+],
+"orden": 3
+}

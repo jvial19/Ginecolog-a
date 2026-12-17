@@ -1,0 +1,446 @@
+{
+"id": "istmocele",
+"titulo": "Istmocele",
+"subtitulo": "",
+"fuente": "",
+"area": "Malformaciones uterinas",
+"actualizada": "2026-12-16",
+"version": 1,
+"pdf": "Istmocele.pdf",
+"sinonimos": [
+"nicho",
+"defecto de cicatriz de cesárea",
+"CSD",
+"istmoplastia",
+"niche"
+],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-16",
+"resumen": "Versión inicial (Istmocele.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Definición"
+},
+{
+"t": "p",
+"x": "Defecto **yatrogénico** similar a un hueco localizado en la pared uterina anterior, en el sitio de la **cicatriz de una cesárea** previa, resultado de una cicatrización defectuosa. También se llama defecto de cicatriz de la cesárea (CSD), bolsa o nicho; suele ser asintomático."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Se visualiza mejor en la **fase preovulatoria**, cuando se acumula moco con algo de sangre en el defecto."
+},
+{
+"x": "**Cesárea electiva** o sin modificación cervical: más alto, en la unión cérvix/cuerpo."
+},
+{
+"x": "**Trabajo de parto activo** con modificación cervical: más bajo, en el tercio medio del canal cervical."
+}
+]
+},
+{
+"t": "img",
+"src": "img/istmocele-1.jpg",
+"alt": "Figura 30-2. Localización según el momento de la cesárea.",
+"pie": "Figura 30-2. Localización según el momento de la cesárea."
+},
+{
+"t": "p",
+"x": "Prevalencia: 24-70 % por eco transvaginal y 56-84 % por histerosonografía en población aleatoria; 70-84 % en sintomáticas. A mayor número de cesáreas, más istmocele; la **retroflexión uterina** también se relaciona."
+},
+{
+"t": "h3",
+"x": "Hipótesis etiológicas"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Incisiones bajas** que engloban glándulas productoras de moco cervical (riesgo seis veces mayor: 41 % frente a 7 %); dilatación ≥ 5 cm."
+},
+{
+"x": "**Adherencias** entre la cicatriz y la pared abdominal que traccionan la cicatriz."
+},
+{
+"x": "**Cierre incompleto** de la pared uterina: el cierre en doble capa con suturas cruzadas e incluyendo la decidua reduce el istmocele."
+},
+{
+"x": "**Factores de la paciente:** IMC elevado, diabetes gestacional, preeclampsia."
+}
+]
+},
+{
+"t": "h2",
+"x": "Clínica"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Sangrado uterino anormal** (lo más frecuente): manchado o secreción posmenstrual, menstruación prolongada o más abundante. El defecto actúa como reservorio."
+},
+{
+"x": "**Dolor:** dismenorrea 53 %, dolor pélvico crónico 39,6 %, dispareunia 18,3 %. Correlación con el tamaño del istmocele."
+},
+{
+"x": "**Infertilidad:** el moco, la sangre acumulada y la inflamación alteran el transporte espermático y la implantación."
+},
+{
+"x": "**Riesgos obstétricos:** embarazo en la cicatriz, placenta previa, placenta anormalmente invasiva, dehiscencia y ruptura uterina."
+}
+]
+},
+{
+"t": "h2",
+"x": "Diagnóstico"
+},
+{
+"t": "p",
+"x": "La **ecografía transvaginal** es la técnica inicial más común en sintomáticas con cesárea previa. Entre el **día 7-14** del ciclo es más probable que haya líquido, sin necesidad de contraste; si no, salino o gel aumentan la sensibilidad."
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "**Definición NICHE (2016):** hendidura en el sitio de la cicatriz con una profundidad de **al menos 2 mm**. Simple, simple con una rama o complejo (más de una rama)."
+}
+]
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Plano",
+"Medición"
+],
+"rows": [
+[
+"Sagital",
+"Longitud, profundidad, **grosor miometrial residual (RMT)** y grosor miometrial adyacente (AMT)"
+],
+[
+"Transversal",
+"Ancho e identificación de ramas"
+]
+]
+},
+{
+"t": "img",
+"src": "img/istmocele-2.jpg",
+"alt": "Figura 30-5. Mediciones básicas (European Niche Taskforce).",
+"pie": "Figura 30-5. Mediciones básicas (European Niche Taskforce)."
+},
+{
+"t": "p",
+"x": "Una clasificación por superficie: grado 1 (15 mm²), grado 2 (16-25 mm²), grado 3 (> 25 mm²). No hay un estándar universal."
+},
+{
+"t": "p",
+"x": "**Histeroscopia:** concavidad en la unión uterocervical o en el canal cervical, rodeada de un anillo fibrótico, con sangre marrón y moco; endometrio congestionado y tejido inflamado. Permite descartar otra patología intrauterina."
+},
+{
+"t": "h2",
+"x": "Indicaciones de tratamiento"
+},
+{
+"t": "img",
+"src": "img/istmocele-t.svg",
+"alt": "Algoritmo de decisión construido con lo que indica el tema.",
+"pie": "Algoritmo de decisión construido con lo que indica el tema."
+},
+{
+"t": "box",
+"c": "no",
+"blocks": [
+{
+"t": "p",
+"x": "❌ **No tratar**"
+},
+{
+"t": "p",
+"x": "No todos los istmoceles causan síntomas, infertilidad o complicación del embarazo. Como el tratamiento se realiza sobre todo para aliviar los síntomas, **los nichos sin síntomas no deben tratarse**."
+}
+]
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "💊 **Primera opción: tratamiento médico**"
+},
+{
+"t": "p",
+"x": "Anticonceptivo oral o DIU medicado. Son menos eficientes que la cirugía para acortar el manchado y el dolor. Con DIU-LNG, mejoría en el 78,6 % tras 1 año."
+}
+]
+},
+{
+"t": "box",
+"c": "si",
+"blocks": [
+{
+"t": "p",
+"x": "✅ **Cirugía:** mujeres **sintomáticas e infértiles**, mediante toma de decisiones conjunta"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**RMT > 3 mm:** tratamiento **histeroscópico** factible y seguro (consenso del Global Congress on Hysteroscopy). Debe discutirse como **primera opción** tras evaluar el tratamiento médico."
+},
+{
+"x": "**RMT < 3 mm:** favorecer el abordaje **laparoscópico** (o vaginal) por el riesgo teórico de perforación y lesión vesical. El límite de 3 mm es arbitrario."
+},
+{
+"x": "**Deseo de fertilidad futura** con **RMT < 2 mm** o **profundidad/RMT > 1,30** (riesgo de ruptura en el parto): reparación **vaginal o laparoscópica con cierre en múltiples capas**."
+},
+{
+"x": "La reparación antes del embarazo parece indicada como **prevención del ectópico en la cicatriz** y de placentaciones anormales."
+}
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "Técnica histeroscópica paso a paso"
+},
+{
+"t": "p",
+"x": "Istmoplastia histeroscópica: restaura la continuidad del canal cervical y mejora el drenaje menstrual. Resectoscopio de 26-27 Fr o **minirresectoscopio de 15-16 Fr** (sin dilatación cervical y menos tiempo quirúrgico).",
+"c": "flecha"
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "**Preparación:** llenar la vejiga con solución de **azul de metileno**. Localizar el istmocele con abordaje **vaginoscópico**."
+},
+{
+"x": "**Paso 1 · borde proximal:** con asa circular a 90° y corriente de corte pura de 100 W, resecar el tejido fibrótico del borde inferior/proximal del nicho (más cercano al OCE) (Fabres)."
+},
+{
+"x": "**Paso 2 · borde distal:** resecar el borde superior/distal (más cercano a la cavidad) (Gubbini)."
+},
+{
+"x": "**Paso 3 · fondo del nicho:** electrodo de bola para vaporizar los vasos superficiales y el tejido inflamado residual (daño térmico < 1 mm)."
+},
+{
+"x": "**Paso 4 · hemostasia y ablación 360°:** reducir el flujo y la presión del medio de distensión y coagular con bola los vasos endocervicales (daño < 3 mm), para facilitar la reepitelización del canal."
+}
+]
+},
+{
+"t": "img",
+"src": "img/istmocele-3.jpg",
+"alt": "Figura 30-7. Resección solo del borde proximal (A) o de ambos bordes (B). RM: miometrio residual.",
+"pie": "Figura 30-7. Resección solo del borde proximal (A) o de ambos bordes (B). RM: miometrio residual."
+},
+{
+"t": "img",
+"src": "img/istmocele-5.jpg",
+"alt": "Figura 30-9. Tratamiento resectoscópico en forma de canal: primer, segundo y tercer paso.",
+"pie": "Figura 30-9. Tratamiento resectoscópico en forma de canal: primer, segundo y tercer paso."
+},
+{
+"t": "img",
+"src": "img/istmocele-6.jpg",
+"alt": "Figura 30-10. Técnica tipo canal con resectoscopio de 26 Fr (A) y 16 Fr (B), pasos 1-4.",
+"pie": "Figura 30-10. Técnica tipo canal con resectoscopio de 26 Fr (A) y 16 Fr (B), pasos 1-4."
+},
+{
+"t": "img",
+"src": "img/istmocele-4.jpg",
+"alt": "Figura 30-8. Resectoscopio de 16 Fr (5 mm) frente a 26 Fr (9 mm).",
+"pie": "Figura 30-8. Resectoscopio de 16 Fr (5 mm) frente a 26 Fr (9 mm)."
+},
+{
+"t": "p",
+"x": "Tras el procedimiento se ha descrito un aumento de la TMR media (+2 mm) y una reducción del tamaño del defecto.",
+"c": "flecha"
+},
+{
+"t": "h2",
+"x": "Técnica laparoscópica paso a paso"
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "**Abrir el peritoneo** y separar con seguridad la **vejiga** de la pared anterior."
+},
+{
+"x": "**Localizar el defecto:** luz del histeroscopio a través del cuello («**signo de Halloween**»), Hegar deslizado por la pared anterior, eco transvaginal, legra o globo."
+},
+{
+"x": "**Abrir la cicatriz** de un extremo al otro (láser de CO₂, gancho monopolar, ultrasonido o tijera)."
+},
+{
+"x": "**Extirpar el tejido fibrótico** de los bordes hasta el miometrio sano."
+},
+{
+"x": "**Insertar una sonda de Hegar** en el cuello para preservar la continuidad del canal cervical con la cavidad."
+},
+{
+"x": "**Cerrar el defecto** con sutura absorbible retardada (Vicryl 2-0 u otras), en una o dos capas."
+},
+{
+"x": "**Cerrar el peritoneo.**"
+}
+]
+},
+{
+"t": "img",
+"src": "img/istmocele-7.jpg",
+"alt": "Figura 30-12. Reparación laparoscópica (Litta).",
+"pie": "Figura 30-12. Reparación laparoscópica (Litta)."
+},
+{
+"t": "img",
+"src": "img/istmocele-8.jpg",
+"alt": "Figura 30-13. «Signo de Halloween» (A) y efecto de enganche con sonda (B).",
+"pie": "Figura 30-13. «Signo de Halloween» (A) y efecto de enganche con sonda (B)."
+},
+{
+"t": "h2",
+"x": "Técnica vaginal paso a paso"
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "Entrar en el **espacio vesicocervical**: incisión anterior **0,5 cm por debajo** del área de reflexión cervicovesical, de las **3 a las 9** en punto."
+},
+{
+"x": "**Disecar la vejiga** del útero con tijeras hasta el peritoneo (solo se entra en la cavidad abdominal si el defecto está en el segmento uterino inferior)."
+},
+{
+"x": "**Exponer el defecto** y colocar una **sonda** por el cuello; medir el grosor del segmento con el dedo índice."
+},
+{
+"x": "**Resecar el defecto** y el tejido fibroso circundante hasta miometrio sano, con la sonda como marcador."
+},
+{
+"x": "**Cerrar** con capa simple o doble de puntos sueltos absorbibles o sutura continua; hemostasia y sutura de la **incisión vaginal**."
+}
+]
+},
+{
+"t": "img",
+"src": "img/istmocele-9.jpg",
+"alt": "Figura 30-14. Reparación vaginal (Candiani).",
+"pie": "Figura 30-14. Reparación vaginal (Candiani)."
+},
+{
+"t": "h2",
+"x": "Comparación de abordajes"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"",
+"Histeroscópico",
+"Laparoscópico",
+"Vaginal"
+],
+"rows": [
+[
+"Tiempo quirúrgico",
+"11-23 min",
+"42-117 min (robótico 240)",
+"33-120 min"
+],
+[
+"Asintomáticas tras cirugía",
+"59,6-100 %",
+"64,1-100 %",
+"64,1-100 %"
+],
+[
+"Tasa de embarazo (series en infértiles)",
+"94,3 %",
+"61,4 %",
+"66,9 %"
+],
+[
+"Qué consigue",
+"Mejora el drenaje menstrual; menos invasivo",
+"Aumenta el grosor miometrial",
+"Aumenta el grosor miometrial"
+]
+],
+"pie": "No hay estudios aleatorizados; no hay protocolo laparoscópico ni vaginal estándar."
+},
+{
+"t": "h2",
+"x": "Después de la cirugía"
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "Tras la corrección quirúrgica del istmocele se debería **esperar tres meses** y realizar una **histeroscopia de confirmación** antes de intentar una nueva gestación, asociando **anticoncepción hormonal** en este período (Introducción)."
+}
+]
+},
+{
+"t": "p",
+"x": "La corrección puede mejorar la gestación natural y con TRA en infertilidad secundaria y reducir el embarazo ectópico en la cicatriz, el acretismo y la ruptura uterina periparto (Introducción)."
+},
+{
+"t": "h2",
+"x": "Riesgo en embarazo posterior"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Defectos grandes (**RMT < 2,2 mm**): riesgo de dehiscencia de hasta el 42,9 %."
+},
+{
+"x": "**Profundidad/RMT < 0,785:** probabilidad mínima de separación; **> 1,30:** riesgo > 50 %."
+},
+{
+"x": "Embarazo **sobre** la cicatriz (tipo 1): 1/1.800-1/2.000; **dentro** del istmocele (tipo 2): resultado significativamente peor."
+}
+]
+},
+{
+"t": "h2",
+"x": "Puntos clave"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "El tratamiento quirúrgico debe realizarse mejor en mujeres sintomáticas e infértiles mediante una toma de decisiones conjunta."
+},
+{
+"x": "Los resultados no son significativamente diferentes entre los diversos procedimientos."
+},
+{
+"x": "La istmoplastia histeroscópica es mínimamente invasiva, eficaz para el alivio de los síntomas y la mejora de la fertilidad; con la ablación de 360° restaura el flujo menstrual a través del cuello."
+},
+{
+"x": "La reparación histeroscópica parece ser el tratamiento más popular y menos invasivo para discutir como primera opción."
+}
+]
+}
+],
+"orden": 6
+}

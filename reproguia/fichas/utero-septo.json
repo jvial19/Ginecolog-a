@@ -1,0 +1,474 @@
+{
+"id": "utero-septo",
+"titulo": "Útero septo",
+"subtitulo": "",
+"fuente": "",
+"area": "Malformaciones uterinas",
+"actualizada": "2026-12-16",
+"version": 1,
+"pdf": "Útero septo.pdf",
+"sinonimos": [
+"tabique uterino",
+"septotomía",
+"metroplastia histeroscópica",
+"U2",
+"subsepto"
+],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-16",
+"resumen": "Versión inicial (Útero septo.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Definición"
+},
+{
+"t": "p",
+"x": "El útero septo es la anomalía uterina congénita más común, aunque su verdadera prevalencia es difícil de establecer, ya que muchos defectos del tabique uterino son asintomáticos. Su presencia oscila entre 1 y 2 por 1.000 hasta un máximo de 15 por 1.000."
+},
+{
+"t": "p",
+"x": "Se produce como resultado de un defecto en el proceso de reabsorción del tejido remanente que queda tras la fusión de los dos conductos paramesonéfricos (müllerianos). Los tabiques están compuestos sobre todo por la combinación de fibras musculares y tejido conjuntivo en distintas proporciones: no todos los septos son iguales."
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "Aún no se ha establecido un consenso universal sobre los criterios diagnósticos y la clasificación."
+}
+]
+},
+{
+"t": "h2",
+"x": "Criterios y clasificación"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Sistema",
+"Definición de útero septo"
+],
+"rows": [
+[
+"**AFS 1988**",
+"Clase V (Va completo, Vb parcial). Imagen coronal sin criterio medible."
+],
+[
+"**ESHRE/ESGE 2013**",
+"Contorno uterino normal y hendidura interna en la línea media del fondo **> 50 % del grosor de la pared**, con independencia del tamaño. **U2a** parcial (por encima del OCI) · **U2b** completo (hasta el OCI)."
+],
+[
+"**ASRM 2016**",
+"Hendidura interna **> 15 mm** de profundidad y ángulo **< 90°**. Arcuato normal: < 1 cm y ángulo > 90°. Zona gris: 10-15 mm."
+],
+[
+"**CUME 2018**",
+"Indentación interna **> 10 mm**, ángulo **< 140°**, o relación indentación/grosor de pared **> 110 %**."
+],
+[
+"**ASRM 2021**",
+"Longitud del tabique **> 1 cm** desde la línea interostial y ángulo del vértice **< 90°**."
+]
+]
+},
+{
+"t": "img",
+"src": "img/utero-septo-1.jpg",
+"alt": "Figura 24-3. Útero septado según ESGE/ESHRE, CUME y ASRM.",
+"pie": "Figura 24-3. Útero septado según ESGE/ESHRE, CUME y ASRM."
+},
+{
+"t": "p",
+"x": "La presencia de útero septado es mucho más frecuente con los criterios ESHRE/ESGE que con los criterios ASRM.",
+"c": "flecha"
+},
+{
+"t": "h2",
+"x": "Implicación clínica"
+},
+{
+"t": "p",
+"x": "Todos los estudios sugieren que el útero septo se asocia con una mayor tasa de aborto espontáneo, así como con tasas más altas de parto prematuro en comparación con los controles. No hay trabajos randomizados de calidad."
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Resultado (Venetis)",
+"RR (IC 95 %)"
+],
+"rows": [
+[
+"Aborto en el primer trimestre",
+"2,65 (1,39-5,06)"
+],
+[
+"Parto prematuro < 37 semanas",
+"2,11 (1,51-2,94)"
+],
+[
+"Mala presentación en el parto",
+"4,35 (2,52-7,50)"
+],
+[
+"Restricción del crecimiento intrauterino",
+"2,54 (1,04-6,23)"
+],
+[
+"Desprendimiento de placenta",
+"4,37 (1,12-17,08)"
+],
+[
+"Mortalidad perinatal",
+"2,43 (1,10-5,36)"
+]
+]
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Defecto de reabsorción puro** con fusión normal: tabique fibroso y menos vascularizado → subfertilidad."
+},
+{
+"x": "**Defecto mixto** (fusión y reabsorción): tabique más muscular y vascularizado → pérdidas recurrentes de embarazo y partos prematuros."
+}
+]
+},
+{
+"t": "h2",
+"x": "Diagnóstico"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**HSG:** precisión baja para distinguir septo de bicorne (5,6-88 %)."
+},
+{
+"x": "**Eco 3D + infusión salina:** precisión del 100 %; **eco 3D sin infusión:** más del 88 %."
+},
+{
+"x": "**RM:** de gran valor en situaciones complejas."
+},
+{
+"x": "**Histeroscopia:** información muy precisa de vagina, canal cervical y cavidad, pero no evalúa el contorno externo: no diferencia el útero septo del bicorne."
+}
+]
+},
+{
+"t": "h3",
+"x": "Histeroscopia diagnóstica en 3 etapas"
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "**Vaginoscopia.** Investiga la morfología del canal vaginal y cualquier tabique. Si no hay buena distensión, cerrar la vulva con los dedos."
+},
+{
+"x": "**Examen del cérvix.** Cuello doble: ambos competentes y separados. Tabique cervical: cuello único de bordes bien definidos con tabique central."
+},
+{
+"x": "**Cavidad uterina.** Septo extenso: dos cavidades tubulares con un ostium al fondo de cada una. Cuantificar el tabique respecto a la longitud uterina (< 0,5 cm, 1/3, 2/3 o 3/3)."
+}
+]
+},
+{
+"t": "img",
+"src": "img/utero-septo-2.jpg",
+"alt": "Figura 24-8. Cavidad doble de < 0,5 cm (A), 1/3 (B), 2/3 (C) y 3/3 (D).",
+"pie": "Figura 24-8. Cavidad doble de < 0,5 cm (A), 1/3 (B), 2/3 (C) y 3/3 (D)."
+},
+{
+"t": "p",
+"x": "Al pellizcar suavemente el septo con microtijeras se obtiene información sobre su composición (fibrosa o muscular), vascularización (sangrado) e inervación (dolor), lo que orienta hacia útero bicorne en lugar de septado (criterios de Bettocchi)."
+},
+{
+"t": "h2",
+"x": "Indicaciones quirúrgicas"
+},
+{
+"t": "box",
+"c": "si",
+"blocks": [
+{
+"t": "p",
+"x": "✅ **Operar**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "La necesidad de corrección está dictada por la **historia obstétrica** de la paciente más que por la presencia del tabique en sí."
+},
+{
+"x": "La principal indicación es en mujeres con **abortos recurrentes**: la corrección quirúrgica mejora los resultados reproductivos."
+},
+{
+"x": "En pacientes con diagnóstico de útero septo completo o parcial se debe indicar la septotomía histeroscópica, ya que reduce significativamente el riesgo de aborto del primer y segundo trimestre, de parto pretérmino y de anomalías de la presentación (Introducción)."
+}
+]
+}
+]
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "🟡 **En debate**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Infertilidad:** el valor de la metroplastia sigue siendo un tema de debate (varios estudios observacionales indican mejores tasas de embarazo clínico)."
+},
+{
+"x": "**Metroplastia profiláctica:** unos autores solo operan con malos resultados reproductivos; otros la aconsejan por los malos resultados obstétricos asociados."
+}
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "Preparación"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Mayoría de autores: **fase proliferativa temprana**, sin preparación farmacológica."
+},
+{
+"x": "Tabique muy extenso: análogos de GnRH, estrógenos y progestágenos o minipíldora, para reducir grosor endometrial y sangrado."
+},
+{
+"x": "**Objetivo:** restaurar la morfología y funcionalidad de la cavidad manteniendo un **grosor de fondo de 1-1,5 cm**."
+}
+]
+},
+{
+"t": "img",
+"src": "img/utero-septo-4.jpg",
+"alt": "Figura 24-11. Planificación con eco 3D: septo base-serosa 9,7 mm, distancia interostial 38,7 mm, profundidad del septo 13,7 mm. Disección planificada de 13 mm → muesca final de ~1 cm.",
+"pie": "Figura 24-11. Planificación con eco 3D: septo base-serosa 9,7 mm, distancia interostial 38,7 mm, profundidad del septo 13,7 mm. Disección planificada de 13 mm → muesca final de ~1 cm."
+},
+{
+"t": "h2",
+"x": "Técnica paso a paso"
+},
+{
+"t": "img",
+"src": "img/utero-septo-t.svg",
+"alt": "Esquema de la metroplastia histeroscópica (basado en la descripción del tema).",
+"pie": "Esquema de la metroplastia histeroscópica (basado en la descripción del tema)."
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "**Incidir en el plano medio** del tabique, comenzando desde el **vértice** y avanzando de manera gradual hacia el **fondo** (dirección anterógrada)."
+},
+{
+"x": "**Tabique grueso de base ancha:** cortar alternativamente en ambos lados manteniendo el mismo plano transversal."
+},
+{
+"x": "**Porción fina remanente:** resecarla en sentido laterolateral, de un cuerno uterotubárico hacia el otro."
+},
+{
+"x": "**Cuándo parar:** cuando **ambos orificios tubáricos** son visibles de forma clara y simultánea en visión panorámica y el endoscopio se mueve libremente de un receso cornual al otro."
+}
+]
+},
+{
+"t": "box",
+"c": "no",
+"blocks": [
+{
+"t": "p",
+"x": "⚠️ **Riesgos**"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "La parte más delicada es decidir cuándo detener la incisión: perforación (inmediata), sinequias o rotura uterina en embarazos posteriores (tardías)."
+},
+{
+"x": "Parar al ver sangrado de los vasos miometriales del fondo conlleva el riesgo de un tratamiento insuficiente."
+},
+{
+"x": "Mantener buena distensión y el plano transversal: no es raro desviarse hacia la pared anterior o posterior con riesgo de perforación."
+}
+]
+}
+]
+},
+{
+"t": "h3",
+"x": "Resectoscopio (estándar)"
+},
+{
+"t": "p",
+"x": "Asa de corte recta o electrodo de Collin. Seccionar poco a poco desde la porción medial del tabique, con movimientos suaves en dirección **anterógrada** (del vértice a la base). A diferencia de la metroplastia, cualquier otra resectoscopia avanza en sentido retrógrado."
+},
+{
+"t": "img",
+"src": "img/utero-septo-3.jpg",
+"alt": "Figura 24-10. Metroplastia con resectoscopio bipolar de 26 Fr y electrodo puntiagudo.",
+"pie": "Figura 24-10. Metroplastia con resectoscopio bipolar de 26 Fr y electrodo puntiagudo."
+},
+{
+"t": "h3",
+"x": "Septo completo con afectación cervical"
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "Dilatar el cuello de la **hemicavidad mayor** e introducir el resectoscopio con asa recta."
+},
+{
+"x": "Insertar un **dilatador curvo de Hegar** en la hemicavidad contralateral como guía."
+},
+{
+"x": "Iniciar el corte **por encima del orificio cervical interno** con asa angular."
+},
+{
+"x": "Incidir hasta abrir una **ventana** a través de la que se vea el Hegar."
+},
+{
+"x": "Continuar la resección gradual **hacia el fundus** con la técnica clásica."
+}
+]
+},
+{
+"t": "p",
+"x": "Abordaje tradicional: respetar el canal cervical para reducir el riesgo de incompetencia cervical. Otros autores resecan también la porción cervical en el mismo acto: no hay datos de más incompetencia cervical."
+},
+{
+"t": "p",
+"x": "El control laparoscópico de la profundidad mediante la transiluminación se basa en una suposición errónea.",
+"c": "flecha"
+},
+{
+"t": "h3",
+"x": "Instrumentos miniaturizados (consulta)"
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "Empezar en el **ápice** con **electrodo bipolar** en modo pulsado, alternando de un lado al otro del tabique."
+},
+{
+"x": "Tras retirar **~3/4 del tabique**, cambiar a **tijeras en miniatura** para un acabado limpio y recortar el tejido engrosado."
+},
+{
+"x": "En las etapas finales, usar un **palpador graduado** en centímetros para medir la profundidad real."
+}
+]
+},
+{
+"t": "img",
+"src": "img/utero-septo-5.jpg",
+"alt": "Figura 24-12. Subsepto: 2,5 cm con electrodo bipolar de 5 Fr (A-F), últimos 0,5 cm con tijeras (G-I), palpador milimétrico (J-L).",
+"pie": "Figura 24-12. Subsepto: 2,5 cm con electrodo bipolar de 5 Fr (A-F), últimos 0,5 cm con tijeras (G-I), palpador milimétrico (J-L)."
+},
+{
+"t": "p",
+"x": "Previene la dilatación traumática del cuello; indicado también para el retoque de tabiques tratados antes bajo anestesia."
+},
+{
+"t": "h3",
+"x": "Minirresectoscopio bipolar de 15 Fr"
+},
+{
+"t": "p",
+"x": "Mismo esquema que el resectoscopio tradicional (incisión anterógrada en el plano medio), pero **sin dilatación cervical** y en régimen ambulatorio. Permite introducir instrumentos de 5 Fr (tijeras) y palpador. Técnica de **Fascilla**: primera incisión con electrodo de gancho y resección del tejido fibrótico de las paredes anterior, posterior y fúndica."
+},
+{
+"t": "img",
+"src": "img/utero-septo-6.jpg",
+"alt": "Figura 24-15. Minirresectoscopio de 15 Fr: del vértice hacia el fondo hasta ver ambos orificios tubáricos.",
+"pie": "Figura 24-15. Minirresectoscopio de 15 Fr: del vértice hacia el fondo hasta ver ambos orificios tubáricos."
+},
+{
+"t": "img",
+"src": "img/utero-septo-7.jpg",
+"alt": "Figura 24-17. Técnica de Fascilla.",
+"pie": "Figura 24-17. Técnica de Fascilla."
+},
+{
+"t": "p",
+"x": "**Morceladores:** número limitado de casos; es demasiado pronto para valorar su eficacia."
+},
+{
+"t": "h2",
+"x": "Seguimiento"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Histeroscopia de control** entre el primer y el segundo mes tras la cirugía."
+},
+{
+"x": "**Septo residual:** controversia. Mujeres de edad reproductiva avanzada con pérdidas recurrentes pueden beneficiarse de eliminarlo; otros sostienen que < 1 cm no afecta a los resultados."
+},
+{
+"x": "**Ecografía** al menos 3 meses después (Casadio) para identificar casos que requieran una segunda metroplastia."
+},
+{
+"x": "La cavidad se cura a los 2 meses, pero no hay evidencia suficiente para recomendar un período concreto antes de concebir."
+}
+]
+},
+{
+"t": "h2",
+"x": "Complicaciones"
+},
+{
+"t": "p",
+"x": "La septoplastia se puede asociar con una alta tasa de **adherencias intrauterinas** posoperatorias. Se utilizan de manera rutinaria dispositivos de barrera intrauterina, antibióticos o terapias hormonales. Las sinequias se pueden eliminar con facilidad durante un examen de seguimiento en consulta."
+},
+{
+"t": "h2",
+"x": "Puntos clave"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "El útero septo es la anomalía uterina congénita más frecuente."
+},
+{
+"x": "La ecografía 3D es una buena prueba para el diagnóstico de un útero septo."
+},
+{
+"x": "Los datos sobre implicaciones reproductivas y efectos del tratamiento son limitados, sobre todo estudios observacionales sin grupos control no tratados."
+},
+{
+"x": "La incisión histeroscópica del tabique se asocia a mejores tasas de embarazo clínico en mujeres con infertilidad."
+},
+{
+"x": "Opciones histeroscópicas: resector estándar, minirresector e instrumentos miniaturizados."
+}
+]
+}
+],
+"orden": 2
+}

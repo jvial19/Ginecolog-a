@@ -1,0 +1,318 @@
+{
+"id": "utero-unicorne",
+"titulo": "Útero unicorne",
+"subtitulo": "",
+"fuente": "",
+"area": "Malformaciones uterinas",
+"actualizada": "2026-12-16",
+"version": 1,
+"pdf": "Útero unicorne y útero bicorne.pdf",
+"sinonimos": [
+"hemiútero",
+"U4",
+"cuerno rudimentario",
+"incisión uterina transcervical"
+],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-16",
+"resumen": "Versión inicial (Útero unicorne y útero bicorne.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Definición"
+},
+{
+"t": "p",
+"x": "El útero unicorne o **hemiútero** se produce como consecuencia de un fallo en el proceso de desarrollo, completo o parcial, de **uno de los conductos müllerianos**, mientras que el otro conducto tiene un desarrollo normal. Puede ser único (agenesia completa de un conducto) o acompañarse de un **cuerno rudimentario** (defecto parcial)."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Prevalencia: ~0,1 % de la población general; 0,5 % con aborto de repetición; 0,5 % en infértiles; 3,1 % en infértiles con aborto de repetición."
+},
+{
+"x": "Representa el 0,3-4 % de todas las anomalías uterinas. El **65 %** de las veces asocia un rudimento; el rudimento funcionante y comunicante es la variante menos habitual."
+}
+]
+},
+{
+"t": "h2",
+"x": "Clasificación"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"AFS 1988 (clase II)",
+"Frecuencia"
+],
+"rows": [
+[
+"IIa · cuerno rudimentario comunicante funcionante",
+"10 %"
+],
+[
+"IIb · cuerno rudimentario no comunicante funcionante",
+"22 %"
+],
+[
+"IIc · cuerno sin endometrio (no funcionante)",
+"33 %"
+],
+[
+"IId · sin cuerno rudimentario",
+"35 %"
+]
+]
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**ESHRE/ESGE · U4a:** hemiútero con cavidad rudimentaria funcionante, comunicante o no."
+},
+{
+"x": "**ESHRE/ESGE · U4b:** hemiútero sin cavidad rudimentaria funcional (cuerno no funcional o aplasia contralateral)."
+},
+{
+"x": "**ASRM 2021:** cinco subtipos (unicorne; con remanente atrófico distal; con remanente distal con endometrio funcionante; con remanente atrófico asociado; con cuerno comunicante a nivel del cérvix)."
+}
+]
+},
+{
+"t": "img",
+"src": "img/utero-unicorne-1.jpg",
+"alt": "Figura 26-3. Tipos según la clasificación ASRM 2021.",
+"pie": "Figura 26-3. Tipos según la clasificación ASRM 2021."
+},
+{
+"t": "h2",
+"x": "Clínica"
+},
+{
+"t": "p",
+"x": "La mayoría de las pacientes son asintomáticas. Si hay **rudimento funcionante no comunicante**: dolor abdominopélvico cíclico o crónico (hematometra) y más endometriosis; edad media de presentación ~20 años."
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Resultado (Reichman, 468 embarazos)",
+"%"
+],
+"rows": [
+[
+"Ectópico",
+"2,7"
+],
+[
+"Aborto 1.er trimestre",
+"24,3"
+],
+[
+"Aborto 2.º trimestre",
+"9,7"
+],
+[
+"Parto prematuro",
+"20,1"
+],
+[
+"Parto a término",
+"44"
+],
+[
+"Recién nacido vivo",
+"49,6"
+]
+]
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "El problema principal del útero unicorne radica más en **mantener el embarazo** que en quedarse embarazada. Es la malformación que más se asocia a **parto prematuro**."
+},
+{
+"t": "p",
+"x": "Embarazo en un **rudimento comunicante**: si avanza suele romper el cuerno en el segundo trimestre, una verdadera **urgencia vital**. En rudimento no comunicante es extremadamente raro (1/76.000)."
+}
+]
+},
+{
+"t": "p",
+"x": "Factores implicados: flujo sanguíneo uterino anómalo, menor masa muscular y grosor miometrial, e incompetencia cervical."
+},
+{
+"t": "h3",
+"x": "Patología asociada"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Ovario ectópico o no descendido:** hasta el 42 % (la RM es el mejor método para diagnosticarlo)."
+},
+{
+"x": "**Anomalías urinarias:** hasta el 40,5 %; la agenesia renal contralateral es la más frecuente (16 %)."
+},
+{
+"x": "**Endometriosis:** hasta un 20 %."
+}
+]
+},
+{
+"t": "h2",
+"x": "Diagnóstico"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**HSG:** cuerno solitario y fusiforme, lateralizado, con una sola trompa."
+},
+{
+"x": "**Eco 2D:** difícil de interpretar; llama la atención la extrema desviación lateral; endometrio de aspecto circular en el corte transversal."
+},
+{
+"x": "**Eco 3D:** forma de «**banana**» con contorno fúndico romo."
+},
+{
+"x": "**RM:** útero alargado y curvo (banana shape); descartar rudimento y si tiene endometrio."
+},
+{
+"x": "**Histeroscopia:** cavidad tubular con anillos musculares y un **único ostium** en el fundus."
+},
+{
+"x": "**Laparoscopia + histeroscopia:** método de referencia."
+}
+]
+},
+{
+"t": "h2",
+"x": "Indicaciones quirúrgicas"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Situación",
+"Actuación"
+],
+"rows": [
+[
+"❌ **Sin útero rudimentario**",
+"A menudo no necesita actuación específica: derivación a **alto riesgo obstétrico** y seguimiento estrecho de la **longitud cervical**; puede necesitarse **cerclaje**. Por lo general no son candidatas a procedimientos reconstructivos."
+],
+[
+"🟡 **Sin rudimento + infertilidad** (excluidas otras causas) **o malos resultados obstétricos**",
+"**Incisión uterina transcervical** para ampliar la cavidad."
+],
+[
+"✅ **Rudimento funcionante comunicante**",
+"**Exéresis del cuerno** para prevenir dismenorrea, endometriosis y, sobre todo, embarazo ectópico."
+],
+[
+"✅ **Rudimento funcionante no comunicante**",
+"**Exéresis del cuerno** para tratar la dismenorrea y el hematometra progresivo."
+]
+]
+},
+{
+"t": "p",
+"x": "Exéresis del rudimento: vía de elección **laparoscópica** (su complejidad depende del grado de fusión con el unicorne); se aconseja además **salpingectomía ipsilateral**."
+},
+{
+"t": "h2",
+"x": "Técnica paso a paso"
+},
+{
+"t": "p",
+"x": "**Incisión uterina transcervical** (metroplastia de ampliación del unicorne).",
+"c": "flecha"
+},
+{
+"t": "img",
+"src": "img/utero-unicorne-t.svg",
+"alt": "Esquema de la incisión uterina transcervical (basado en la descripción del tema).",
+"pie": "Esquema de la incisión uterina transcervical (basado en la descripción del tema)."
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "**Incisión transversal sobre el fundus**, en dirección contraria al ostium presente, para crear un **nuevo fundus de unos 2 cm**."
+},
+{
+"x": "**Incisión vertical** sobre la pared lateral contraria al ostium, hasta el área ístmica cerca del OCI, de **menos de 1 cm de profundidad**."
+},
+{
+"x": "**Resultado:** una nueva cavidad de morfología más triangular."
+},
+{
+"x": "**Después:** catéter intrauterino durante **5-7 días** y estroprogestágenos durante **2 meses**."
+}
+]
+},
+{
+"t": "img",
+"src": "img/utero-unicorne-2.jpg",
+"alt": "Figura 26-4. Útero unicorne con cavidad desviada a la derecha.",
+"pie": "Figura 26-4. Útero unicorne con cavidad desviada a la derecha."
+},
+{
+"t": "img",
+"src": "img/utero-unicorne-3.jpg",
+"alt": "Figura 26-5. Metroplastia de ampliación con tijeras.",
+"pie": "Figura 26-5. Metroplastia de ampliación con tijeras."
+},
+{
+"t": "img",
+"src": "img/utero-unicorne-4.jpg",
+"alt": "Figura 26-6. Detalle del ostium y la ampliación de la cavidad.",
+"pie": "Figura 26-6. Detalle del ostium y la ampliación de la cavidad."
+},
+{
+"t": "img",
+"src": "img/utero-unicorne-5.jpg",
+"alt": "Figura 26-7. Histeroscopia de control a las 6 semanas.",
+"pie": "Figura 26-7. Histeroscopia de control a las 6 semanas."
+},
+{
+"t": "h3",
+"x": "Resultados"
+},
+{
+"t": "p",
+"x": "Primera serie (33 infértiles): embarazo en 25 de 32 que lo buscaron (17 espontáneos, 8 con TRA); 20 partos y 5 abortos. Parece reducir el aborto del primer trimestre y aumentar el parto a término y el recién nacido vivo, aunque **el parto prematuro sigue alto**."
+},
+{
+"t": "h2",
+"x": "Puntos clave"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Fallo de desarrollo, completo o parcial, de uno de los conductos müllerianos."
+},
+{
+"x": "Histeroscopia: cavidad tubular con anillos musculares y un único ostium tubárico."
+},
+{
+"x": "La incisión uterina transcervical amplía la cavidad en el unicorne con infertilidad, una vez excluidas otras causas."
+}
+]
+}
+],
+"orden": 4
+}

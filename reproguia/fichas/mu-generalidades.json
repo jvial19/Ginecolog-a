@@ -1,0 +1,636 @@
+{
+"id": "mu-generalidades",
+"titulo": "Generalidades",
+"subtitulo": "",
+"fuente": "",
+"area": "Malformaciones uterinas",
+"actualizada": "2026-12-16",
+"version": 1,
+"pdf": "Introducción a las malformaciones uterinas.pdf",
+"sinonimos": [
+"anomalías müllerianas",
+"clasificación ESHRE ESGE",
+"Tesalónica",
+"malformación uterina"
+],
+"fuentes": [],
+"aportes": [],
+"historial": [
+{
+"v": 1,
+"fecha": "2026-12-16",
+"resumen": "Versión inicial (Introducción a las malformaciones uterinas.pdf)."
+}
+],
+"bloques": [
+{
+"t": "h2",
+"x": "Definición"
+},
+{
+"t": "p",
+"x": "Las malformaciones uterinas son un amplio abanico de variaciones anatómicas consecuencia de un desarrollo embriológico anómalo o bien secundarias a alteraciones orgánicas que se van desarrollando a lo largo de la vida reproductiva."
+},
+{
+"t": "p",
+"x": "Se pueden definir las anomalías uterinas como variaciones de las anatomías de naturaleza congénita o adquirida con posibilidad de alterar la correcta función uterina, ya sea en su función reproductiva o en su función funcional no reproductiva."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Congénitas:** entidades causadas por el trastorno en el desarrollo, fusión o reabsorción de los conductos de Müller, o en el desarrollo del seno urogenital y cloaca embrionaria durante la organogénesis uterina, lo que da como resultado defectos de la canalización, unificación o conformación del útero."
+},
+{
+"x": "**Adquiridas:** a lo largo de la evolución vital de la mujer, el útero va modificando su arquitectura, ya sea endógena (p. ej., la adenomiosis) o externa (p. ej., cicatrices, istmocele o sinequias) adquiriendo una funcionalidad anómala."
+}
+]
+},
+{
+"t": "p",
+"x": "Se cree que la etiología de las malformaciones genitales congénitas es multifactorial. No obstante, en la mayoría de los casos, no se encuentra una causa evidente."
+},
+{
+"t": "h2",
+"x": "Origen embriológico"
+},
+{
+"t": "p",
+"x": "Las anomalías congénitas del tracto genital femenino son el resultado de cuatro defectos principales del desarrollo de los conductos de Müller durante el período embrionario y fetal:"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Defecto",
+"Resultado"
+],
+"rows": [
+[
+"Ausencia del desarrollo de uno o ambos conductos müllerianos",
+"Hemiúteros sin cavidades rudimentarias o úteros aplásicos, el defecto mülleriano de mayor gravedad (síndrome de Mayer-Rokitansky-Küster-Hauser si coexiste aplasia uterina, cervical y vaginal)"
+],
+[
+"Fallo en la canalización de los conductos",
+"Hemiúteros con cavidades rudimentarias"
+],
+[
+"Fusión anormal de los conductos",
+"Úteros bicorporales"
+],
+[
+"Fallos en el proceso de reabsorción de la línea media uterina",
+"Úteros tabicados en mayor o menor medida"
+]
+]
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "**Asociación renal.** Se estima que en torno a un 60 % de las mujeres con agenesia renal unilateral presentan así mismo algún tipo de agenesia del tracto genital, más comúnmente hemiúteros. En torno al 40 % de las mujeres con diagnóstico de hemiúteros sufren anomalías renales."
+},
+{
+"t": "p",
+"x": "El estudio de malformaciones urinarias asociadas es obligado."
+}
+]
+},
+{
+"t": "h2",
+"x": "Epidemiología"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Población",
+"Prevalencia estimada"
+],
+"rows": [
+[
+"General",
+"5,5-6,7 %"
+],
+[
+"Infértil",
+"7,3-8,0 %"
+],
+[
+"Abortadoras de repetición",
+"13,3-16,7 %"
+]
+],
+"pie": "Las dos últimas revisiones sistemáticas."
+},
+{
+"t": "p",
+"x": "Siguiendo la clasificación ESGE/ESHRE, la malformación más común parece ser la clase U2 seguido de la clase U3. Las clases U1, U4 y U5 tienen una prevalencia inferior al 1 % en la población general."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Las malformaciones genitales son comunes en la población general, no seleccionada con una prevalencia estimada aproximada de 1 de cada 20 mujeres."
+},
+{
+"x": "Las mujeres con infertilidad pueden tener una prevalencia ligeramente mayor de malformaciones genitales."
+},
+{
+"x": "Las malformaciones uterinas en general y particularmente la clase U2, útero septo, tienen una prevalencia mayor en mujeres con abortos de repetición."
+}
+]
+},
+{
+"t": "h3",
+"x": "Anomalías adquiridas"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Adenomiosis:** macroscópicamente en el 20-30 % de histerectomizadas; signos compatibles en imagen hasta en un 30 % de la población."
+},
+{
+"x": "**Istmocele:** puede observarse en más del 70 % de las mujeres que han tenido cesáreas previas; aumenta de manera proporcional al número de cesáreas. Ver [[Istmocele|istmocele]]."
+},
+{
+"x": "**Adherencias intrauterinas:** hasta un 4,6 % en infertilidad secundaria; tras extracción de restos placentarios o legrados repetidos puede ascender al 35-40 %."
+}
+]
+},
+{
+"t": "h2",
+"x": "Clasificación ESGE/ESHRE"
+},
+{
+"t": "p",
+"x": "Es un sistema basado en la anatomía. En la actualidad, sobre todo en Europa, es la clasificación más aceptada, ya que es accesible, reproducible y fácil de manejar. Una de las críticas que suscita es el sobrediagnóstico, en especial, ante el diagnóstico de los úteros subseptos y los úteros en T."
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Clase",
+"",
+"Subclase"
+],
+"rows": [
+[
+"U0",
+"Útero normal",
+""
+],
+[
+"U1",
+"[[Útero dismórfico|utero-dismorfico]]",
+"a. Útero en forma de «T»\nb. Útero infantil\nc. Otras deformidades menores de la cavidad"
+],
+[
+"U2",
+"[[Útero septo|utero-septo]]",
+"a. Parcial\nb. Completo"
+],
+[
+"U3",
+"[[Útero bicorne / bicorporal|utero-bicorne]]",
+"a. Parcial\nb. Completo\nc. Septado"
+],
+[
+"U4",
+"[[Hemiútero (unicorne)|utero-unicorne]]",
+"a. Con cuerno rudimentario con cavidad endometrial funcional, comunicante o no\nb. Sin cavidad funcional, con cuerno rudimentario o aplasia de este"
+],
+[
+"U5",
+"Útero aplásico",
+"a. Con cuerno rudimentario con cavidad funcional, unilateral o bilateral\nb. Sin cavidad funcional, con remanentes uterinos o aplasia completa"
+],
+[
+"U6",
+"Casos sin clasificar",
+"–"
+]
+],
+"titulo": "Tabla 23-3. ESGE/ESHRE 2013"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Cérvix",
+"",
+"Vagina",
+""
+],
+"rows": [
+[
+"C0",
+"Cérvix normal",
+"V0",
+"Vagina normal"
+],
+[
+"C1",
+"Cérvix septo",
+"V1",
+"Septo vaginal longitudinal no obstructivo"
+],
+[
+"C2",
+"Doble cuello uterino",
+"V2",
+"Septo vaginal longitudinal obstructivo"
+],
+[
+"C3",
+"Aplasia cervical unilateral",
+"V3",
+"Septo vaginal transverso y/o himen imperforado"
+],
+[
+"C4",
+"Aplasia cervical",
+"V4",
+"Aplasia vaginal"
+]
+],
+"titulo": "Anomalías cervicales y vaginales coexistentes"
+},
+{
+"t": "img",
+"src": "img/mu-generalidades-3.jpg",
+"alt": "Figura 23-8. Clasificación ESGE/ESHRE 2013.",
+"pie": "Figura 23-8. Clasificación ESGE/ESHRE 2013."
+},
+{
+"t": "p",
+"x": "La clasificación clásica de la AFS (1988, actual ASRM) tiene siete clases: I agenesias e hipoplasias; II unicorne; III didelfo; IV bicorne; V septo; VI arcuato; VII anomalías por dietilestilbestrol (DES)."
+},
+{
+"t": "box",
+"c": "si",
+"blocks": [
+{
+"t": "p",
+"x": "**Útero arcuato:** hallazgo variante de la normalidad dentro de la clasificación de la ESGE/ESHRE."
+}
+]
+},
+{
+"t": "h2",
+"x": "Diagnóstico"
+},
+{
+"t": "p",
+"x": "Se puede sospechar malformación uterina en una mujer con dos o más abortos clínicos, historia de parto pretérmino recurrente, insuficiencia placentaria o malposiciones fetales al término; también ante antecedente materno de dietilestilbestrol, malformación urinaria o amenorrea primaria con caracteres sexuales secundarios adecuados."
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Técnica",
+"Qué aporta / limitaciones"
+],
+"rows": [
+[
+"**Eco 2D**",
+"Sensibilidad < 60 %, especificidad próxima al 100 %. Buena técnica de cribado. Limitación: dificultad para obtener el plano coronal. Estudio recomendable en fase secretora."
+],
+[
+"**Histerosonografía**",
+"Mejora la visualización del contorno interno. Fase proliferativa; 1-3 mL de suero salino o gel. Mantiene la limitación del plano coronal y del contorno externo."
+],
+[
+"**Eco 3D**",
+"Sensibilidad hasta el 100 % con alta especificidad: método de referencia de patología malformativa intrauterina y extrauterina. Fase proliferativa avanzada o secretora."
+],
+[
+"**Histerosalpingografía**",
+"No ofrece diagnóstico completo: no valora el contorno uterino ni la anatomía cervical."
+],
+[
+"**RM**",
+"Precisión próxima al 100 %. Sensibilidad variable (28,6-100 %) según calidad y experiencia. Menos accesible y más cara."
+],
+[
+"**Histeroscopia**",
+"Método de referencia endocavitario (diagnóstico y tratamiento). No valora el contorno uterino externo."
+],
+[
+"**Laparoscopia**",
+"Método de referencia para la morfología uterina externa. Casi ninguna malformación tiene evidencia suficiente para tratamiento transperitoneal."
+]
+]
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "A la vista de las revisiones, la aproximación inicial debería realizarse por ecografía en 2D o preferiblemente en 3D; si existen dudas al respecto, se debería completar con una RM."
+}
+]
+},
+{
+"t": "h3",
+"x": "Técnica de la ecografía 3D"
+},
+{
+"t": "pasos",
+"items": [
+{
+"x": "**Captura en plano medio sagital** con sonda volumétrica vaginal de 5-7 MHz. La imagen 2D al iniciar la adquisición es la bisectriz del ángulo de barrido: orientar bien sonda y útero."
+},
+{
+"x": "**Región de interés:** todo el útero, de cérvix a fondo y de cara anterior a posterior, lo más ceñida posible. Ángulo de 120° y calidad máxima; ajustar ganancia y contraste antes de capturar."
+},
+{
+"x": "**Navegación multiplanar** (ventanas A sagital, B transversal, C coronal) junto con el volumen de contraste de imagen."
+},
+{
+"x": "**Renderización:** línea arriba para recorrer el volumen de delante a atrás; caja ajustada a la estructura, curvando la línea si es necesario. Delimitar la unión endomiometrial."
+}
+]
+},
+{
+"t": "p",
+"x": "Ver también la ficha de Ecografía 3D: [[Malformaciones uterinas (eco 3D)|malformaciones-uterinas]]."
+},
+{
+"t": "h3",
+"x": "Criterios ecográficos de útero septo"
+},
+{
+"t": "img",
+"src": "img/mu-generalidades-1.jpg",
+"alt": "Figura 23-5. Criterios de útero septo según ESHRE/ESGE, CUME y ASRM 2016. WT: grosor miometrial.",
+"pie": "Figura 23-5. Criterios de útero septo según ESHRE/ESGE, CUME y ASRM 2016. WT: grosor miometrial."
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"",
+"ESHRE-ESGE",
+"CUME",
+"ASRM 2016"
+],
+"rows": [
+[
+"Hendidura externa (E)",
+"< 50 % WT",
+"< 10 mm",
+"< 10 mm"
+],
+[
+"Hendidura interna (I)",
+"> 50 % WT",
+"> 10 mm",
+"> 15 mm; < 90°"
+]
+]
+},
+{
+"t": "h3",
+"x": "Criterios ecográficos de útero en T"
+},
+{
+"t": "img",
+"src": "img/mu-generalidades-2.jpg",
+"alt": "Figura 23-6. Criterios ecográficos para el diagnóstico del útero en T.",
+"pie": "Figura 23-6. Criterios ecográficos para el diagnóstico del útero en T."
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Ángulo lateral < 130°"
+},
+{
+"x": "Profundidad lateral > 7 mm"
+},
+{
+"x": "Ángulo en T ≤ 40°"
+}
+]
+},
+{
+"t": "p",
+"x": "**3/3 criterios:** útero en T. **2/3 criterios:** útero en T borderline."
+},
+{
+"t": "h3",
+"x": "Consenso de Tesalónica (ESGE/ESHRE)"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Mujeres asintomáticas:**",
+"sub": [
+"Exploración ginecológica (genitales externos, vagina y cérvix).",
+"Eco 2D predefinida y sistemática (cortes longitudinales y transversales)."
+]
+},
+{
+"x": "**Alto riesgo** (sintomáticas en edad reproductiva; sospecha en evaluación rutinaria; primer aborto del 1.er trimestre con latido previo; mujeres en FIV):",
+"sub": [
+"Exploración ginecológica.",
+"Eco 2D sistemática.",
+"Eco 3D vaginal sistemática.",
+"Si subfertilidad, fallos de implantación recurrentes o abortos de repetición: histerosonografía con histerosalpingografía 2D o 3D, histeroscopia y, si patología anexial, laparoscopia."
+]
+},
+{
+"x": "**Sospecha de anomalías complejas:**",
+"sub": [
+"Eco 3D abdominal o transrectal.",
+"RM con radiólogo y ginecólogo experimentado.",
+"Histeroscopia y laparoscopia por cirujanos con experiencia."
+]
+},
+{
+"x": "**Adolescentes** (amenorrea primaria, masas en hipogastrio, dolor pélvico crónico):",
+"sub": [
+"Exploración ginecológica.",
+"Eco 3D abdominal o transrectal.",
+"RM como prueba de primera evaluación.",
+"Histeroscopia/laparoscopia si precisa tratamiento quirúrgico.",
+"Investigación del tracto urinario imprescindible."
+]
+}
+]
+},
+{
+"t": "h2",
+"x": "Principios del tratamiento"
+},
+{
+"t": "box",
+"c": "aviso",
+"blocks": [
+{
+"t": "p",
+"x": "**Primum non nocere:** evitar sobretratamientos o tratamientos innecesarios en mujeres asintomáticas, en casos en los que la corrección de la malformación no implique ningún beneficio en su pronóstico vital, en mujeres sin deseos gestacionales o con estos cumplidos."
+}
+]
+},
+{
+"t": "p",
+"x": "No existe una técnica quirúrgica estándar, salvo para casos muy seleccionados y frecuentes, como, por ejemplo, la septotomía histeroscópica. La norma quirúrgica es la corrección de la malformación volviendo a una anatomía funcional, y a poder ser, con escasa morbilidad quirúrgica."
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Grupo",
+"Tratamiento"
+],
+"rows": [
+[
+"**Tracto genital inferior** (himen imperforado, tabique vaginal transversal con hematocolpos o hematometra, tabique vaginal longitudinal con dispareunia)",
+"Bajo anestesia general o locorregional: escisión fría o electrocauterización de los tabiques, liberación del contenido acumulado y técnicas que eviten su cierre precoz (dilatadores)."
+],
+[
+"**Endocavitarias** (úteros dismórficos, septos completos o parciales, sinequias)",
+"**Histeroscopia**, donde además existe la mayor evidencia sobre su beneficio, respetando la arquitectura tisular del útero normal."
+],
+[
+"**Complejas** (agenesia uterina total, didelfo, dos hemiúteros, bicorne)",
+"No existe tratamiento corrector. La cirugía se orienta a la patología obstructiva (p. ej., hemiútero obstruido con hematometra) o a patología independiente (restos, pólipo, mioma, oncológica)."
+]
+]
+},
+{
+"t": "h2",
+"x": "Indicaciones quirúrgicas: resumen"
+},
+{
+"t": "p",
+"x": "Cuadro de consulta rápida con lo que dicen los temas de cada malformación. Toca el nombre para abrir su ficha.",
+"c": "flecha"
+},
+{
+"t": "table",
+"grid": true,
+"head": [
+"Malformación",
+"¿Cirugía?",
+"Cuándo",
+"Técnica"
+],
+"rows": [
+[
+"[[Útero septo (U2)|utero-septo]]",
+"✅ Sí",
+"Útero septo completo o parcial; principal indicación: mala historia obstétrica / abortos recurrentes. En infertilidad, debate.",
+"Septotomía (metroplastia) histeroscópica"
+],
+[
+"[[Útero dismórfico (U1)|utero-dismorfico]]",
+"🟡 Se podría",
+"Útero en T con abortos de repetición, fallos repetidos de implantación o infertilidad. Profiláctica: controversia. U1b: 1.ª opción tratamiento médico.",
+"Metroplastia histeroscópica de ampliación"
+],
+[
+"[[Unicorne sin rudimento|utero-unicorne]]",
+"❌ Por lo general no",
+"Alto riesgo obstétrico y control de la longitud cervical. Incisión transcervical si infertilidad (excluidas otras causas) o malos resultados obstétricos.",
+"Incisión uterina transcervical"
+],
+[
+"[[Unicorne con rudimento funcionante|utero-unicorne]]",
+"✅ Sí",
+"Comunicante: prevenir dismenorrea, endometriosis y ectópico. No comunicante: dismenorrea y hematometra.",
+"Exéresis laparoscópica del cuerno + salpingectomía ipsilateral"
+],
+[
+"[[Útero bicorne (U3)|utero-bicorne]]",
+"🟡 Casos seleccionados",
+"Malos resultados obstétricos (abortos de repetición, partos prematuros). Bicorne septado: parte septada.",
+"Metroplastia de Strassman (laparoscópica) / resección histeroscópica parcial"
+],
+[
+"[[Didelfo con hemivagina obstruida (OHVIRA)|utero-bicorne]]",
+"✅ Sí",
+"Hemivagina ciega con retención menstrual.",
+"Resección del tabique vaginal"
+],
+[
+"Útero arcuato",
+"❌ No",
+"Variante de la normalidad.",
+"—"
+],
+[
+"[[Istmocele|istmocele]]",
+"🟡 Solo sintomáticas / infértiles",
+"Asintomático: no tratar. Médico: 1.ª opción. Cirugía si síntomas o infertilidad.",
+"Histeroscópica (miometrio residual > 3 mm) · Laparoscópica o vaginal (< 3 mm)"
+]
+]
+},
+{
+"t": "h2",
+"x": "Pronóstico reproductivo"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "**Útero septo completo (U2b):** evidencias firmes sobre el incremento del riesgo de aborto global. La septotomía histeroscópica reduce significativamente el riesgo de aborto espontáneo del primer y segundo trimestre, de parto pretérmino y de anomalías de la presentación, incrementando la frecuencia de recién nacido vivo."
+},
+{
+"x": "**Útero subsepto (U2a):** moderada evidencia de ausencia de efectos sobre la gestación clínica y de incremento del riesgo de CIR/BPEG."
+},
+{
+"x": "**Útero didelfo (U3):** evidencia firme a favor del incremento de los riesgos de prematuridad global y de CIR/BPEG."
+},
+{
+"x": "**Útero bicorne (U3):** firme evidencia a favor del incremento de los riesgos de prematuridad por debajo de 28 semanas y de CIR/BPEG."
+},
+{
+"x": "**Útero unicorne (U4):** evidencia firme a favor del incremento del riesgo global de prematuridad."
+},
+{
+"x": "**Útero dismórfico (U1):** evidencia, aunque de baja calidad, de incremento del riesgo de aborto global."
+},
+{
+"x": "**Útero arcuato:** moderada evidencia sobre la reducción de la frecuencia de nacido vivo y un aumento del riesgo global de aborto y de estática fetal anómala."
+},
+{
+"x": "**Adenomiosis:** con un grado de evidencia fuerte, la cirugía se debería reservar para adenomiosis focal o adenomiomas; en difusa, solo si fracasa el tratamiento médico y en equipos experimentados. Dejar un grosor residual mínimo entre 8 y 15 mm. Esperar al menos 3 meses tras la cirugía para buscar embarazo."
+}
+]
+},
+{
+"t": "h2",
+"x": "Puntos clave"
+},
+{
+"t": "ul",
+"items": [
+{
+"x": "Las malformaciones uterinas son un conjunto de variantes anatómicas asintomáticas o con alta variedad sintomática que pueden interferir en la funcionalidad reproductiva adecuada; deben abordarse por un equipo multidisciplinar."
+},
+{
+"x": "El diagnóstico se basa en pruebas de imagen, principalmente ecografía en 2D y 3D y la RM. La histeroscopia es fundamental en el diagnóstico de la patología intracavitaria y su abordaje terapéutico."
+},
+{
+"x": "La clasificación más utilizada es la ESGE/ESHRE: U0 normal, U1 dismórfico, U2 septo, U3 bicorporal, U4 hemiúteros, U5 aplásicos, U6 sin clasificar, con anomalías cervicales y vaginales asociadas."
+},
+{
+"x": "El tratamiento se orienta a la sintomatología, sobre todo ante cuadros obstructivos, y a recuperar la funcionalidad y mejorar el pronóstico reproductivo."
+},
+{
+"x": "Donde más evidencia existe es en el útero septo: la septotomía histeroscópica mejora significativamente los resultados reproductivos."
+}
+]
+}
+],
+"orden": 1
+}
